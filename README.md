@@ -9,16 +9,20 @@
 [![Update](https://github.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/actions/workflows/update-streams.yml/badge.svg)](https://github.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/actions/workflows/update-streams.yml)
 [![Kamera](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fakuncadangans1tu-beep%2FPalembang-CCTV-Streams%2Fmain%2Fstatus.json&query=%24.summary.total&label=kamera&color=blue)](https://github.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/blob/main/status.json)
 [![Live](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fakuncadangans1tu-beep%2FPalembang-CCTV-Streams%2Fmain%2Fstatus.json&query=%24.summary.live&label=live&color=brightgreen)](https://github.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/blob/main/status.json)
-
+## Main link:
 ```text
 https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/streams.m3u8
 ```
 
 ## 🌐 Mirrors:
-`https://cdn.jsdelivr.net/gh/akuncadangans1tu-beep/Palembang-CCTV-Streams@main/streams.m3u8`
-
-`https://palembang-cctv-streams.akuncadangans1tu.workers.dev/streams.m3u8`
-
+JsDelivr:
+```text
+https://cdn.jsdelivr.net/gh/akuncadangans1tu-beep/Palembang-CCTV-Streams@main/streams.m3u8
+```
+Cloudflare:
+```text
+https://palembang-cctv-streams.akuncadangans1tu.workers.dev/streams.m3u8
+```
 ![QR](https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https%3A%2F%2Fraw.githubusercontent.com%2Fakuncadangans1tu-beep%2FPalembang-CCTV-Streams%2Fmain%2Fstreams.m3u8)
 <!-- LINKS:END -->
 
@@ -99,7 +103,7 @@ Playlist CCTV publik **Kota Palembang & koridor tol Sumatera** (HLS stabil), dir
 Auto-check 3×/hari + grace 3 hari; thumbnail mingguan; dataset uptime per jam; leaderboard & sparkline; deteksi flapping; statistik kualitas; mirror jsDelivr; release bulanan + rotasi data; RSS; auto-issue kamera mati; mudik-mode.
 
 ## 🛠️ Cara pakai
-Salin tautan playlist di blok atas ke VLC / app IPTV, atau pakai mirror CDN jsDelivr, atau scan QR.
+Salin tautan playlist di blok atas ke VLC / app IPTV, atau pakai mirror JsDelivr/Cloudflarer, atau scan QR.
 
 ## 🌟 Showcase / used by
 <!-- Tambahkan proyek/app yang memakai playlist ini di sini -->
