@@ -407,12 +407,19 @@ def status_block(kept, res, hist, qual):
 def links_block(repo):
     raw = f"https://raw.githubusercontent.com/{repo}/main/streams.m3u8"
     jsd = f"https://cdn.jsdelivr.net/gh/{repo}@main/streams.m3u8"
-    gh = f"https://github.com/{repo}"; sr = quote(f"https://raw.githubusercontent.com/{repo}/main/status.json", safe="")
-    return "\n".join([f"[![Update]({gh}/actions/workflows/update-streams.yml/badge.svg)]({gh}/actions/workflows/update-streams.yml)",
+    cf = "https://palembang-cctv-streams.akuncadangans1tu.workers.dev/streams.m3u8"
+    gh = f"https://github.com/{repo}"
+    sr = quote(f"https://raw.githubusercontent.com/{repo}/main/status.json", safe="")
+    return "\n".join([
+        f"[![Update]({gh}/actions/workflows/update-streams.yml/badge.svg)]({gh}/actions/workflows/update-streams.yml)",
         f"[![Kamera](https://img.shields.io/badge/dynamic/json?url={sr}&query=%24.summary.total&label=kamera&color=blue)]({gh}/blob/main/status.json)",
         f"[![Live](https://img.shields.io/badge/dynamic/json?url={sr}&query=%24.summary.live&label=live&color=brightgreen)]({gh}/blob/main/status.json)",
-        "", "```text", raw, "```", "", f"Mirror CDN: `{jsd}`", "",
-        f"![QR](https://api.qrserver.com/v1/create-qr-code/?size=220x220&data={quote(raw, safe='')})"])
+        "", "## Main stream link:", "```text", raw, "```", "",
+        "## 🌐 Mirrors:", "",
+        "JsDelivr:", "```text", jsd, "```", "",
+        "Cloudflare:", "```text", cf, "```", "",
+        f"![QR](https://api.qrserver.com/v1/create-qr-code/?size=220x220&data={quote(raw, safe='')})"
+    ])
 
 def upd_readme(kept, res, hist, qual):
     p = Path("README.md")
