@@ -1,42 +1,25 @@
-name: "🔴 Lapor Kamera Mati"
-description: "Laporkan CCTV yang offline/tidak bisa diakses"
-title: "[Kamera Mati]: "
-labels: ["kamera-mati", "bug"]
+name: "🗑️ Hapus Stream"
+description: "Laporkan stream yang sudah mati/permanen offline untuk dihapus dari playlist"
+title: "[Hapus Stream]: "
+labels: ["hapus-stream"]
 body:
   - type: input
-    id: camera-name
+    id: stream-url
     attributes:
-      label: "Nama Kamera"
-      description: "Nama kamera yang bermasalah (dari playlist)"
-      placeholder: "CCTV Jembatan Ampera"
-    validations:
-      required: true
-  
+      label: "URL Stream (.m3u8)"
+      description: "Link persis seperti yang ada di playlist"
+      placeholder: "https://example.com/stream/camera1.m3u8"
+    validations: {required: true}
   - type: textarea
-    id: error-details
+    id: alasan
     attributes:
-      label: "Detail Masalah"
-      description: "Jelaskan apa yang terjadi saat coba akses"
-      placeholder: |
-        - HTTP 404 Not Found
-        - Stream timeout setelah 30 detik
-        - Video hitam tanpa audio
-    validations:
-      required: true
-  
-  - type: input
-    id: last-working
-    attributes:
-      label: "Terakhir Bekerja"
-      description: "Kapan terakhir kamu lihat kamera ini aktif?"
-      placeholder: "2 hari yang lalu / tanggal tertentu"
-  
+      label: "Alasan Penghapusan"
+      placeholder: "Sudah 2 minggu offline, sumber resmi menutup layanan."
+    validations: {required: true}
   - type: checkboxes
-    id: verification
+    id: cek
     attributes:
       label: "Verifikasi"
       options:
-        - label: "Saya sudah coba akses ulang beberapa kali"
-          required: true
-        - label: "Masalah konsisten (bukan network lokal saya)"
+        - label: "Saya sudah coba akses berulang kali dan konsisten mati"
           required: true
