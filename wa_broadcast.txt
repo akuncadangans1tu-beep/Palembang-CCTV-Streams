@@ -1,10 +1,9 @@
 📹 *PALEMBANG CCTV — LAPORAN HARIAN*
-🕒 29 Nov 2026 17:42 WIB
-✅ Live: *48* | 🔴 Gangguan: *2* | Total: *50*
+🕒 29 Nov 2026 23:37 WIB
+✅ Live: *49* | 🔴 Gangguan: *1* | Total: *50*
 
 🔴 *Sedang gangguan:*
-• CCTV Darma Agung (Ilir Timur Tiga)
-• Gerbang Pintu Masuk Terminal Alang-Alang Lebar (Palembang)
+• CCTV Pasar 16 (Jakabaring)
 
 🟢 *Live sekarang:*
 • CCTV Benteng Kuto Besak
@@ -17,9 +16,9 @@
 • CCTV Punti Kayu
 • CCTV DEPAN DISDUKCAPIL
 • CCTV KM 12
+• CCTV Darma Agung
 • CCTV Lapangan Parkir Pasar 16
-• CCTV SP Charitas
-• …dan 36 lainnya
+• …dan 37 lainnya
 
 🔗 _Playlist HLS:_
 https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/streams.m3u8

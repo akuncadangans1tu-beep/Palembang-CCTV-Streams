@@ -36,60 +36,60 @@ Playlist CCTV publik **Kota Palembang & koridor tol Sumatera** (HLS stabil), dir
 
 ## 📊 Status Kamera
 <!-- STATUS:START -->
-> 🕒 **29 Nov 2026 17:42 WIB** · **50** kamera · 🟢 48 · 🔴 2
+> 🕒 **29 Nov 2026 23:37 WIB** · **50** kamera · 🟢 49 · 🔴 1
 
 | Kamera | Grup | Status | Uptime | Riwayat | Kualitas |
 |---|---|:--:|:--:|---|:--:|
 | CCTV Benteng Kuto Besak | Alang-Alang Lebar | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | 704x576 |
-| CCTV Lampu Merah Kol Atmo | Alang-Alang Lebar | 🟢 | 82% | ▰▰▰▰▰▱▰▰▰▰▰▰▰▰ | 704x576 |
-| CCTV Simpang Angkatan 45 | Alang-Alang Lebar | 🟢 | 89% | ▰▰▰▰▰▰▱▰▱▰▰▰▰▰ | 704x576 |
-| CCTV Simpang Macan Lindungan | Alang-Alang Lebar | 🟢 | 82% | ▰▰▰▰▰▰▰▰▱▰▱▰▰▰ | 704x576 |
-| CCTV Simpang Polda | Alang-Alang Lebar | 🟢 | 86% | ▰▰▰▰▰▰▰▰▱▰▰▰▰▰ | 704x576 |
-| CCTV Masjid Agung | Bukitkecil | 🟢 | 82% | ▰▰▰▰▰▰▰▰▰▰▰▱▰▰ | 1920x1080 |
-| CCTV SP Samsat | Bukitkecil | 🟢 | 86% | ▰▰▰▰▱▰▰▰▱▰▰▰▰▰ | 1920x1080 |
-| CCTV Punti Kayu | Gandus | 🟢 | 86% | ▰▱▰▰▰▰▰ | 704x576 |
-| CCTV DEPAN DISDUKCAPIL | Ilir Barat Satu | 🟢 | 100% | ▰▰▰▰▰▰▰ | 704x576 |
-| CCTV KM 12 | Ilir Timur Dua | 🟢 | 79% | ▰▰▰▰▱▰▰▰▰▰▰▰▰▰ | 704x576 |
-| CCTV Darma Agung | Ilir Timur Tiga | 🔴 | 93% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▱ | 704x576 |
-| CCTV Lapangan Parkir Pasar 16 | Ilir Timur Tiga | 🟢 | 89% | ▰▰▰▰▰▰▱▰▱▰▰▰▰▰ | 704x576 |
-| CCTV SP Charitas | Ilir Timur Tiga | 🟢 | 89% | ▰▰▰▰▱▰▰▰▱▰▰▰▰▰ | 1920x1080 |
-| CCTV Pasar 16 | Jakabaring | 🟢 | 75% | ▰▰▰▰▱▰▰▰▱▱▰▱▰▰ | 704x576 |
-| CCTV Plaza 7 Ulu | Jakabaring | 🟢 | 86% | ▰▰▰▰▱▱▰▰▱▰▰▰▰▰ | 704x576 |
-| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | Palembang | 🔴 | 62% | ▰▰▰▱▰▰▱▱ | — |
+| CCTV Lampu Merah Kol Atmo | Alang-Alang Lebar | 🟢 | 83% | ▰▰▰▰▱▰▰▰▰▰▰▰▰▰ | 704x576 |
+| CCTV Simpang Angkatan 45 | Alang-Alang Lebar | 🟢 | 90% | ▰▰▰▰▰▱▰▱▰▰▰▰▰▰ | 704x576 |
+| CCTV Simpang Macan Lindungan | Alang-Alang Lebar | 🟢 | 83% | ▰▰▰▰▰▰▰▱▰▱▰▰▰▰ | 704x576 |
+| CCTV Simpang Polda | Alang-Alang Lebar | 🟢 | 86% | ▰▰▰▰▰▰▰▱▰▰▰▰▰▰ | 704x576 |
+| CCTV Masjid Agung | Bukitkecil | 🟢 | 83% | ▰▰▰▰▰▰▰▰▰▰▱▰▰▰ | 1920x1080 |
+| CCTV SP Samsat | Bukitkecil | 🟢 | 86% | ▰▰▰▱▰▰▰▱▰▰▰▰▰▰ | 1920x1080 |
+| CCTV Punti Kayu | Gandus | 🟢 | 88% | ▰▱▰▰▰▰▰▰ | 704x576 |
+| CCTV DEPAN DISDUKCAPIL | Ilir Barat Satu | 🟢 | 100% | ▰▰▰▰▰▰▰▰ | 704x576 |
+| CCTV KM 12 | Ilir Timur Dua | 🟢 | 79% | ▰▰▰▱▰▰▰▰▰▰▰▰▰▰ | 704x576 |
+| CCTV Darma Agung | Ilir Timur Tiga | 🟢 | 93% | ▰▰▰▰▰▰▰▰▰▰▰▰▱▰ | 704x576 |
+| CCTV Lapangan Parkir Pasar 16 | Ilir Timur Tiga | 🟢 | 90% | ▰▰▰▰▰▱▰▱▰▰▰▰▰▰ | 704x576 |
+| CCTV SP Charitas | Ilir Timur Tiga | 🟢 | 90% | ▰▰▰▱▰▰▰▱▰▰▰▰▰▰ | 1920x1080 |
+| CCTV Pasar 16 | Jakabaring | 🔴 | 72% | ▰▰▰▱▰▰▰▱▱▰▱▰▰▱ | 704x576 |
+| CCTV Plaza 7 Ulu | Jakabaring | 🟢 | 86% | ▰▰▰▱▱▰▰▱▰▰▰▰▰▰ | 704x576 |
+| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | Palembang | 🟢 | 67% | ▰▰▰▱▰▰▱▱▰ | 1280x720 |
 | Lampung 180+000 A | Tol Lampung | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Lampung 180+000 B | Tol Lampung | 🟢 | 96% | ▰▰▰▱▰▰▰▰▰▰▰▰▰▰ | — |
+| Lampung 180+000 B | Tol Lampung | 🟢 | 97% | ▰▰▱▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Lampung 181+000 A | Tol Lampung | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Lampung 181+000 B | Tol Lampung | 🟢 | 96% | ▰▰▰▱▰▰▰▰▰▰▰▰▰▰ | — |
-| Palindra 01+600 A | Tol Palindra | 🟢 | 96% | ▰▱▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Lampung 181+000 B | Tol Lampung | 🟢 | 97% | ▰▰▱▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Palindra 01+600 A | Tol Palindra | 🟢 | 97% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Palindra 01+600 B | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Palindra 02+600 A | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Palindra 02+600 B | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Palindra 03+600 A | Tol Palindra | 🟢 | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Palindra 03+600 A | Tol Palindra | 🟢 | 97% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Palindra 03+600 B | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Palindra 04+600 B | Tol Palindra | 🟢 | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Palindra 04+600 B | Tol Palindra | 🟢 | 97% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Palindra 05+600 A | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Palindra 05+600 B | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | PALINDRA Gate Pemulutan | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| PALINDRA GT Indralaya | Tol Palindra | 🟢 | 93% | ▰▰▰▱▰▰▰▰▰▰▰▰▰▰ | — |
-| PALINDRA GT KTM RAMBUTAN | Tol Palindra | 🟢 | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| PALINDRA IC KTM | Tol Palindra | 🟢 | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| PALINDRA IC Pemulutan | Tol Palindra | 🟢 | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA Gate Palembang | Tol Palindra | 🟢 | 88% | ▰▰▰▰▰▱▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA Gate Pemulutan | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA GT Indralaya | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA GT KTM RAMBUTAN | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA IC KTM | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA IC Pemulutan | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA KM 01+600 A | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA KM 01+600 B | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA KM 05+600 A | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA KM 05+600 B | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA KM 10+000 A | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA KM 10+000 B | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA KM 14+700 A | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA KM 14+700 B | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA KM 18+300 A | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA KM 18+300 B | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰ | — |
+| PALINDRA GT Indralaya | Tol Palindra | 🟢 | 93% | ▰▰▱▰▰▰▰▰▰▰▰▰▰▰ | — |
+| PALINDRA GT KTM RAMBUTAN | Tol Palindra | 🟢 | 97% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| PALINDRA IC KTM | Tol Palindra | 🟢 | 97% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| PALINDRA IC Pemulutan | Tol Palindra | 🟢 | 97% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA Gate Palembang | Tol Palindra | 🟢 | 89% | ▰▰▰▰▰▱▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA Gate Pemulutan | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA GT Indralaya | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA GT KTM RAMBUTAN | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA IC KTM | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA IC Pemulutan | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA KM 01+600 A | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA KM 01+600 B | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA KM 05+600 A | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA KM 05+600 B | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA KM 10+000 A | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA KM 10+000 B | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA KM 14+700 A | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA KM 14+700 B | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA KM 18+300 A | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA KM 18+300 B | Tol Palindra | 🟢 | 100% | ▰▰▰▰▰▰▰▰▰ | — |
 <!-- STATUS:END -->
 
 ## 🖼️ Visual

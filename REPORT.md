@@ -1,6 +1,6 @@
-# Laporan — 2026-11-29T10:42:47Z
+# Laporan — 2026-11-29T16:37:50Z
 
-- **50** · 🟢48 · 🔴2 · hapus 17
+- **50** · 🟢49 · 🔴1 · hapus 17
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -21,8 +21,7 @@
 | CCTV Kambang Iwak | 🆕 NEW | sumber |
 | CCTV KANTIN/MUSHOLA/HALAMAN PARKIR PTA Palembang | 🆕 NEW | sumber |
 | CCTV PTSP PTA Palembang | 🆕 NEW | sumber |
-| CCTV Darma Agung | ⚠️ FAIL | segmen 404 (1/3) |
-| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | ⚠️ FAIL | URLError: <urlopen error [Errno 111] Connection refused> (2/3) |
+| CCTV Pasar 16 | ⚠️ FAIL | segmen 404 (1/3) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
