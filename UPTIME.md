@@ -1,11 +1,10 @@
-# UPTIME & Kualitas — 29 Nov 2026 17:12 WIB
+# UPTIME & Kualitas — 29 Nov 2026 17:42 WIB
 
 ## 🏆 Paling stabil
 | Kamera | Uptime | Riwayat |
 |---|---|---|
 | CCTV Benteng Kuto Besak | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
-| CCTV DEPAN DISDUKCAPIL | 100% | ▰▰▰▰▰▰ |
-| CCTV Darma Agung | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰ |
+| CCTV DEPAN DISDUKCAPIL | 100% | ▰▰▰▰▰▰▰ |
 | Lampung 180+000 A | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
 | Lampung 181+000 A | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
 | Palindra 01+600 B | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
@@ -13,20 +12,21 @@
 | Palindra 02+600 B | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
 | Palindra 03+600 B | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
 | Palindra 05+600 A | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
+| Palindra 05+600 B | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
 
 ## ⚠️ Paling sering mati
 | Kamera | Uptime | Riwayat |
 |---|---|---|
-| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 71% | ▰▰▰▱▰▰▱ |
-| CCTV Pasar 16 | 74% | ▱▰▰▰▰▱▰▰▰▱▱▰▱▰ |
-| CCTV KM 12 | 78% | ▰▰▰▰▰▱▰▰▰▰▰▰▰▰ |
-| CCTV Masjid Agung | 81% | ▰▰▰▰▰▰▰▰▰▰▰▰▱▰ |
-| CCTV Simpang Macan Lindungan | 81% | ▰▰▰▰▰▰▰▰▰▱▰▱▰▰ |
-| CCTV Lampu Merah Kol Atmo | 81% | ▰▰▰▰▰▰▱▰▰▰▰▰▰▰ |
-| CCTV Punti Kayu | 83% | ▰▱▰▰▰▰ |
-| CCTV Plaza 7 Ulu | 85% | ▰▰▰▰▰▱▱▰▰▱▰▰▰▰ |
-| CCTV SP Samsat | 85% | ▰▰▰▰▰▱▰▰▰▱▰▰▰▰ |
-| CCTV Simpang Polda | 85% | ▰▰▰▰▰▰▰▰▰▱▰▰▰▰ |
+| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 62% | ▰▰▰▱▰▰▱▱ |
+| CCTV Pasar 16 | 75% | ▰▰▰▰▱▰▰▰▱▱▰▱▰▰ |
+| CCTV KM 12 | 79% | ▰▰▰▰▱▰▰▰▰▰▰▰▰▰ |
+| CCTV Masjid Agung | 82% | ▰▰▰▰▰▰▰▰▰▰▰▱▰▰ |
+| CCTV Simpang Macan Lindungan | 82% | ▰▰▰▰▰▰▰▰▱▰▱▰▰▰ |
+| CCTV Lampu Merah Kol Atmo | 82% | ▰▰▰▰▰▱▰▰▰▰▰▰▰▰ |
+| CCTV Plaza 7 Ulu | 86% | ▰▰▰▰▱▱▰▰▱▰▰▰▰▰ |
+| CCTV Punti Kayu | 86% | ▰▱▰▰▰▰▰ |
+| CCTV SP Samsat | 86% | ▰▰▰▰▱▰▰▰▱▰▰▰▰▰ |
+| CCTV Simpang Polda | 86% | ▰▰▰▰▰▰▰▰▱▰▰▰▰▰ |
 
 ## 🔁 Flapping
 - CCTV Lampu Merah Kol Atmo (7 transisi)
@@ -42,7 +42,7 @@
 - CCTV Plaza 7 Ulu (6 transisi)
 
 ## 📺 Kualitas
-- Total bitrate ≈ **18312 kbps**
+- Total bitrate ≈ **16611 kbps**
 | Resolusi | Jumlah |
 |---|---|
 | ? | 35 |
