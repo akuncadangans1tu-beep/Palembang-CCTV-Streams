@@ -94,6 +94,7 @@ Playlist CCTV publik **Kota Palembang & koridor tol Sumatera** (HLS stabil), dir
 
 ## 🖼️ Visual
 ![Coverage](assets/map.png)
+![Coverage Kota](assets/map-kota.png)
 ![Uptime](assets/uptime.png)
 ![Heatmap](assets/heatmap.png)
 ![Donut uptime](assets/donut.png)
