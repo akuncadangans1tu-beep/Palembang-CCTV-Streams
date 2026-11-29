@@ -14,7 +14,10 @@
 https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/streams.m3u8
 ```
 
-Mirror CDN: `https://cdn.jsdelivr.net/gh/akuncadangans1tu-beep/Palembang-CCTV-Streams@main/streams.m3u8`
+## 🌐 Mirrors:
+`https://cdn.jsdelivr.net/gh/akuncadangans1tu-beep/Palembang-CCTV-Streams@main/streams.m3u8`
+
+`https://palembang-cctv-streams.akuncadangans1tu.workers.dev/streams.m3u8`
 
 ![QR](https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https%3A%2F%2Fraw.githubusercontent.com%2Fakuncadangans1tu-beep%2FPalembang-CCTV-Streams%2Fmain%2Fstreams.m3u8)
 <!-- LINKS:END -->
