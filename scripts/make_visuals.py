@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Visual: --map --chart --heatmap --mosaic --banner --postcard --donut; tanpa flag = semua kecuali postcard.
-Peta coverage kini memakai basemap OSM/CARTO (contextily)."""
+Peta coverage memakai basemap gratis tanpa API key (Esri imagery / OSM)."""
 import argparse, json, csv, random, urllib.request
 from pathlib import Path
 from datetime import datetime, timezone, timedelta, date as ddate
@@ -67,10 +67,19 @@ def aqi_cat(v):
 def _basemap(ax):
     try:
         import contextily as cx
-        cx.add_basemap(ax, crs="EPSG:4326", source=cx.providers.CartoDB.DarkMatter, zoom="auto")
-        return True
+        # Urutan: citra satelit Esri (gelap, tanpa key) -> OSM -> Esri street
+        sources = [cx.providers.Esri.WorldImagery,
+                   cx.providers.OpenStreetMap.Mapnik,
+                   cx.providers.Esri.WorldStreetMap]
+        for src in sources:
+            try:
+                cx.add_basemap(ax, crs="EPSG:4326", source=src, zoom="auto")
+                return True
+            except Exception as e:
+                print("[warn] basemap gagal:", getattr(src, "name", src), e)
+        return False
     except Exception as e:
-        print("[warn] basemap OSM gagal, pakai peta polos:", e)
+        print("[warn] contextily tidak tersedia:", e)
         return False
 
 def _draw(pts, fn, title):
@@ -89,7 +98,7 @@ def _draw(pts, fn, title):
         ax.tick_params(colors="white"); ax.grid(alpha=.2)
     ax.set_title(title, color="white")
     for sp in ax.spines.values(): sp.set_color("#333")
-    fig.text(0.01, 0.01, "© OpenStreetMap contributors © CARTO", color="#777", fontsize=6)
+    fig.text(0.01, 0.01, "© OpenStreetMap contributors · © Esri · imagery & tiles penyedia terkait", color="#777", fontsize=6)
     fig.savefig(A / fn, bbox_inches="tight"); plt.close(fig)
 
 def pmap():
