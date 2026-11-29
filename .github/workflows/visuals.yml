@@ -1,6 +1,6 @@
 name: Visuals
 on:
-  schedule: [{cron: "0 21 * * 0"}]   # Minggu 04:00 WIB
+  schedule: [{cron: "0 21 * * 0"}]
   workflow_dispatch:
 permissions: {contents: write}
 jobs:
@@ -10,12 +10,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install matplotlib pillow
-      - name: Visual (map, chart, heatmap, donut, mosaic, banner)
+      - run: pip install matplotlib pillow contextily
+      - name: Visual (map OSM, chart, heatmap, donut, mosaic, banner)
         run: python scripts/make_visuals.py
       - name: Postcard
         run: python scripts/make_visuals.py --postcard
-      - name: Snapshot Wayback Machine + ARCHIVE.md
+      - name: Snapshot Wayback + ARCHIVE.md
         continue-on-error: true
         run: python scripts/archive_wayback.py
       - name: Commit & push
@@ -23,9 +23,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/ ARCHIVE.md
-          if git diff --cached --quiet; then
-            echo "Tidak ada perubahan visual/arsip."
-          else
+          if git diff --cached --quiet; then echo "Tidak ada perubahan."; else
             git commit -m "chore: refresh visuals + postcard + archive"
             git pull --rebase origin main --no-edit || git rebase --abort
             git push
