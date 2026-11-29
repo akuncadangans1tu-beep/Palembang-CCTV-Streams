@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Enrich: #1 checksum+version, #5 perubahan resolusi, #6 health score, #7 week-over-week."""
+"""Enrich: checksum+version, perubahan resolusi, health score, week-over-week, salinan teks."""
 import json, hashlib, csv
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
@@ -12,8 +12,11 @@ def flap(rec): return sum(1 for a, b in zip(rec, rec[1:]) if a != b)
 
 def main():
     now = datetime.now(timezone.utc)
-    # #1 checksum + version tag
     pf = Path("streams.m3u8")
+    # Salinan .txt supaya mirror jsDelivr tampil sebagai TEKS di browser (bukan video)
+    if pf.exists():
+        Path("streams.txt").write_bytes(pf.read_bytes())
+    # checksum + version tag
     if pf.exists():
         h = hashlib.sha256(pf.read_bytes()).hexdigest()
         Path("streams.m3u8.sha256").write_text(f"{h}  streams.m3u8\n", encoding="utf-8")
@@ -24,7 +27,7 @@ def main():
         meta["sha256"] = h; meta["updated"] = now.strftime("%Y-%m-%dT%H:%M:%SZ")
         Path("playlist.meta.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
         Path("VERSION").write_text(meta["version"] + "\n", encoding="utf-8")
-    # #5 deteksi perubahan resolusi -> changelog
+    # deteksi perubahan resolusi -> changelog
     status = load("status.json", {"summary": {}, "streams": []})
     hist = load("history.json", {})
     prev = load("resolutions.json", {})
@@ -40,7 +43,7 @@ def main():
         body = old.split("\n", 1)[1] if "\n" in old else ""
         L = [f"## {now.strftime('%Y-%m-%d')} (resolusi)"] + [f"- 📺 **RESOLUTION**: {n} — {o} -> {c}" for n, o, c in changes]
         p.write_text("# Changelog\n" + "\n".join(L) + "\n" + body, encoding="utf-8")
-    # #6 health score komposit
+    # health score
     for s in status["streams"]:
         h = hist.get(s["key"], {})
         up = s.get("uptime_pct", 100); fl = flap(h.get("recent", []))
@@ -55,7 +58,7 @@ def main():
     for i, s in enumerate(rows, 1):
         L.append(f"| {i} | {s['name']} | {s.get('health',0)} | {s.get('uptime_pct',0)}% | {s.get('resolution') or '—'} |")
     Path("HEALTH.md").write_text("\n".join(L) + "\n", encoding="utf-8")
-    # #7 week-over-week
+    # week-over-week
     per = {}
     p = Path("data/uptime.csv")
     if p.exists():
@@ -83,7 +86,7 @@ def main():
     L += ["", "## Menurun", "| Kamera | Sebelumnya | Sekarang | Δ |", "|---|---|---|---|"]
     L += [f"| {n} | {pv:.0f}% | {c:.0f}% | {d:.0f} |" for n, pv, c, d in dn] or ["| (tidak ada) | | | |"]
     Path("WOW.md").write_text("\n".join(L) + "\n", encoding="utf-8")
-    print("[✓] enrich: checksum+version, resolusi, health, wow")
+    print("[✓] enrich: streams.txt, checksum+version, resolusi, health, wow")
 
 if __name__ == "__main__":
     main()
