@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Visual: --map --chart --heatmap --mosaic --banner --postcard --donut; tanpa flag = semua kecuali postcard.
-Postcard kini附带 cuaca + kualitas udara (Open-Meteo, gratis tanpa key)."""
+Peta coverage kini memakai basemap OSM/CARTO (contextily)."""
 import argparse, json, csv, random, urllib.request
 from pathlib import Path
 from datetime import datetime, timezone, timedelta, date as ddate
@@ -64,15 +64,42 @@ def aqi_cat(v):
     if v <= 300: return "Sangat tidak sehat"
     return "Berbahaya"
 
-def pmap():
+def _basemap(ax):
+    try:
+        import contextily as cx
+        cx.add_basemap(ax, crs="EPSG:4326", source=cx.providers.CartoDB.DarkMatter, zoom="auto")
+        return True
+    except Exception as e:
+        print("[warn] basemap OSM gagal, pakai peta polos:", e)
+        return False
+
+def _draw(pts, fn, title):
     plt = _plt()
-    pts = [(s["lng"], s["lat"], s["ok"]) for s in S["streams"] if s.get("lat") and s.get("lng")]
-    if not pts: placeholder("map.png", "Peta menunggu data koordinat"); return
-    fig, ax = plt.subplots(figsize=(8, 8), dpi=110); fig.patch.set_facecolor("#0b0f14"); ax.set_facecolor("#0b0f14")
-    for x, y, ok in pts: ax.scatter(x, y, c="#22c55e" if ok else "#ef4444", s=40, edgecolors="white", linewidths=.5)
-    ax.set_title("Coverage CCTV Palembang", color="white"); ax.tick_params(colors="white"); ax.grid(alpha=.2)
+    lons = [p[0] for p in pts]; lats = [p[1] for p in pts]
+    fig, ax = plt.subplots(figsize=(10, 10), dpi=110)
+    fig.patch.set_facecolor("#0b0f14"); ax.set_facecolor("#0b0f14")
+    ax.scatter(lons, lats, c=["#22c55e" if p[2] else "#ef4444" for p in pts],
+               s=45, edgecolors="white", linewidths=.6, zorder=5)
+    pad = 0.05
+    ax.set_xlim(min(lons) - pad, max(lons) + pad)
+    ax.set_ylim(min(lats) - pad, max(lats) + pad)
+    if _basemap(ax):
+        ax.set_xticks([]); ax.set_yticks([])
+    else:
+        ax.tick_params(colors="white"); ax.grid(alpha=.2)
+    ax.set_title(title, color="white")
     for sp in ax.spines.values(): sp.set_color("#333")
-    fig.savefig(A / "map.png", bbox_inches="tight"); plt.close(fig)
+    fig.text(0.01, 0.01, "© OpenStreetMap contributors © CARTO", color="#777", fontsize=6)
+    fig.savefig(A / fn, bbox_inches="tight"); plt.close(fig)
+
+def pmap():
+    pts = [(s["lng"], s["lat"], s["ok"]) for s in S["streams"] if s.get("lat") and s.get("lng")]
+    if not pts:
+        placeholder("map.png", "Peta menunggu data koordinat"); placeholder("map-kota.png", "Peta kota menunggu data"); return
+    _draw(pts, "map.png", "Coverage CCTV Palembang & Ruas Tol")
+    city = [(s["lng"], s["lat"], s["ok"]) for s in S["streams"]
+            if s.get("lat") and s.get("lng") and s["key"].startswith("plb-")]
+    if city: _draw(city, "map-kota.png", "Coverage CCTV Kota Palembang")
 
 def chart():
     plt = _plt(); day = _daily(); ks = sorted(day)[-30:]
