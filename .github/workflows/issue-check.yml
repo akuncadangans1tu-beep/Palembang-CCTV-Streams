@@ -1,17 +1,16 @@
-name: Issue Stream Check
+name: Issue Automation
 on:
   issues: {types: [opened, edited]}
-  schedule: [{cron: "0 21 * * *"}]   # 04:00 WIB harian
+  schedule: [{cron: "0 21 * * *"}]
   workflow_dispatch:
-permissions: {issues: write, contents: read}
+permissions: {contents: write, issues: write}
 jobs:
-  check:
+  automate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - name: Cek URL di issue usulan
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/check_issue_streams.py
+      - name: Automasi issue usul & hapus
+        env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
+        run: python scripts/issue_automation.py
