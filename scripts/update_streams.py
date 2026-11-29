@@ -256,9 +256,32 @@ def write_m3u(p, es):
     Path(p).write_text("\n".join(L) + "\n", encoding="utf-8")
 
 def merge(es, cat):
+    try: blk = json.loads(Path("scripts/blocklist.json").read_text(encoding="utf-8"))
+    except Exception: blk = {"urls": [], "keys": []}
+    bu_, bk_ = set(blk.get("urls", [])), set(blk.get("keys", []))
+    cat = {k: v for k, v in cat.items() if v["url"] not in bu_ and k not in bk_}
     rep = []; bk = {e["key"]: e for e in es}; bu, bn = {}, {}
     for e in es:
         if not e["attrs"].get("tvg-id"): bu.setdefault(e["url"], e); bn.setdefault(norm(e["name"]), e)
+    def sync(e, i):
+        e["attrs"]["group-title"] = i["group"]; e["attrs"]["tvg-logo"] = logo(i["key"]); e["extra"] = list(i.get("extra", [])); e["lat"], e["lng"] = i.get("lat"), i.get("lng")
+    seen = set()
+    for k, i in cat.items():
+        if i["url"] in seen: continue
+        seen.add(i["url"]); e = bk.get(k)
+        if e is not None:
+            if e["url"] != i["url"]: rep.append((e["name"], "UPDATED", i["url"])); e["url"] = i["url"]
+            sync(e, i); continue
+        e = bu.pop(i["url"], None)
+        if e is not None:
+            bn.pop(norm(e["name"]), None); e["key"] = k; e["attrs"]["tvg-id"] = k; sync(e, i); bk[k] = e
+            rep.append((e["name"], "ADOPTED", k)); continue
+        e = bn.pop(norm(i["name"]), None)
+        if e is not None:
+            bu.pop(e["url"], None); old = e["url"]; e["key"] = k; e["url"] = i["url"]; e["attrs"]["tvg-id"] = k; sync(e, i); bk[k] = e
+            rep.append((e["name"], "MIGRATED", f"{old} -> {i['url']}")); continue
+        e = from_cat(i); bk[k] = e; es.append(e); rep.append((e["name"], "NEW", "sumber"))
+    return rep
     def sync(e, i):
         e["attrs"]["group-title"] = i["group"]; e["attrs"]["tvg-logo"] = logo(i["key"]); e["extra"] = list(i.get("extra", [])); e["lat"], e["lng"] = i.get("lat"), i.get("lng")
     seen = set()
