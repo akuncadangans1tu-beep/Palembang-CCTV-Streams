@@ -1,4 +1,4 @@
-# 🩺 Health Score — 29 Nov 2026 05:27 UTC
+# 🩺 Health Score — 29 Nov 2026 10:12 UTC
 
 _score = uptime − 5×flapping + bonus resolusi (1080p +10, 720p +5), clamp 0–100._
 
@@ -39,18 +39,18 @@ _score = uptime − 5×flapping + bonus resolusi (1080p +10, 720p +5), clamp 0�
 | 33 | PALINDRA GT KTM RAMBUTAN | 86 | 96% | — |
 | 34 | PALINDRA IC KTM | 86 | 96% | — |
 | 35 | PALINDRA IC Pemulutan | 86 | 96% | — |
-| 36 | Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 78 | 83% | 1280x720 |
-| 37 | Tol Palembang Indralaya - PALINDRA Gate Palembang | 78 | 83% | — |
-| 38 | PALINDRA GT Indralaya | 72 | 92% | — |
-| 39 | CCTV Punti Kayu | 70 | 80% | 704x576 |
-| 40 | CCTV SP Charitas | 68 | 88% | 1920x1080 |
-| 41 | CCTV Simpang Angkatan 45 | 58 | 88% | 704x576 |
-| 42 | CCTV Lapangan Parkir Pasar 16 | 58 | 88% | 704x576 |
-| 43 | CCTV Masjid Agung | 56 | 81% | 1920x1080 |
-| 44 | CCTV SP Samsat | 55 | 85% | 1920x1080 |
-| 45 | CCTV Plaza 7 Ulu | 55 | 85% | 704x576 |
+| 36 | Tol Palembang Indralaya - PALINDRA Gate Palembang | 76 | 86% | — |
+| 37 | CCTV Punti Kayu | 73 | 83% | 704x576 |
+| 38 | PALINDRA GT Indralaya | 73 | 93% | — |
+| 39 | CCTV SP Charitas | 69 | 89% | 1920x1080 |
+| 40 | CCTV Simpang Angkatan 45 | 59 | 89% | 704x576 |
+| 41 | CCTV Lapangan Parkir Pasar 16 | 59 | 89% | 704x576 |
+| 42 | Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 56 | 71% | — |
+| 43 | CCTV SP Samsat | 55 | 85% | 1920x1080 |
+| 44 | CCTV Plaza 7 Ulu | 55 | 85% | 704x576 |
+| 45 | CCTV Masjid Agung | 51 | 81% | 1920x1080 |
 | 46 | CCTV Lampu Merah Kol Atmo | 46 | 81% | 704x576 |
 | 47 | CCTV Simpang Polda | 45 | 85% | 704x576 |
-| 48 | CCTV KM 12 | 32 | 77% | 704x576 |
+| 48 | CCTV KM 12 | 33 | 78% | 704x576 |
 | 49 | CCTV Simpang Macan Lindungan | 31 | 81% | 704x576 |
-| 50 | CCTV Pasar 16 | 18 | 73% | 704x576 |
+| 50 | CCTV Pasar 16 | 14 | 74% | 704x576 |
