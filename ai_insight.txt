@@ -1,0 +1,1 @@
+Total 50 kamera, live 49, offline 1. Frame blank 0, beku 0, anomali 3. Pantau kamera ber-flag anomali untuk verifikasi manual.
