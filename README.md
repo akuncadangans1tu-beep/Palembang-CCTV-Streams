@@ -102,6 +102,12 @@ Playlist CCTV publik **Kota Palembang & koridor tol Sumatera** (HLS stabil), dir
 ![Mosaic](assets/mosaic.jpg)
 ![Postcard](assets/postcard.jpg)
 
+## 🔗 Komunitas
+- 💬 [Discussions / Showcase](../../discussions)
+- ⭐ [Star history](https://star-history.com/#akuncadangans1tu-beep/Palembang-CCTV-Streams&Date)
+
+[![Star History Chart](https://api.star-history.com/svg?repos=akuncadangans1tu-beep/Palembang-CCTV-Streams&type=Date)](https://star-history.com/#akuncadangans1tu-beep/Palembang-CCTV-Streams&Date)
+
 ## 📦 Data & laporan
 [UPTIME.md](UPTIME.md) · [HEALTH.md](HEALTH.md) · [WOW.md](WOW.md) · [CHANGELOG.md](CHANGELOG.md) · [feed.xml](feed.xml) (RSS) · [data/uptime.csv](data/uptime.csv) · [status.json](status.json) · [playlist.json](playlist.json) · [REPORT.md](REPORT.md) · [VERSION](VERSION) · [streams.m3u8.sha256](streams.m3u8.sha256) · [ARCHIVE.md](ARCHIVE.md)
 
