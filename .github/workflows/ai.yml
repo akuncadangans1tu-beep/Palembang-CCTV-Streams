@@ -1,0 +1,27 @@
+name: AI Analysis
+on:
+  schedule: [{cron: "0 22 * * 0"}]   # Minggu 05:00 WIB
+  workflow_dispatch:
+permissions: {contents: write}
+jobs:
+  ai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install --extra-index-url https://download.pytorch.org/whl/cpu torch transformers scikit-learn pillow numpy
+      - name: AI analysis
+        env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
+        run: python scripts/ai_analysis.py
+      - name: Commit & push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add AI.md data/ai.json ai_insight.txt ai/prev_hashes.json README.en.md
+          if git diff --cached --quiet; then echo "Tidak ada perubahan."; else
+            git commit -m "chore: AI analysis mingguan"
+            git pull --rebase origin main --no-edit || git rebase --abort
+            git push
+          fi
