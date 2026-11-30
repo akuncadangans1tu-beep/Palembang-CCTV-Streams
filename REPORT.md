@@ -1,4 +1,4 @@
-# Laporan — 2026-11-29T16:37:50Z
+# Laporan — 2026-11-30T01:42:53Z
 
 - **50** · 🟢49 · 🔴1 · hapus 17
 
@@ -21,7 +21,7 @@
 | CCTV Kambang Iwak | 🆕 NEW | sumber |
 | CCTV KANTIN/MUSHOLA/HALAMAN PARKIR PTA Palembang | 🆕 NEW | sumber |
 | CCTV PTSP PTA Palembang | 🆕 NEW | sumber |
-| CCTV Pasar 16 | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Pasar 16 | ⚠️ FAIL | segmen 404 (2/3) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
