@@ -102,7 +102,8 @@ Playlist CCTV publik **Kota Palembang & koridor tol Sumatera** (HLS stabil), dir
 ![Mosaic](assets/mosaic.jpg)
 ![Postcard](assets/postcard.jpg)
 
-## 🔗 Komunitas
+## 🔗 Coba & Komunitas
+- 🖥️ [**Nonton langsung di browser**](https://palembang-cctv-streams.akuncadangans1tu.workers.dev/watch)
 - 💬 [Discussions / Showcase](../../discussions)
 - ⭐ [Star history](https://star-history.com/#akuncadangans1tu-beep/Palembang-CCTV-Streams&Date)
 
