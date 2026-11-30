@@ -1,0 +1,13 @@
+language: "id"
+reviews:
+  profile: "chill"
+  auto_review:
+    enabled: true
+    drafts: false
+  path_instructions:
+    - path: "scripts/**"
+      instructions: "Fokus keamanan (SSRF, injeksi CSV, validasi URL), efisiensi, dan kompatibilitas Python 3.9+."
+    - path: ".github/workflows/**"
+      instructions: "Cek permissions minimal, pin versi action, dan pastikan secret tidak bocor."
+chat:
+  auto_reply: true
