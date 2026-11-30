@@ -1,9 +1,9 @@
-# UPTIME & Kualitas — 30 Nov 2026 17:00 WIB
+# UPTIME & Kualitas — 01 Dec 2026 03:38 WIB
 
 ## 🏆 Paling stabil
 | Kamera | Uptime | Riwayat |
 |---|---|---|
-| CCTV Kambang Iwak | 100% | ▰▰ |
+| CCTV Kambang Iwak | 100% | ▰▰▰ |
 | Lampung 180+000 A | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
 | Lampung 181+000 A | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
 | Palindra 01+600 B | 100% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
@@ -17,35 +17,34 @@
 ## ⚠️ Paling sering mati
 | Kamera | Uptime | Riwayat |
 |---|---|---|
-| CCTV Pasar 16 | 72% | ▱▰▰▰▱▱▰▱▰▰▱▱▰▰ |
-| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 75% | ▰▰▰▱▰▰▱▱▰▰▰▰ |
-| CCTV Masjid Agung | 78% | ▰▰▰▰▰▰▰▱▰▰▰▰▱▱ |
-| CCTV KM 12 | 81% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ |
-| CCTV SP Samsat | 81% | ▱▰▰▰▱▰▰▰▰▰▰▰▱▱ |
-| CCTV Simpang Polda | 81% | ▰▰▰▰▱▰▰▰▰▰▰▰▱▱ |
-| CCTV Lampu Merah Kol Atmo | 81% | ▰▱▰▰▰▰▰▰▰▰▰▰▰▱ |
-| CCTV Simpang Macan Lindungan | 84% | ▰▰▰▰▱▰▱▰▰▰▰▰▰▰ |
-| CCTV Plaza 7 Ulu | 88% | ▱▱▰▰▱▰▰▰▰▰▰▰▰▰ |
-| CCTV SP Charitas | 91% | ▱▰▰▰▱▰▰▰▰▰▰▰▰▰ |
+| CCTV Pasar 16 | 70% | ▰▰▰▱▱▰▱▰▰▱▱▰▰▱ |
+| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 77% | ▰▰▰▱▰▰▱▱▰▰▰▰▰ |
+| CCTV Masjid Agung | 79% | ▰▰▰▰▰▰▱▰▰▰▰▱▱▰ |
+| CCTV Lampu Merah Kol Atmo | 79% | ▱▰▰▰▰▰▰▰▰▰▰▰▱▱ |
+| CCTV KM 12 | 82% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
+| CCTV Simpang Polda | 82% | ▰▰▰▱▰▰▰▰▰▰▰▱▱▰ |
+| CCTV Simpang Macan Lindungan | 85% | ▰▰▰▱▰▱▰▰▰▰▰▰▰▰ |
+| CCTV Plaza 7 Ulu | 88% | ▱▰▰▱▰▰▰▰▰▰▰▰▰▰ |
+| CCTV SP Charitas | 88% | ▰▰▰▱▰▰▰▰▰▰▰▰▰▱ |
+| CCTV Lapangan Parkir Pasar 16 | 88% | ▰▱▰▱▰▰▰▰▰▰▰▰▰▱ |
 
 ## 🔁 Flapping
-- CCTV Lampu Merah Kol Atmo (7 transisi)
+- CCTV Lampu Merah Kol Atmo (6 transisi)
 - CCTV Simpang Angkatan 45 (6 transisi)
-- CCTV Simpang Macan Lindungan (9 transisi)
-- CCTV Simpang Polda (9 transisi)
-- CCTV Masjid Agung (9 transisi)
-- CCTV SP Samsat (9 transisi)
-- CCTV KM 12 (7 transisi)
-- CCTV Lapangan Parkir Pasar 16 (6 transisi)
+- CCTV Simpang Macan Lindungan (8 transisi)
+- CCTV Simpang Polda (10 transisi)
+- CCTV Masjid Agung (10 transisi)
+- CCTV KM 12 (6 transisi)
+- CCTV Lapangan Parkir Pasar 16 (7 transisi)
 - CCTV SP Charitas (6 transisi)
-- CCTV Pasar 16 (12 transisi)
+- CCTV Pasar 16 (13 transisi)
 - CCTV Plaza 7 Ulu (6 transisi)
 
 ## 📺 Kualitas
-- Total bitrate ≈ **16945 kbps**
+- Total bitrate ≈ **15882 kbps**
 | Resolusi | Jumlah |
 |---|---|
-| ? | 35 |
+| ? | 34 |
 | 704x576 | 13 |
 | 1920x1080 | 2 |
 | 1280x720 | 1 |
