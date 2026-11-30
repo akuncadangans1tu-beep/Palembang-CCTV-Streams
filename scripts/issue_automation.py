@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Otomasi issue: usul kamera baru (verifikasi->tambah->tutup) & hapus stream (verifikasi->hapus/tolak->tutup).
-Butuh GITHUB_TOKEN + permissions contents:write, issues:write."""
-import os, re, json, sys, subprocess, urllib.request
+Menolak stream TV/radio (punya audio) karena repo khusus CCTV publik. Butuh GITHUB_TOKEN + permissions."""
+import os, re, json, ssl, sys, subprocess, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from update_streams import parse_m3u, write_m3u, check, stable, logo, UA, referer
 
@@ -11,6 +11,7 @@ API = f"https://api.github.com/repos/{REPO}"
 PLAYLIST = "streams.m3u8"
 BLOCKLIST = "scripts/blocklist.json"
 MARKER = "<!-- cctv-issue-check -->"
+SSL_CTX = ssl.create_default_context(); SSL_CTX.check_hostname = False; SSL_CTX.verify_mode = ssl.CERT_NONE
 
 def gh(method, path, body=None):
     req = urllib.request.Request(API + path, data=json.dumps(body).encode() if body is not None else None,
@@ -55,6 +56,26 @@ def has_marker_comment(num, status):
     cs = gh("GET", f"/issues/{num}/comments?per_page=100")
     return any(MARKER in (c.get("body") or "") and status in c["body"] for c in cs)
 
+def is_tv_stream(url):
+    """Deteksi channel TV/radio: CCTV publik hampir selalu tanpa audio; TV selalu punya audio."""
+    reasons = []
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Referer": referer(url)})
+        t = urllib.request.urlopen(req, timeout=15, context=SSL_CTX).read(300000).decode("utf-8", "ignore")
+        if re.search(r"#EXT-X-MEDIA[^#]*TYPE=AUDIO", t, re.I):
+            reasons.append("master mendeklarasikan track audio (EXT-X-MEDIA AUDIO)")
+    except Exception:
+        pass
+    try:
+        r = subprocess.run(["ffprobe", "-v", "error", "-headers", f"User-Agent: {UA}\r\nReferer: {referer(url)}\r\n",
+                            "-select_streams", "a", "-show_entries", "stream=codec_type", "-of", "csv=p=0", url],
+                           timeout=25, capture_output=True)
+        if r.returncode == 0 and r.stdout.decode().strip():
+            reasons.append("ffprobe mendeteksi stream audio")
+    except Exception:
+        pass
+    return (len(reasons) > 0), "; ".join(reasons)
+
 def handle_usul(it):
     num = it["number"]; body = it.get("body") or ""
     urls = re.findall(r'https?://[^\s"<>]+?\.m3u8[^\s"<>]*', body)
@@ -71,6 +92,10 @@ def handle_usul(it):
         if not has_marker_comment(num, "GAGAL"):
             comment(num, f"{MARKER}\n❌ **Cek otomatis GAGAL** — `{url}`\nAlasan: {reason}\nPerbaiki URL lalu edit issue ini agar dicek ulang.")
         return
+    tv, why = is_tv_stream(url)
+    if tv:
+        comment(num, f"{MARKER}\n📺 Link ini terdeteksi sebagai **channel TV/radio**, bukan CCTV: {why}.\nRepo ini khusus CCTV publik Palembang & koridor tol. Issue ditutup sebagai *not planned*.")
+        close(num, "not_planned"); return
     name = get_field(body, "Nama Kamera") or slug(url)
     group = get_field(body, "Wilayah") or "Palembang"
     key = "manual-" + slug(name)
@@ -82,7 +107,7 @@ def handle_usul(it):
                "url": url, "key": key})
     write_m3u(PLAYLIST, es)
     git_commit(f"feat: tambah kamera manual {name} (issue #{num})")
-    comment(num, f"{MARKER}\n✅ **DITAMBAH** ke playlist sebagai `{key}` (grup {group.title()}).\nLink lolos cek otomatis. Commit & push selesai. Terima kasih kontribusinya! 🙏")
+    comment(num, f"{MARKER}\n✅ **DITAMBAH** ke playlist sebagai `{key}` (grup {group.title()}).\nLink lolos cek otomatis & bukan stream TV. Commit & push selesai. Terima kasih kontribusinya! 🙏")
     close(num, "completed")
 
 def handle_hapus(it):
