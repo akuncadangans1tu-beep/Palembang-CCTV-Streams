@@ -1,6 +1,6 @@
-# Laporan — 2026-11-30T01:42:53Z
+# Laporan — 2026-11-30T09:22:06Z
 
-- **50** · 🟢49 · 🔴1 · hapus 17
+- **51** · 🟢45 · 🔴6 · hapus 16
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -21,7 +21,12 @@
 | CCTV Kambang Iwak | 🆕 NEW | sumber |
 | CCTV KANTIN/MUSHOLA/HALAMAN PARKIR PTA Palembang | 🆕 NEW | sumber |
 | CCTV PTSP PTA Palembang | 🆕 NEW | sumber |
-| CCTV Pasar 16 | ⚠️ FAIL | segmen 404 (2/3) |
+| CCTV Benteng Kuto Besak | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Simpang Polda | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Masjid Agung | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV SP Samsat | ⚠️ FAIL | HTTP 404 (1/3) |
+| CCTV DEPAN DISDUKCAPIL | ⚠️ FAIL | segmen 404 (1/3) |
+| Tol Palembang Indralaya - PALINDRA Gate Pemulutan | ⚠️ FAIL | segmen 404 (1/3) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
@@ -36,6 +41,5 @@
 | CCTV Kebun Sayur | ❌ REMOVED | baru tapi mati |
 | CCTV SP IP | ❌ REMOVED | baru tapi mati |
 | CCTV Cinde | ❌ REMOVED | baru tapi mati |
-| CCTV Kambang Iwak | ❌ REMOVED | baru tapi mati |
 | CCTV KANTIN/MUSHOLA/HALAMAN PARKIR PTA Palembang | ❌ REMOVED | baru tapi mati |
 | CCTV PTSP PTA Palembang | ❌ REMOVED | baru tapi mati |
