@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Palembang CCTV — Live Viewer</title>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1"></script>
+<style>
+:root{
+  --bg:#070b10; --surface:#0e141b; --surface2:#131c26; --line:#22303d;
+  --ink:#e8f0f6; --muted:#8fa1b0; --green:#22c55e; --red:#ef4444; --amber:#f59e0b; --cyan:#38bdf8; --lime:#a3e635;
+  --glow:0 0 0 1px rgba(56,189,248,.25),0 8px 30px rgba(0,0,0,.5);
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  background-image:radial-gradient(1200px 500px at 80% -10%,rgba(56,189,248,.10),transparent 60%),
+                   radial-gradient(900px 420px at 10% -10%,rgba(34,197,94,.10),transparent 60%);}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:var(--surface)}
+::-webkit-scrollbar-thumb{background:var(--line);border-radius:8px;border:2px solid var(--surface)}
+::-webkit-scrollbar-thumb:hover{background:var(--cyan)}
+header{position:sticky;top:0;z-index:40;backdrop-filter:blur(10px);
+  background:linear-gradient(180deg,rgba(7,11,16,.92),rgba(7,11,16,.75));border-bottom:1px solid var(--line)}
+.hwrap{max-width:1280px;margin:0 auto;padding:12px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px;letter-spacing:.3px}
+.brand .pulse{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.count{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:3px 9px;border-radius:999px;background:var(--surface)}
+.count b{color:var(--green)}
+.spacer{flex:1}
+input[type=search],select,button{background:var(--surface2);color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:8px 11px;font:inherit;outline:none;transition:border-color .15s,box-shadow .15s,transform .05s}
+input[type=search]:focus,select:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(56,189,248,.15)}
+input[type=search]{min-width:200px}
+button{cursor:pointer}
+button:hover{border-color:var(--cyan)}
+button:active{transform:scale(.97)}
+button.primary{background:linear-gradient(135deg,var(--cyan),#0ea5e9);border-color:transparent;color:#04121c;font-weight:600}
+.filters{max-width:1280px;margin:0 auto;padding:10px 16px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.filters label{font-size:12px;color:var(--muted);display:flex;gap:6px;align-items:center}
+main{max-width:1280px;margin:0 auto;padding:8px 16px 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.grid.list{grid-template-columns:1fr}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;transition:transform .15s,border-color .15s,box-shadow .15s;position:relative}
+.card:hover{transform:translateY(-3px);border-color:var(--cyan);box-shadow:var(--glow)}
+.grid.list .card{display:flex;align-items:center}
+.thumb{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,#10202c,#0a141c);overflow:hidden}
+.grid.list .thumb{width:180px;flex:none;aspect-ratio:16/9}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:26px;color:var(--muted)}
+.dot{position:absolute;top:8px;left:8px;width:10px;height:10px;border-radius:50%}
+.dot.on{background:var(--green);box-shadow:0 0 10px var(--green)}
+.dot.off{background:var(--red);box-shadow:0 0 10px var(--red)}
+.meta{padding:10px 12px}
+.meta h3{margin:0 0 6px;font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chips{display:flex;gap:6px;flex-wrap:wrap;font-size:11px;color:var(--muted)}
+.chip{border:1px solid var(--line);border-radius:999px;padding:1px 8px;background:var(--surface2)}
+.chip.up{color:var(--lime);border-color:rgba(163,230,53,.35)}
+.empty{padding:60px 20px;text-align:center;color:var(--muted)}
+.skel{aspect-ratio:16/10;border-radius:14px;background:linear-gradient(100deg,var(--surface) 40%,var(--surface2) 50%,var(--surface) 60%);background-size:200% 100%;animation:sh 1.2s infinite}
+@keyframes sh{to{background-position:-200% 0}}
+.scrim{position:fixed;inset:0;background:rgba(3,6,10,.6);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .2s;z-index:50}
+.scrim.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(560px,100%);background:var(--surface);border-left:1px solid var(--line);z-index:60;transform:translateX(102%);transition:transform .25s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;overflow-y:auto}
+.drawer.open{transform:none}
+.dhead{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;gap:10px;align-items:flex-start}
+.dhead h2{margin:0;font-size:16px}
+.dhead .sub{color:var(--muted);font-size:12px;margin-top:3px}
+.dbody{padding:16px}
+video{width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;border:1px solid var(--line)}
+.pctrl{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.stat{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.stat .v{font-size:16px;font-weight:700}
+.stat .k{font-size:11px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:16px;text-align:center;color:var(--muted);font-size:12px}
+footer a{color:var(--cyan);text-decoration:none}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--surface2);border:1px solid var(--cyan);color:var(--ink);padding:9px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:.2s;z-index:80;font-size:13px}
+.toast.show{opacity:1;transform:translateX(-50%)}
+@media(max-width:640px){ .hwrap{gap:8px} input[type=search]{min-width:140px;flex:1} .stats{grid-template-columns:repeat(3,1fr)} }
+</style>
+</head>
+<body>
+<header><div class="hwrap">
+  <div class="brand"><span class="pulse"></span> Palembang CCTV <span style="color:var(--muted);font-weight:400">Live</span></div>
+  <span class="count" id="count">memuat…</span>
+  <div class="spacer"></div>
+  <input type="search" id="q" placeholder="Cari kamera / grup…" aria-label="Cari">
+  <button id="refresh" title="Muat ulang data">⟳ Refresh</button>
+  <button id="view" title="Ganti tampilan">▦ Grid</button>
+</div></header>
+
+<div class="filters">
+  <label>Grup <select id="fgroup"><option value="all">Semua</option></select></label>
+  <label>Status <select id="fstatus"><option value="all">Semua</option><option value="live">🟢 Live</option><option value="off">🔴 Offline</option></select></label>
+  <label>Urut <select id="fsort"><option value="name">Nama</option><option value="uptime">Uptime ↓</option><option value="group">Grup</option></select></label>
+</div>
+
+<main><div class="grid" id="grid"></div></main>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Pemutar">
+  <div class="dhead">
+    <div style="flex:1"><h2 id="dname">—</h2><div class="sub" id="dsub">—</div></div>
+    <button id="dclose" title="Tutup">✕</button>
+  </div>
+  <div class="dbody">
+    <video id="video" controls playsinline></video>
+    <div class="pctrl">
+      <button id="dmute">🔇 Unmute</button>
+      <button id="dfull">⛶ Fullscreen</button>
+      <button id="dcopy" class="primary">⧉ Copy link</button>
+      <button id="dopen">↗ Buka stream</button>
+      <button id="dprev">← Prev</button>
+      <button id="dnext">Next →</button>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="v" id="dstatus">—</div><div class="k">Status</div></div>
+      <div class="stat"><div class="v" id="duptime">—</div><div class="k">Uptime</div></div>
+      <div class="stat"><div class="v" id="dres">—</div><div class="k">Resolusi</div></div>
+    </div>
+    <p style="color:var(--muted);font-size:12px;margin-top:14px">Stream HLS publik. Jika gambar tidak muncul, kamera sedang gangguan atau diblokir wilayah — coba kamera lain.</p>
+  </div>
+</aside>
+
+<footer>Data: <a href="status.json">status.json</a> · <a href="https://github.com/akuncadangans1tu-beep/Palembang-CCTV-Streams">Repo</a> · Mirror <a href="https://cdn.jsdelivr.net/gh/akuncadangans1tu-beep/Palembang-CCTV-Streams@main/streams.txt">jsDelivr</a></footer>
+<div class="toast" id="toast"></div>
+
+<script>
+var BASES=["","https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main","https://cdn.jsdelivr.net/gh/akuncadangans1tu-beep/Palembang-CCTV-Streams@main"];
+var SEED=[
+ {key:"s1",name:"PALINDRA Gate Palembang",group:"Tol Palindra",ok:true,uptime_pct:100,resolution:"1280x720",url:"https://pub2.hk-opt.com/LiveApp/streams/180147138812973317702348.m3u8"},
+ {key:"s2",name:"PALINDRA KM 10+000 A",group:"Tol Palindra",ok:true,uptime_pct:98,resolution:"1280x720",url:"https://pub2.hk-opt.com/LiveApp/streams/421187275697827865888243.m3u8"},
+ {key:"s3",name:"PALINDRA KM 14+700 B",group:"Tol Palindra",ok:true,uptime_pct:97,resolution:"1280x720",url:"https://pub2.hk-opt.com/LiveApp/streams/470984176555780160791642.m3u8"},
+ {key:"s4",name:"CCTV Masjid Agung",group:"Ilir Timur I",ok:true,uptime_pct:99,resolution:"1920x1080",url:""},
+ {key:"s5",name:"CCTV Benteng Kuto Besak",group:"Ilir Barat I",ok:false,uptime_pct:80,resolution:"704x576",url:""},
+ {key:"s6",name:"Lampung 180+000 A",group:"Tol Lampung",ok:true,uptime_pct:96,resolution:"1280x720",url:""}
+];
+var DATA=[],BASE="",view="grid",cur=-1,hls=null,list=[];
+var $=function(id){return document.getElementById(id)};
+function toast(m){var t=$("toast");t.textContent=m;t.classList.add("show");setTimeout(function(){t.classList.remove("show")},1800)}
+function skeleton(){$("grid").innerHTML=Array(8).fill('<div class="skel"></div>').join("")}
+async function load(){
+  skeleton();
+  for(var i=0;i<BASES.length;i++){
+    try{
+      var r=await fetch(BASES[i]+"/status.json",{cache:"no-store"});
+      if(!r.ok)continue;
+      var d=await r.json();
+      if(d&&d.streams&&d.streams.length){DATA=d.streams;BASE=BASES[i];break}
+    }catch(e){}
+  }
+  if(!DATA.length){DATA=SEED;BASE=BASES[1]}
+  var gs={};DATA.forEach(function(s){gs[s.group||"Lain"]=1});
+  var fg=$("fgroup");fg.innerHTML='<option value="all">Semua</option>'+Object.keys(gs).sort().map(function(g){return '<option>'+g+'</option>'}).join("");
+  render();
+}
+function filtered(){
+  var q=$("q").value.toLowerCase(),g=$("fgroup").value,st=$("fstatus").value,so=$("fsort").value;
+  var a=DATA.filter(function(s){
+    if(g!=="all"&&(s.group||"Lain")!==g)return false;
+    if(st==="live"&&!s.ok)return false;
+    if(st==="off"&&s.ok)return false;
+    if(q&&((s.name||"")+" "+(s.group||"")).toLowerCase().indexOf(q)<0)return false;
+    return true;
+  });
+  a.sort(function(x,y){
+    if(so==="uptime")return (y.uptime_pct||0)-(x.uptime_pct||0);
+    if(so==="group")return (x.group||"").localeCompare(y.group||"")||(x.name||"").localeCompare(y.name||"");
+    return (x.name||"").localeCompare(y.name||"");
+  });
+  return a;
+}
+function render(){
+  list=filtered();
+  var live=DATA.filter(function(s){return s.ok}).length;
+  $("count").innerHTML="<b>"+live+"</b> live / "+DATA.length+" kamera";
+  var g=$("grid");
+  if(!list.length){g.innerHTML='<div class="empty" style="grid-column:1/-1">Tidak ada kamera cocok.<br><br><button onclick="clearF()">Reset filter</button></div>';return}
+  g.innerHTML=list.map(function(s,i){
+    var img=BASE+"/thumbs/"+s.key+".jpg";
+    return '<article class="card" data-i="'+i+'" tabindex="0">'
+      +'<div class="thumb"><img loading="lazy" src="'+img+'" alt="" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\'"><span class="ph" style="display:none">📹</span><span class="dot '+(s.ok?"on":"off")+'"></span></div>'
+      +'<div class="meta"><h3>'+esc(s.name)+'</h3><div class="chips"><span class="chip">'+esc(s.group||"Lain")+'</span><span class="chip up">'+(s.uptime_pct||0)+'%</span><span class="chip">'+(s.resolution||"—")+'</span></div></div></article>';
+  }).join("");
+}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function clearF(){$("q").value="";$("fgroup").value="all";$("fstatus").value="all";render()}
+function open(i){
+  cur=i;var s=list[i];if(!s)return;
+  $("dname").textContent=s.name;$("dsub").textContent=(s.group||"")+" · "+s.key;
+  $("dstatus").textContent=s.ok?"🟢 Live":"🔴 Offline";$("dstatus").style.color=s.ok?"var(--green)":"var(--red)";
+  $("duptime").textContent=(s.uptime_pct||0)+"%";$("dres").textContent=s.resolution||"—";
+  $("drawer").classList.add("open");$("scrim").classList.add("open");
+  play(s);
+}
+function play(s){
+  var v=$("video");
+  if(hls){hls.destroy();hls=null}
+  v.removeAttribute("src");v.load();
+  if(!s.url){toast("URL stream tidak tersedia untuk entri ini");return}
+  if(window.Hls&&Hls.isSupported()){hls=new Hls({maxBufferLength:20});hls.loadSource(s.url);hls.attachMedia(v);hls.on(Hls.Events.ERROR,function(e,d){if(d.fatal)toast("Stream gagal dimuat — coba kamera lain")})}
+  else if(v.canPlayType("application/vnd.apple.mpegurl")){v.src=s.url}
+  else{toast("Browser tidak mendukung HLS");return}
+  v.muted=true;$("dmute").textContent="🔇 Unmute";
+  v.play().catch(function(){});
+}
+function close(){$("drawer").classList.remove("open");$("scrim").classList.remove("open");var v=$("video");v.pause();if(hls){hls.destroy();hls=null}}
+function step(d){if(!list.length)return;open((cur+d+list.length)%list.length)}
+$("grid").addEventListener("click",function(e){var c=e.target.closest(".card");if(c)open(+c.dataset.i)});
+$("grid").addEventListener("keydown",function(e){if(e.key==="Enter"){var c=e.target.closest(".card");if(c)open(+c.dataset.i)}});
+$("q").addEventListener("input",render);
+$("fgroup").addEventListener("change",render);
+$("fstatus").addEventListener("change",render);
+$("fsort").addEventListener("change",render);
+$("refresh").addEventListener("click",function(){load();toast("Data dimuat ulang")});
+$("view").addEventListener("click",function(){view=view==="grid"?"list":"grid";$("grid").classList.toggle("list",view==="list");this.textContent=view==="grid"?"▦ Grid":"☰ List"});
+$("dclose").addEventListener("click",close);
+$("scrim").addEventListener("click",close);
+$("dprev").addEventListener("click",function(){step(-1)});
+$("dnext").addEventListener("click",function(){step(1)});
+$("dmute").addEventListener("click",function(){var v=$("video");v.muted=!v.muted;this.textContent=v.muted?"🔇 Unmute":"🔊 Mute"});
+$("dfull").addEventListener("click",function(){var v=$("video");if(v.requestFullscreen)v.requestFullscreen()});
+$("dcopy").addEventListener("click",function(){var s=list[cur];if(!s||!s.url)return;navigator.clipboard.writeText(s.url).then(function(){toast("Link stream disalin")})});
+$("dopen").addEventListener("click",function(){var s=list[cur];if(s&&s.url)window.open(s.url,"_blank")});
+document.addEventListener("keydown",function(e){
+  if(!$("drawer").classList.contains("open"))return;
+  if(e.key==="Escape")close();
+  if(e.key==="ArrowRight")step(1);
+  if(e.key==="ArrowLeft")step(-1);
+});
+load();
+</script>
+</body>
+</html>
