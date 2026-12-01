@@ -1,0 +1,302 @@
+{
+  "plb-CCTV-BKB-02": {
+    "flood": 0.014,
+    "haze": 0.573,
+    "rain": 0.222,
+    "night_dark": 0.0
+  },
+  "plb-CCTV-MANDIRI-38": {
+    "flood": 0.035,
+    "haze": 0.701,
+    "rain": 0.535,
+    "night_dark": 0.0
+  },
+  "plb-CCTV-SIMPANG-ANGKATAN-45-05": {
+    "flood": 0.039,
+    "haze": 0.721,
+    "rain": 0.493,
+    "night_dark": 0.0
+  },
+  "plb-CCTV-SIMPANG-4-MACANLINDUNGAN-04": {
+    "flood": 0.053,
+    "haze": 0.842,
+    "rain": 0.422,
+    "night_dark": 0.0
+  },
+  "plb-CCTV-SIMPANG-POLDA-03": {
+    "flood": 0.038,
+    "haze": 0.808,
+    "rain": 0.315,
+    "night_dark": 0.0
+  },
+  "plb-CCTV-KAMBANGIWAK-28": {
+    "flood": 0.039,
+    "haze": 0.717,
+    "rain": 0.426,
+    "night_dark": 0.0
+  },
+  "plb-CCTV-MASJID-AGUNG-09": {
+    "flood": 0.038,
+    "haze": 0.819,
+    "rain": 0.49,
+    "night_dark": 0.0
+  },
+  "plb-CCTV-PUNTI-KAYU-14": {
+    "flood": 0.063,
+    "haze": 0.774,
+    "rain": 0.442,
+    "night_dark": 0.0
+  },
+  "plb-CCTV-CAPIL-26": {
+    "flood": 0.018,
+    "haze": 0.549,
+    "rain": 0.521,
+    "night_dark": 0.0
+  },
+  "plb-CCTV-KM12-13": {
+    "flood": 0.078,
+    "haze": 0.858,
+    "rain": 0.41,
+    "night_dark": 0.0
+  },
+  "plb-CCTV-DA-24": {
+    "flood": 0.028,
+    "haze": 0.791,
+    "rain": 0.453,
+    "night_dark": 0.0
+  },
+  "plb-CCTV-PASAR16-25": {
+    "flood": 0.009,
+    "haze": 0.593,
+    "rain": 0.592,
+    "night_dark": 0.0
+  },
+  "plb-CCTV-CHARITAS-08": {
+    "flood": 0.014,
+    "haze": 0.809,
+    "rain": 0.529,
+    "night_dark": 0.0
+  },
+  "plb-CCTV-P16-36": {
+    "flood": 0.045,
+    "haze": 0.827,
+    "rain": 0.369,
+    "night_dark": 0.0
+  },
+  "plb-CCTV-PLAZA7-ULU-20": {
+    "flood": 0.082,
+    "haze": 0.856,
+    "rain": 0.291,
+    "night_dark": 0.0
+  },
+  "atcs-kemenhub-terminal-aal-pintu-masuk": {
+    "flood": 0.078,
+    "haze": 1.0,
+    "rain": 0.44,
+    "night_dark": 0.0
+  },
+  "oc-105303": {
+    "flood": 0.0,
+    "haze": 1.0,
+    "rain": 0.426,
+    "night_dark": 0.0
+  },
+  "oc-105304": {
+    "flood": 0.0,
+    "haze": 0.711,
+    "rain": 0.659,
+    "night_dark": 0.0
+  },
+  "oc-105305": {
+    "flood": 0.0,
+    "haze": 0.788,
+    "rain": 0.602,
+    "night_dark": 0.0
+  },
+  "oc-105306": {
+    "flood": 0.148,
+    "haze": 1.0,
+    "rain": 0.256,
+    "night_dark": 0.0
+  },
+  "oc-105274": {
+    "flood": 0.124,
+    "haze": 0.97,
+    "rain": 0.442,
+    "night_dark": 0.0
+  },
+  "oc-105275": {
+    "flood": 0.05,
+    "haze": 1.0,
+    "rain": 0.391,
+    "night_dark": 0.0
+  },
+  "oc-105276": {
+    "flood": 0.191,
+    "haze": 1.0,
+    "rain": 0.356,
+    "night_dark": 0.0
+  },
+  "oc-105277": {
+    "flood": 0.003,
+    "haze": 1.0,
+    "rain": 0.419,
+    "night_dark": 0.0
+  },
+  "oc-105278": {
+    "flood": 0.281,
+    "haze": 1.0,
+    "rain": 0.333,
+    "night_dark": 0.0
+  },
+  "oc-105279": {
+    "flood": 0.05,
+    "haze": 0.792,
+    "rain": 0.601,
+    "night_dark": 0.0
+  },
+  "oc-105280": {
+    "flood": 0.023,
+    "haze": 0.945,
+    "rain": 0.419,
+    "night_dark": 0.0
+  },
+  "oc-105281": {
+    "flood": 0.02,
+    "haze": 0.928,
+    "rain": 0.426,
+    "night_dark": 0.0
+  },
+  "oc-105282": {
+    "flood": 0.0,
+    "haze": 1.0,
+    "rain": 0.398,
+    "night_dark": 0.0
+  },
+  "oc-105283": {
+    "flood": 0.15,
+    "haze": 1.0,
+    "rain": 0.333,
+    "night_dark": 0.0
+  },
+  "oc-105284": {
+    "flood": 0.041,
+    "haze": 0.917,
+    "rain": 0.442,
+    "night_dark": 0.0
+  },
+  "oc-105285": {
+    "flood": 0.037,
+    "haze": 0.999,
+    "rain": 0.349,
+    "night_dark": 0.0
+  },
+  "oc-105286": {
+    "flood": 0.029,
+    "haze": 0.986,
+    "rain": 0.362,
+    "night_dark": 0.0
+  },
+  "oc-105287": {
+    "flood": 0.032,
+    "haze": 0.955,
+    "rain": 0.312,
+    "night_dark": 0.0
+  },
+  "atcs-binamarga-tol-palembang-indralaya-1": {
+    "flood": 0.301,
+    "haze": 1.0,
+    "rain": 0.178,
+    "night_dark": 0.0
+  },
+  "atcs-binamarga-tol-palembang-indralaya-2": {
+    "flood": 0.225,
+    "haze": 1.0,
+    "rain": 0.344,
+    "night_dark": 0.0
+  },
+  "atcs-binamarga-tol-palembang-indralaya-3": {
+    "flood": 0.162,
+    "haze": 1.0,
+    "rain": 0.349,
+    "night_dark": 0.0
+  },
+  "atcs-binamarga-tol-palembang-indralaya-4": {
+    "flood": 0.037,
+    "haze": 1.0,
+    "rain": 0.347,
+    "night_dark": 0.0
+  },
+  "atcs-binamarga-tol-palembang-indralaya-5": {
+    "flood": 0.002,
+    "haze": 1.0,
+    "rain": 0.282,
+    "night_dark": 0.0
+  },
+  "atcs-binamarga-tol-palembang-indralaya-6": {
+    "flood": 0.003,
+    "haze": 1.0,
+    "rain": 0.303,
+    "night_dark": 0.0
+  },
+  "atcs-binamarga-tol-palembang-indralaya-7": {
+    "flood": 0.0,
+    "haze": 0.961,
+    "rain": 0.378,
+    "night_dark": 0.0
+  },
+  "atcs-binamarga-tol-palembang-indralaya-8": {
+    "flood": 0.002,
+    "haze": 1.0,
+    "rain": 0.312,
+    "night_dark": 0.0
+  },
+  "atcs-binamarga-tol-palembang-indralaya-9": {
+    "flood": 0.151,
+    "haze": 0.747,
+    "rain": 0.095,
+    "night_dark": 0.0
+  },
+  "atcs-binamarga-tol-palembang-indralaya-10": {
+    "flood": 0.003,
+    "haze": 1.0,
+    "rain": 0.382,
+    "night_dark": 0.0
+  },
+  "atcs-binamarga-tol-palembang-indralaya-11": {
+    "flood": 0.0,
+    "haze": 0.968,
+    "rain": 0.367,
+    "night_dark": 0.0
+  },
+  "atcs-binamarga-tol-palembang-indralaya-12": {
+    "flood": 0.012,
+    "haze": 0.963,
+    "rain": 0.263,
+    "night_dark": 0.0
+  },
+  "atcs-binamarga-tol-palembang-indralaya-13": {
+    "flood": 0.032,
+    "haze": 1.0,
+    "rain": 0.287,
+    "night_dark": 0.0
+  },
+  "atcs-binamarga-tol-palembang-indralaya-14": {
+    "flood": 0.015,
+    "haze": 0.912,
+    "rain": 0.133,
+    "night_dark": 0.0
+  },
+  "atcs-binamarga-tol-palembang-indralaya-15": {
+    "flood": 0.026,
+    "haze": 0.804,
+    "rain": 0.645,
+    "night_dark": 0.0
+  },
+  "atcs-binamarga-tol-palembang-indralaya-16": {
+    "flood": 0.227,
+    "haze": 0.902,
+    "rain": 0.196,
+    "night_dark": 0.0
+  }
+}
