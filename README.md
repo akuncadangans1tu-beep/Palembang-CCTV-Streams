@@ -117,6 +117,12 @@ Auto-check 3×/hari + grace 3 hari; thumbnail mingguan; dataset uptime per jam; 
 ## 🛠️ Cara pakai
 Salin tautan playlist di blok atas ke VLC / app IPTV, atau pakai mirror JsDelivr/Cloudflarer, atau scan QR.
 
+## 🧠 AI & Environment
+- 🚗 [Hitung kendaraan live](https://palembang-cctv-ai.akuncadangans1tu.workers.dev/count) (di browser, hemat daya)
+- 📻 [Kamera teks/audio](https://palembang-cctv-ai.akuncadangans1tu.workers.dev/radio)
+- 🕰️ [Then vs Now](https://palembang-cctv-ai.akuncadangans1tu.workers.dev/then-now)
+- 🌦️ [ENV.md](ENV.md) · 🤝 [ADOPT.md](ADOPT.md)
+
 ## 🌟 Showcase / used by
 <!-- Tambahkan proyek/app yang memakai playlist ini di sini -->
 - (belum ada — kirim PR kalau kamu pakai!)
