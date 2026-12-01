@@ -109,6 +109,12 @@ Playlist CCTV publik **Kota Palembang & koridor tol Sumatera** (HLS stabil), dir
 
 [![Star History Chart](https://api.star-history.com/svg?repos=akuncadangans1tu-beep/Palembang-CCTV-Streams&type=Date)](https://star-history.com/#akuncadangans1tu-beep/Palembang-CCTV-Streams&Date)
 
+[![Cuaca Palembang](https://img.shields.io/endpoint?url=https%3A%2F%2Fpalembang-cctv-weather.akuncadangans1tu.workers.dev%2Fapi%2Fweather%2Fbadge)](https://palembang-cctv-weather.akuncadangans1tu.workers.dev/weather)
+
+## 🌦️ Weather & Alerts
+- [Dashboard cuaca](https://palembang-cctv-weather.akuncadangans1tu.workers.dev/weather) · [Radar hujan](https://palembang-cctv-weather.akuncadangans1tu.workers.dev/radar) · [Flood-mode](https://palembang-cctv-weather.akuncadangans1tu.workers.dev/flood)
+- [CAP alert](https://palembang-cctv-weather.akuncadangans1tu.workers.dev/cap.xml) · [Atom feed](https://palembang-cctv-weather.akuncadangans1tu.workers.dev/alerts/atom.xml) · [WEATHER.md](WEATHER.md)
+
 ## 📦 Data & laporan
 [UPTIME.md](UPTIME.md) · [HEALTH.md](HEALTH.md) · [WOW.md](WOW.md) · [CHANGELOG.md](CHANGELOG.md) · [feed.xml](feed.xml) (RSS) · [data/uptime.csv](data/uptime.csv) · [status.json](status.json) · [playlist.json](playlist.json) · [REPORT.md](REPORT.md) · [VERSION](VERSION) · [streams.m3u8.sha256](streams.m3u8.sha256) · [ARCHIVE.md](ARCHIVE.md)
 
