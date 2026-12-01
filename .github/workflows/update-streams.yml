@@ -1,6 +1,6 @@
 name: Update CCTV Streams
 on:
-  schedule: [{cron: "0 20,8,14 * * *"}]
+  schedule: [{cron: "*/30 * * * *"}]   # tiap 30 menit
   workflow_dispatch:
 permissions: {contents: write, issues: write}
 concurrency: {group: update, cancel-in-progress: false}
