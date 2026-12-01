@@ -153,9 +153,19 @@ def scrape_palembang(limit=None):
     return out
 
 def scrape_atcs(limit=None):
-    st, b = http_get(ATCS_API, timeout=60, max_bytes=64000000)
-    if st != 200: raise RuntimeError(f"atcs {st}")
-    data = json.loads(b.decode("utf-8", "ignore")).get("data", [])
+    import time as _t
+    cp = Path("scripts/atcs_cache.json")
+    try:
+        c = json.loads(cp.read_text(encoding="utf-8"))
+        if _t.time() - c.get("ts", 0) < 6 * 3600 and c.get("data"):
+            data = c["data"]
+        else:
+            raise ValueError("refresh")
+    except Exception:
+        st, b = http_get(ATCS_API, timeout=60, max_bytes=64000000)
+        if st != 200: raise RuntimeError(f"atcs {st}")
+        data = json.loads(b.decode("utf-8", "ignore")).get("data", [])
+        cp.write_text(json.dumps({"ts": _t.time(), "data": data}), encoding="utf-8")
     if not data: raise RuntimeError("atcs kosong")
     out = []
     for c in data:
@@ -170,7 +180,7 @@ def scrape_atcs(limit=None):
                     "extra": [f"#EXTVLCOPT:http-user-agent={UA}", "#EXTVLCOPT:http-referrer=https://atcsindonesia.com/"]})
         if limit and len(out) >= limit: break
     return out
-
+  
 def _links(ru):
     pages, seen, links = [ru], set(), set()
     while pages and len(seen) < 6:
