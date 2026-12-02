@@ -1,4 +1,4 @@
-# 🗺️ Area Belum Tercakup — 01 Dec 2026 18:27 WIB
+# 🗺️ Area Belum Tercakup — 02 Dec 2026 15:10 WIB
 
 _Cakupan **3**/18 kecamatan & **2**/4 ruas tol._
 
