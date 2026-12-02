@@ -111,6 +111,10 @@ Playlist CCTV publik **Kota Palembang & koridor tol Sumatera** (HLS stabil), dir
 
 [![Cuaca Palembang](https://img.shields.io/endpoint?url=https%3A%2F%2Fpalembang-cctv-weather.akuncadangans1tu.workers.dev%2Fapi%2Fweather%2Fbadge)](https://palembang-cctv-weather.akuncadangans1tu.workers.dev/weather)
 
+## 🚨 Video Peringatan & Uji CAP
+[![Poster peringatan](assets/alert_video_poster.jpg)](https://palembang-cctv-streams.akuncadangans1tu.workers.dev/assets/alert_video.mp4)
+▶️ [Tonton video peringatan](https://palembang-cctv-streams.akuncadangans1tu.workers.dev/assets/alert_video.mp4) · [CAP_TEST.md](CAP_TEST.md)
+
 ## 🌦️ Weather & Alerts
 - [Dashboard cuaca](https://palembang-cctv-weather.akuncadangans1tu.workers.dev/weather) · [Radar hujan](https://palembang-cctv-weather.akuncadangans1tu.workers.dev/radar) · [Flood-mode](https://palembang-cctv-weather.akuncadangans1tu.workers.dev/flood)
 - [CAP alert (Downloadable)](https://palembang-cctv-weather.akuncadangans1tu.workers.dev/cap.xml) · [Atom feed](https://palembang-cctv-weather.akuncadangans1tu.workers.dev/alerts/atom.xml) · [WEATHER.md](WEATHER.md)
