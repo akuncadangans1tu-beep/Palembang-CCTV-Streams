@@ -1,0 +1,101 @@
+{
+  "generated": "2026-12-02T16:24:10.970749+07:00",
+  "safe": true,
+  "checks": [
+    {
+      "name": "BMKG id HTTP200",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "BMKG id aman/well-formed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "BMKG id tanpa link jahat",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "BMKG en HTTP200",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "BMKG en aman/well-formed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "BMKG en tanpa link jahat",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "relay HTTP200",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "relay atribusi",
+      "ok": true,
+      "detail": "https://www.bmkg.go.id/alerts/nowcast/id"
+    },
+    {
+      "name": "relay aman/well-formed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "komunitas aman/well-formed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "komunitas tanpa link jahat",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "komunitas enum urgency",
+      "ok": true,
+      "detail": "Unknown"
+    },
+    {
+      "name": "komunitas enum severity",
+      "ok": true,
+      "detail": "Unknown"
+    },
+    {
+      "name": "komunitas enum certainty",
+      "ok": true,
+      "detail": "Unknown"
+    },
+    {
+      "name": "komunitas ada category",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "komunitas ada event",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "komunitas sent parse",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "komunitas label komunitas",
+      "ok": false,
+      "detail": ""
+    },
+    {
+      "name": "api alerts disclaimer",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}
