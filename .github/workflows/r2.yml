@@ -1,0 +1,39 @@
+name: R2 Sync & Index
+on:
+  schedule: [{cron: "40 21 * * 0"}]   # Minggu 04:40 WIB, setelah visuals
+  workflow_dispatch:
+permissions: {contents: write}
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-r2
+      - run: pip install boto3
+      - name: Upload ke R2
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_PUBLIC_BASE: ${{ secrets.R2_PUBLIC_BASE }}
+        run: python scripts/r2_sync.py
+      - name: Re-index Vectorize
+        continue-on-error: true
+        env:
+          WORKER_BASE: ${{ secrets.WORKER_BASE }}
+          ADMIN_TOKEN: ${{ secrets.ADMIN_TOKEN }}
+        run: python scripts/vectorize_index.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/r2_urls.json
+          if git diff --cached --quiet; then echo "Tidak ada perubahan."; else
+            git commit -m "chore: sync R2 + index"
+            git pull --rebase origin main --no-edit || git rebase --abort
+            git push
+          fi
