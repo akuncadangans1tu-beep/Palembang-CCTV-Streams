@@ -3,12 +3,12 @@
 ## Membaik (7 hari terakhir vs 7 hari sebelumnya)
 | Kamera | Sebelumnya | Sekarang | Δ |
 |---|---|---|---|
-| CCTV KM 12 | 40% | 93% | +53 |
+| CCTV KM 12 | 40% | 94% | +54 |
 | CCTV Simpang Macan Lindungan | 60% | 90% | +30 |
-| CCTV Lampu Merah Kol Atmo | 60% | 80% | +20 |
+| CCTV Lampu Merah Kol Atmo | 60% | 81% | +21 |
 | Palindra 03+600 A | 80% | 100% | +20 |
-| CCTV Masjid Agung | 60% | 77% | +17 |
 | CCTV Simpang Polda | 60% | 77% | +17 |
+| CCTV Masjid Agung | 60% | 77% | +17 |
 | CCTV SP Charitas | 80% | 90% | +10 |
 
 ## Menurun
