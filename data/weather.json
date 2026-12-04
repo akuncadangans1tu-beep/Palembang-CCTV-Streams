@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:47:46.027071+07:00",
+  "generated_at": "2026-12-04T15:15:03.067870+07:00",
   "current": {
     "temp": 0,
     "feels": 0,
@@ -12,10 +12,10 @@
     "cloud": 0,
     "pressure": 0,
     "is_day": 1,
-    "uv": 0.0,
+    "uv": 2.95,
     "aqi": 52,
-    "pm25": 10.9,
-    "pm10": 11.7,
+    "pm25": 5.0,
+    "pm10": 5.5,
     "dust": 0.0,
     "visibility": 10000,
     "sunrise": "",
@@ -82,9 +82,9 @@
     }
   },
   "haze": {
-    "index": 39,
-    "level": "sedang",
-    "pm25": 10.9,
+    "index": 32,
+    "level": "baik",
+    "pm25": 5.0,
     "dust": 0.0,
     "aqi": 52,
     "visibility": 10000
@@ -111,7 +111,7 @@
   },
   "climate": {
     "today_mean": null,
-    "normal": 26.43,
+    "normal": 26.52,
     "anomaly": null
   },
   "raingauge": {
