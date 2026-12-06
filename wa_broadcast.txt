@@ -1,29 +1,27 @@
 📹 *PALEMBANG CCTV — LAPORAN HARIAN*
-🕒 06 Dec 2026 18:31 WIB
-✅ Live: *45* | 🔴 Gangguan: *6* | Total: *51*
+🕒 07 Dec 2026 02:50 WIB
+✅ Live: *47* | 🔴 Gangguan: *4* | Total: *51*
 
 🔴 *Sedang gangguan:*
 • CCTV Benteng Kuto Besak (Alang-Alang Lebar)
-• CCTV Lampu Merah Kol Atmo (Alang-Alang Lebar)
-• CCTV Simpang Angkatan 45 (Alang-Alang Lebar)
-• CCTV Simpang Polda (Alang-Alang Lebar)
-• CCTV SP Samsat (Bukitkecil)
-• CCTV KM 12 (Ilir Timur Dua)
+• CCTV Simpang Macan Lindungan (Alang-Alang Lebar)
+• CCTV Punti Kayu (Gandus)
+• CCTV Plaza 7 Ulu (Jakabaring)
 
 🟢 *Live sekarang:*
-• CCTV Simpang Macan Lindungan
+• CCTV Lampu Merah Kol Atmo
+• CCTV Simpang Angkatan 45
+• CCTV Simpang Polda
 • CCTV Kambang Iwak
-• CCTV Punti Kayu
+• CCTV Masjid Agung
+• CCTV SP Samsat
 • CCTV DEPAN DISDUKCAPIL
+• CCTV KM 12
 • CCTV Darma Agung
 • CCTV Lapangan Parkir Pasar 16
 • CCTV SP Charitas
 • CCTV Pasar 16
-• CCTV Plaza 7 Ulu
-• Gerbang Pintu Masuk Terminal Alang-Alang Lebar
-• Lampung 180+000 A
-• Lampung 180+000 B
-• …dan 33 lainnya
+• …dan 35 lainnya
 
 🔗 _Playlist HLS:_
 https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/streams.m3u8

@@ -5,6 +5,7 @@
   "plb-CCTV-SIMPANG-4-MACANLINDUNGAN-04": "704x576",
   "plb-CCTV-SIMPANG-POLDA-03": "704x576",
   "plb-CCTV-KAMBANGIWAK-28": "704x576",
+  "plb-CCTV-MASJID-AGUNG-09": "1920x1080",
   "plb-CCTV-SPSAMSAT-21": "1920x1080",
   "plb-CCTV-PUNTI-KAYU-14": "704x576",
   "plb-CCTV-CAPIL-26": "704x576",
@@ -14,6 +15,5 @@
   "plb-CCTV-CHARITAS-08": "1920x1080",
   "plb-CCTV-P16-36": "704x576",
   "plb-CCTV-PLAZA7-ULU-20": "704x576",
-  "atcs-kemenhub-terminal-aal-pintu-masuk": "1280x720",
-  "plb-CCTV-MASJID-AGUNG-09": "1920x1080"
+  "atcs-kemenhub-terminal-aal-pintu-masuk": "1280x720"
 }
