@@ -1,4 +1,4 @@
-# UPTIME & Kualitas — 07 Dec 2026 08:42 WIB
+# UPTIME & Kualitas — 07 Dec 2026 17:55 WIB
 
 ## 🏆 Paling stabil
 | Kamera | Uptime | Riwayat |
@@ -17,23 +17,24 @@
 ## ⚠️ Paling sering mati
 | Kamera | Uptime | Riwayat |
 |---|---|---|
-| CCTV Simpang Polda | 50% | ▰▱▰▱ |
-| CCTV Masjid Agung | 67% | ▰▰▱ |
-| CCTV SP Samsat | 69% | ▰▰▱▱▰▰▰▱▰▰▱▰▰ |
-| CCTV Pasar 16 | 72% | ▱▱▰▱▰▰▰▰▰▱▰▰▰▰ |
-| CCTV Lampu Merah Kol Atmo | 76% | ▱▰▱▱▰▰▰▰▰▱▰▱▰▰ |
-| CCTV KM 12 | 80% | ▰▰▰▰▰▰▱▰▰▱▰▱▰▰ |
-| CCTV Simpang Angkatan 45 | 83% | ▰▰▰▰▰▰▰▱▱▰▱▱▰▱ |
-| CCTV Simpang Macan Lindungan | 85% | ▰▰▰▰▰▰▰▰▰▰▱▰▱▰ |
-| CCTV Lapangan Parkir Pasar 16 | 87% | ▱▰▰▱▱▰▰▰▰▰▰▰▰▰ |
-| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 88% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
+| CCTV Simpang Polda | 40% | ▰▱▰▱▱ |
+| CCTV SP Samsat | 64% | ▰▰▱▱▰▰▰▱▰▰▱▰▰▱ |
+| CCTV Pasar 16 | 72% | ▱▰▱▰▰▰▰▰▱▰▰▰▰▰ |
+| CCTV Lampu Merah Kol Atmo | 74% | ▰▱▱▰▰▰▰▰▱▰▱▰▰▱ |
+| CCTV Masjid Agung | 75% | ▰▰▱▰ |
+| CCTV KM 12 | 81% | ▰▰▰▰▰▱▰▰▱▰▱▰▰▰ |
+| CCTV Simpang Angkatan 45 | 81% | ▰▰▰▰▰▰▱▱▰▱▱▰▱▱ |
+| CCTV Punti Kayu | 85% | ▰▱▰▰▰▰▰▰▰▰▰▱▰▱ |
+| CCTV Simpang Macan Lindungan | 85% | ▰▰▰▰▰▰▰▰▰▱▰▱▰▰ |
+| CCTV Lapangan Parkir Pasar 16 | 87% | ▰▰▱▱▰▰▰▰▰▰▰▰▰▰ |
 
 ## 🔁 Flapping
-- CCTV Lampu Merah Kol Atmo (10 transisi)
+- CCTV Lampu Merah Kol Atmo (11 transisi)
 - CCTV Simpang Angkatan 45 (9 transisi)
 - CCTV Simpang Macan Lindungan (8 transisi)
-- CCTV SP Samsat (6 transisi)
-- CCTV Punti Kayu (6 transisi)
+- CCTV SP Samsat (7 transisi)
+- CCTV Punti Kayu (7 transisi)
+- CCTV DEPAN DISDUKCAPIL (6 transisi)
 - CCTV KM 12 (8 transisi)
 - CCTV Darma Agung (6 transisi)
 - CCTV Lapangan Parkir Pasar 16 (8 transisi)
@@ -42,11 +43,11 @@
 - CCTV Plaza 7 Ulu (6 transisi)
 
 ## 📺 Kualitas
-- Total bitrate ≈ **21608 kbps**
+- Total bitrate ≈ **20523 kbps**
 | Resolusi | Jumlah |
 |---|---|
 | ? | 34 |
-| 704x576 | 12 |
+| 704x576 | 13 |
 | 1920x1080 | 3 |
 | 1280x720 | 1 |
 
