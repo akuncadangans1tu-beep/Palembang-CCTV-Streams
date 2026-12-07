@@ -1,29 +1,29 @@
-# 📈 Week-over-Week — 06 Dec 2026
+# 📈 Week-over-Week — 07 Dec 2026
 
 ## Membaik (7 hari terakhir vs 7 hari sebelumnya)
 | Kamera | Sebelumnya | Sekarang | Δ |
 |---|---|---|---|
-| CCTV Punti Kayu | 67% | 90% | +24 |
-| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 75% | 90% | +15 |
-| CCTV Plaza 7 Ulu | 82% | 95% | +13 |
-| PALINDRA GT Indralaya | 91% | 100% | +9 |
-| CCTV KM 12 | 77% | 86% | +8 |
-| Lampung 180+000 B | 95% | 100% | +5 |
-| Lampung 181+000 B | 95% | 100% | +5 |
-| Palindra 03+600 A | 95% | 100% | +5 |
-| Palindra 04+600 B | 95% | 100% | +5 |
-| PALINDRA GT KTM RAMBUTAN | 95% | 100% | +5 |
+| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 67% | 100% | +33 |
+| Tol Palembang Indralaya - PALINDRA Gate Palembang | 89% | 100% | +11 |
+| CCTV Plaza 7 Ulu | 85% | 94% | +9 |
+| PALINDRA GT Indralaya | 93% | 100% | +7 |
+| CCTV Simpang Macan Lindungan | 81% | 88% | +7 |
+| Lampung 180+000 B | 96% | 100% | +4 |
+| Lampung 181+000 B | 96% | 100% | +4 |
+| Palindra 03+600 A | 96% | 100% | +4 |
+| Palindra 04+600 B | 96% | 100% | +4 |
+| PALINDRA GT KTM RAMBUTAN | 96% | 100% | +4 |
 
 ## Menurun
 | Kamera | Sebelumnya | Sekarang | Δ |
 |---|---|---|---|
-| CCTV Benteng Kuto Besak | 100% | 71% | -29 |
-| CCTV Simpang Polda | 82% | 60% | -22 |
-| CCTV Masjid Agung | 82% | 67% | -15 |
-| CCTV SP Samsat | 82% | 70% | -12 |
-| CCTV Pasar 16 | 77% | 67% | -11 |
-| CCTV Lampu Merah Kol Atmo | 82% | 71% | -10 |
-| CCTV DEPAN DISDUKCAPIL | 100% | 90% | -10 |
-| CCTV Simpang Angkatan 45 | 86% | 81% | -5 |
-| CCTV Darma Agung | 90% | 86% | -5 |
-| Tol Palembang Indralaya - PALINDRA Gate Palembang | 100% | 95% | -5 |
+| CCTV Simpang Polda | 85% | 44% | -41 |
+| CCTV Benteng Kuto Besak | 100% | 62% | -38 |
+| CCTV Masjid Agung | 81% | 55% | -27 |
+| CCTV SP Samsat | 85% | 62% | -23 |
+| CCTV Lampu Merah Kol Atmo | 85% | 65% | -20 |
+| CCTV Simpang Angkatan 45 | 89% | 71% | -18 |
+| CCTV DEPAN DISDUKCAPIL | 100% | 82% | -18 |
+| CCTV Lapangan Parkir Pasar 16 | 89% | 82% | -7 |
+| Tol Palembang Indralaya - PALINDRA KM 10+000 B | 100% | 94% | -6 |
+| Tol Palembang Indralaya - PALINDRA Gate Pemulutan | 100% | 94% | -6 |

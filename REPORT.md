@@ -1,6 +1,6 @@
-# Laporan — 2026-12-06T19:50:08Z
+# Laporan — 2026-12-07T01:42:42Z
 
-- **51** · 🟢47 · 🔴4 · hapus 16
+- **50** · 🟢45 · 🔴5 · hapus 17
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -20,10 +20,12 @@
 | CCTV Cinde | 🆕 NEW | sumber |
 | CCTV KANTIN/MUSHOLA/HALAMAN PARKIR PTA Palembang | 🆕 NEW | sumber |
 | CCTV PTSP PTA Palembang | 🆕 NEW | sumber |
-| CCTV Benteng Kuto Besak | ⚠️ FAIL | segmen 404 (2/3) |
-| CCTV Simpang Macan Lindungan | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Punti Kayu | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Plaza 7 Ulu | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Simpang Angkatan 45 | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Simpang Polda | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Kambang Iwak | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Masjid Agung | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV DEPAN DISDUKCAPIL | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Benteng Kuto Besak | ❌ REMOVED | gagal 3x (segmen 404) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
