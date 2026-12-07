@@ -1,58 +1,32 @@
 {
-  "plb-CCTV-BKB-02": {
-    "caption": "CCTV Benteng Kuto Besak: gedung/parkir, siang, sepi, hujan.",
-    "tags": {
-      "time": "siang",
-      "traffic": "sepi",
-      "weather": "hujan",
-      "place": "gedung/parkir"
-    },
-    "blank": false,
-    "frozen": false,
-    "anomaly": false,
-    "score": 0.241
-  },
   "plb-CCTV-MANDIRI-38": {
-    "caption": "CCTV Lampu Merah Kol Atmo: jalan raya, siang, ramai, hujan.",
+    "caption": "CCTV Lampu Merah Kol Atmo: jalan raya, siang, ramai, cerah.",
     "tags": {
       "time": "siang",
       "traffic": "ramai",
-      "weather": "hujan",
+      "weather": "cerah",
       "place": "jalan raya"
     },
     "blank": false,
     "frozen": false,
     "anomaly": false,
-    "score": 0.171
+    "score": 0.047
   },
   "plb-CCTV-SIMPANG-ANGKATAN-45-05": {
-    "caption": "CCTV Simpang Angkatan 45: persimpangan, siang, ramai, hujan.",
+    "caption": "CCTV Simpang Angkatan 45: jalan raya, siang, ramai, cerah.",
     "tags": {
       "time": "siang",
       "traffic": "ramai",
-      "weather": "hujan",
-      "place": "persimpangan"
+      "weather": "cerah",
+      "place": "jalan raya"
     },
     "blank": false,
     "frozen": false,
     "anomaly": false,
-    "score": 0.18
+    "score": 0.072
   },
   "plb-CCTV-SIMPANG-4-MACANLINDUNGAN-04": {
-    "caption": "CCTV Simpang Macan Lindungan: persimpangan, siang, ramai, hujan.",
-    "tags": {
-      "time": "siang",
-      "traffic": "ramai",
-      "weather": "hujan",
-      "place": "persimpangan"
-    },
-    "blank": false,
-    "frozen": false,
-    "anomaly": false,
-    "score": 0.122
-  },
-  "plb-CCTV-SIMPANG-POLDA-03": {
-    "caption": "CCTV Simpang Polda: persimpangan, siang, ramai, cerah.",
+    "caption": "CCTV Simpang Macan Lindungan: persimpangan, siang, ramai, cerah.",
     "tags": {
       "time": "siang",
       "traffic": "ramai",
@@ -62,7 +36,33 @@
     "blank": false,
     "frozen": false,
     "anomaly": false,
-    "score": 0.171
+    "score": 0.108
+  },
+  "plb-CCTV-SIMPANG-POLDA-03": {
+    "caption": "CCTV Simpang Polda: jalan raya, siang, ramai, cerah.",
+    "tags": {
+      "time": "siang",
+      "traffic": "ramai",
+      "weather": "cerah",
+      "place": "jalan raya"
+    },
+    "blank": false,
+    "frozen": false,
+    "anomaly": false,
+    "score": 0.039
+  },
+  "plb-CCTV-KAMBANGIWAK-28": {
+    "caption": "CCTV Kambang Iwak: jalan raya, siang, sepi, hujan.",
+    "tags": {
+      "time": "siang",
+      "traffic": "sepi",
+      "weather": "hujan",
+      "place": "jalan raya"
+    },
+    "blank": false,
+    "frozen": false,
+    "anomaly": true,
+    "score": -0.166
   },
   "plb-CCTV-MASJID-AGUNG-09": {
     "caption": "CCTV Masjid Agung: gerbang tol, siang, ramai, hujan.",
@@ -75,23 +75,10 @@
     "blank": false,
     "frozen": false,
     "anomaly": false,
-    "score": 0.052
+    "score": 0.002
   },
   "plb-CCTV-SPSAMSAT-21": {
-    "caption": "CCTV SP Samsat: jalan raya, siang, sepi, hujan.",
-    "tags": {
-      "time": "siang",
-      "traffic": "sepi",
-      "weather": "hujan",
-      "place": "jalan raya"
-    },
-    "blank": false,
-    "frozen": false,
-    "anomaly": false,
-    "score": 0.154
-  },
-  "plb-CCTV-PUNTI-KAYU-14": {
-    "caption": "CCTV Punti Kayu: jalan raya, siang, sepi, cerah.",
+    "caption": "CCTV SP Samsat: jalan raya, siang, sepi, cerah.",
     "tags": {
       "time": "siang",
       "traffic": "sepi",
@@ -100,8 +87,21 @@
     },
     "blank": false,
     "frozen": false,
+    "anomaly": false,
+    "score": 0.093
+  },
+  "plb-CCTV-PUNTI-KAYU-14": {
+    "caption": "CCTV Punti Kayu: jalan raya, siang, ramai, cerah.",
+    "tags": {
+      "time": "siang",
+      "traffic": "ramai",
+      "weather": "cerah",
+      "place": "jalan raya"
+    },
+    "blank": false,
+    "frozen": false,
     "anomaly": true,
-    "score": -0.003
+    "score": -0.009
   },
   "plb-CCTV-CAPIL-26": {
     "caption": "CCTV DEPAN DISDUKCAPIL: jalan raya, siang, ramai, hujan.",
@@ -113,8 +113,8 @@
     },
     "blank": false,
     "frozen": false,
-    "anomaly": false,
-    "score": 0.1
+    "anomaly": true,
+    "score": -0.006
   },
   "plb-CCTV-KM12-13": {
     "caption": "CCTV KM 12: jalan raya, siang, ramai, hujan.",
@@ -127,46 +127,46 @@
     "blank": false,
     "frozen": false,
     "anomaly": false,
-    "score": 0.113
+    "score": 0.11
   },
   "plb-CCTV-DA-24": {
-    "caption": "CCTV Darma Agung: jalan raya, siang, ramai, cerah.",
+    "caption": "CCTV Darma Agung: jalan raya, siang, sepi, cerah.",
     "tags": {
       "time": "siang",
-      "traffic": "ramai",
+      "traffic": "sepi",
       "weather": "cerah",
       "place": "jalan raya"
     },
     "blank": false,
     "frozen": false,
     "anomaly": false,
-    "score": 0.007
+    "score": 0.041
   },
   "plb-CCTV-PASAR16-25": {
-    "caption": "CCTV Lapangan Parkir Pasar 16: jalan raya, siang, ramai, hujan.",
+    "caption": "CCTV Lapangan Parkir Pasar 16: persimpangan, siang, sepi, hujan.",
     "tags": {
       "time": "siang",
-      "traffic": "ramai",
-      "weather": "hujan",
-      "place": "jalan raya"
-    },
-    "blank": false,
-    "frozen": false,
-    "anomaly": false,
-    "score": 0.18
-  },
-  "plb-CCTV-CHARITAS-08": {
-    "caption": "CCTV SP Charitas: persimpangan, siang, ramai, hujan.",
-    "tags": {
-      "time": "siang",
-      "traffic": "ramai",
+      "traffic": "sepi",
       "weather": "hujan",
       "place": "persimpangan"
     },
     "blank": false,
     "frozen": false,
     "anomaly": false,
-    "score": 0.116
+    "score": 0.11
+  },
+  "plb-CCTV-CHARITAS-08": {
+    "caption": "CCTV SP Charitas: persimpangan, siang, sepi, cerah.",
+    "tags": {
+      "time": "siang",
+      "traffic": "sepi",
+      "weather": "cerah",
+      "place": "persimpangan"
+    },
+    "blank": false,
+    "frozen": false,
+    "anomaly": false,
+    "score": 0.126
   },
   "plb-CCTV-P16-36": {
     "caption": "CCTV Pasar 16: jalan raya, siang, ramai, hujan.",
@@ -178,34 +178,34 @@
     },
     "blank": false,
     "frozen": false,
-    "anomaly": true,
-    "score": -0.025
+    "anomaly": false,
+    "score": 0.019
   },
   "plb-CCTV-PLAZA7-ULU-20": {
-    "caption": "CCTV Plaza 7 Ulu: gedung/parkir, siang, ramai, hujan.",
+    "caption": "CCTV Plaza 7 Ulu: gedung/parkir, siang, ramai, cerah.",
     "tags": {
       "time": "siang",
       "traffic": "ramai",
-      "weather": "hujan",
+      "weather": "cerah",
       "place": "gedung/parkir"
     },
     "blank": false,
     "frozen": false,
     "anomaly": false,
-    "score": 0.123
+    "score": 0.144
   },
   "atcs-kemenhub-terminal-aal-pintu-masuk": {
-    "caption": "Gerbang Pintu Masuk Terminal Alang-Alang Lebar: gerbang tol, malam, sepi, hujan.",
+    "caption": "Gerbang Pintu Masuk Terminal Alang-Alang Lebar: gedung/parkir, siang, sepi, hujan.",
     "tags": {
-      "time": "malam",
+      "time": "siang",
       "traffic": "sepi",
       "weather": "hujan",
-      "place": "gerbang tol"
+      "place": "gedung/parkir"
     },
     "blank": false,
     "frozen": false,
     "anomaly": true,
-    "score": -0.057
+    "score": -0.035
   },
   "oc-105303": {
     "caption": "Lampung 180+000 A: gerbang tol, malam, sepi, hujan.",
@@ -216,9 +216,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.241
+    "score": 0.246
   },
   "oc-105304": {
     "caption": "Lampung 180+000 B: gerbang tol, malam, sepi, hujan.",
@@ -229,9 +229,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.176
+    "score": 0.207
   },
   "oc-105305": {
     "caption": "Lampung 181+000 A: gerbang tol, siang, sepi, hujan.",
@@ -242,9 +242,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.241
+    "score": 0.246
   },
   "oc-105306": {
     "caption": "Lampung 181+000 B: gerbang tol, siang, sepi, hujan.",
@@ -255,9 +255,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.176
+    "score": 0.207
   },
   "oc-105274": {
     "caption": "Palindra 01+600 A: gerbang tol, malam, sepi, hujan.",
@@ -268,9 +268,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.177
+    "score": 0.186
   },
   "oc-105275": {
     "caption": "Palindra 01+600 B: gerbang tol, malam, sepi, hujan.",
@@ -281,9 +281,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.241
+    "score": 0.246
   },
   "oc-105276": {
     "caption": "Palindra 02+600 A: gerbang tol, malam, sepi, hujan.",
@@ -294,9 +294,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.241
+    "score": 0.246
   },
   "oc-105277": {
     "caption": "Palindra 02+600 B: gerbang tol, malam, sepi, hujan.",
@@ -307,9 +307,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.241
+    "score": 0.246
   },
   "oc-105278": {
     "caption": "Palindra 03+600 A: gerbang tol, malam, sepi, cerah.",
@@ -320,9 +320,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.159
+    "score": 0.196
   },
   "oc-105279": {
     "caption": "Palindra 03+600 B: gerbang tol, siang, sepi, hujan.",
@@ -333,9 +333,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.241
+    "score": 0.246
   },
   "oc-105280": {
     "caption": "Palindra 04+600 B: gerbang tol, malam, sepi, hujan.",
@@ -348,7 +348,7 @@
     "blank": false,
     "frozen": false,
     "anomaly": false,
-    "score": 0.177
+    "score": 0.202
   },
   "oc-105281": {
     "caption": "Palindra 05+600 A: gerbang tol, malam, sepi, hujan.",
@@ -359,9 +359,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.241
+    "score": 0.246
   },
   "oc-105282": {
     "caption": "Palindra 05+600 B: gerbang tol, malam, sepi, hujan.",
@@ -372,9 +372,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.241
+    "score": 0.246
   },
   "oc-105283": {
     "caption": "PALINDRA Gate Pemulutan: gerbang tol, malam, ramai, cerah.",
@@ -385,9 +385,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.241
+    "score": 0.246
   },
   "oc-105284": {
     "caption": "PALINDRA GT Indralaya: jalan raya, malam, sepi, hujan.",
@@ -398,14 +398,14 @@
       "place": "jalan raya"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.181
+    "score": 0.205
   },
   "oc-105285": {
-    "caption": "PALINDRA GT KTM RAMBUTAN: gerbang tol, malam, sepi, hujan.",
+    "caption": "PALINDRA GT KTM RAMBUTAN: gerbang tol, siang, sepi, hujan.",
     "tags": {
-      "time": "malam",
+      "time": "siang",
       "traffic": "sepi",
       "weather": "hujan",
       "place": "gerbang tol"
@@ -413,7 +413,7 @@
     "blank": false,
     "frozen": false,
     "anomaly": false,
-    "score": 0.177
+    "score": 0.202
   },
   "oc-105286": {
     "caption": "PALINDRA IC KTM: gerbang tol, malam, sepi, hujan.",
@@ -424,9 +424,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.177
+    "score": 0.202
   },
   "oc-105287": {
     "caption": "PALINDRA IC Pemulutan: gerbang tol, siang, sepi, cerah.",
@@ -439,7 +439,7 @@
     "blank": false,
     "frozen": false,
     "anomaly": false,
-    "score": 0.177
+    "score": 0.101
   },
   "atcs-binamarga-tol-palembang-indralaya-1": {
     "caption": "Tol Palembang Indralaya - PALINDRA Gate Palembang: jalan raya, malam, ramai, hujan.",
@@ -450,9 +450,9 @@
       "place": "jalan raya"
     },
     "blank": false,
-    "frozen": false,
-    "anomaly": false,
-    "score": 0.008
+    "frozen": true,
+    "anomaly": true,
+    "score": -0.051
   },
   "atcs-binamarga-tol-palembang-indralaya-2": {
     "caption": "Tol Palembang Indralaya - PALINDRA Gate Pemulutan: gerbang tol, siang, ramai, cerah.",
@@ -463,9 +463,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.227
+    "score": 0.1
   },
   "atcs-binamarga-tol-palembang-indralaya-3": {
     "caption": "Tol Palembang Indralaya - PALINDRA GT Indralaya: gerbang tol, malam, sepi, hujan.",
@@ -476,14 +476,14 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.227
+    "score": 0.238
   },
   "atcs-binamarga-tol-palembang-indralaya-4": {
-    "caption": "Tol Palembang Indralaya - PALINDRA GT KTM RAMBUTAN: gerbang tol, malam, sepi, hujan.",
+    "caption": "Tol Palembang Indralaya - PALINDRA GT KTM RAMBUTAN: gerbang tol, siang, sepi, hujan.",
     "tags": {
-      "time": "malam",
+      "time": "siang",
       "traffic": "sepi",
       "weather": "hujan",
       "place": "gerbang tol"
@@ -491,7 +491,7 @@
     "blank": false,
     "frozen": false,
     "anomaly": false,
-    "score": 0.227
+    "score": 0.238
   },
   "atcs-binamarga-tol-palembang-indralaya-5": {
     "caption": "Tol Palembang Indralaya - PALINDRA IC KTM: gerbang tol, malam, sepi, cerah.",
@@ -502,9 +502,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.227
+    "score": 0.238
   },
   "atcs-binamarga-tol-palembang-indralaya-6": {
     "caption": "Tol Palembang Indralaya - PALINDRA IC Pemulutan: jalan raya, malam, sepi, cerah.",
@@ -515,9 +515,9 @@
       "place": "jalan raya"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.227
+    "score": 0.062
   },
   "atcs-binamarga-tol-palembang-indralaya-7": {
     "caption": "Tol Palembang Indralaya - PALINDRA KM 01+600 A: gerbang tol, malam, sepi, cerah.",
@@ -528,9 +528,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.227
+    "score": 0.135
   },
   "atcs-binamarga-tol-palembang-indralaya-8": {
     "caption": "Tol Palembang Indralaya - PALINDRA KM 01+600 B: gerbang tol, malam, sepi, hujan.",
@@ -541,9 +541,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.227
+    "score": 0.238
   },
   "atcs-binamarga-tol-palembang-indralaya-9": {
     "caption": "Tol Palembang Indralaya - PALINDRA KM 05+600 A: gerbang tol, malam, sepi, cerah.",
@@ -554,9 +554,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.227
+    "score": 0.238
   },
   "atcs-binamarga-tol-palembang-indralaya-10": {
     "caption": "Tol Palembang Indralaya - PALINDRA KM 05+600 B: gerbang tol, malam, sepi, hujan.",
@@ -567,22 +567,22 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.1
+    "score": 0.117
   },
   "atcs-binamarga-tol-palembang-indralaya-11": {
-    "caption": "Tol Palembang Indralaya - PALINDRA KM 10+000 A: gerbang tol, malam, sepi, cerah.",
+    "caption": "Tol Palembang Indralaya - PALINDRA KM 10+000 A: gerbang tol, malam, sepi, hujan.",
     "tags": {
       "time": "malam",
       "traffic": "sepi",
-      "weather": "cerah",
+      "weather": "hujan",
       "place": "gerbang tol"
     },
     "blank": false,
     "frozen": false,
     "anomaly": false,
-    "score": 0.227
+    "score": 0.238
   },
   "atcs-binamarga-tol-palembang-indralaya-12": {
     "caption": "Tol Palembang Indralaya - PALINDRA KM 10+000 B: gerbang tol, malam, sepi, hujan.",
@@ -593,9 +593,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.227
+    "score": 0.135
   },
   "atcs-binamarga-tol-palembang-indralaya-13": {
     "caption": "Tol Palembang Indralaya - PALINDRA KM 14+700 A: gerbang tol, malam, sepi, hujan.",
@@ -606,9 +606,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.227
+    "score": 0.238
   },
   "atcs-binamarga-tol-palembang-indralaya-14": {
     "caption": "Tol Palembang Indralaya - PALINDRA KM 14+700 B: gerbang tol, malam, sepi, cerah.",
@@ -619,9 +619,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.227
+    "score": 0.238
   },
   "atcs-binamarga-tol-palembang-indralaya-15": {
     "caption": "Tol Palembang Indralaya - PALINDRA KM 18+300 A: gerbang tol, siang, sepi, hujan.",
@@ -632,9 +632,9 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.227
+    "score": 0.238
   },
   "atcs-binamarga-tol-palembang-indralaya-16": {
     "caption": "Tol Palembang Indralaya - PALINDRA KM 18+300 B: gerbang tol, malam, sepi, cerah.",
@@ -645,8 +645,8 @@
       "place": "gerbang tol"
     },
     "blank": false,
-    "frozen": false,
+    "frozen": true,
     "anomaly": false,
-    "score": 0.227
+    "score": 0.238
   }
 }
