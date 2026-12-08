@@ -113,34 +113,6 @@
       "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-kemenhub-terminal-aal-pintu-masuk.jpg"
     },
     {
-      "name": "Lampung 180+000 A",
-      "group": "Tol Lampung",
-      "url": "https://pub.hk-opt.com/LiveApp/streams/Sz66S9K9q8wO1676355519747.m3u8",
-      "tvg-id": "oc-105303",
-      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105303.jpg"
-    },
-    {
-      "name": "Lampung 180+000 B",
-      "group": "Tol Lampung",
-      "url": "https://pub.hk-opt.com/LiveApp/streams/OYvGskpG5Xgx1675840402605.m3u8",
-      "tvg-id": "oc-105304",
-      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105304.jpg"
-    },
-    {
-      "name": "Lampung 181+000 A",
-      "group": "Tol Lampung",
-      "url": "https://pub.hk-opt.com/LiveApp/streams/t8nGJjBmGrrn1675840443964.m3u8",
-      "tvg-id": "oc-105305",
-      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105305.jpg"
-    },
-    {
-      "name": "Lampung 181+000 B",
-      "group": "Tol Lampung",
-      "url": "https://pub.hk-opt.com/LiveApp/streams/OAAGJkYZD1c41675840461119.m3u8",
-      "tvg-id": "oc-105306",
-      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105306.jpg"
-    },
-    {
       "name": "Palindra 01+600 A",
       "group": "Tol Palindra",
       "url": "https://pub.hk-opt.com/LiveApp/streams/267565493547947969759647.m3u8",
@@ -349,6 +321,13 @@
       "url": "https://pub2.hk-opt.com/LiveApp/streams/429890133451227723270508.m3u8",
       "tvg-id": "atcs-binamarga-tol-palembang-indralaya-16",
       "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-16.jpg"
+    },
+    {
+      "name": "CCTV Simpang Polda",
+      "group": "Alang-Alang Lebar",
+      "url": "https://cctv.palembang.go.id/api/cctv/68f599c557309f826693740c/playback/index.m3u8",
+      "tvg-id": "plb-CCTV-SIMPANG-POLDA-03",
+      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-SIMPANG-POLDA-03.jpg"
     }
   ]
 }

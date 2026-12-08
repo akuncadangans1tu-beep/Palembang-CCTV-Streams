@@ -1,6 +1,6 @@
-# Laporan — 2026-12-08T11:07:21Z
+# Laporan — 2026-12-08T22:32:43Z
 
-- **50** · 🟢40 · 🔴10 · hapus 17
+- **47** · 🟢42 · 🔴5 · hapus 20
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -21,16 +21,15 @@
 | CCTV Simpang Polda | 🆕 NEW | sumber |
 | CCTV KANTIN/MUSHOLA/HALAMAN PARKIR PTA Palembang | 🆕 NEW | sumber |
 | CCTV PTSP PTA Palembang | 🆕 NEW | sumber |
-| CCTV Benteng Kuto Besak | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Simpang Angkatan 45 | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Masjid Agung | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Plaza 7 Ulu | ⚠️ FAIL | segmen 404 (1/3) |
-| Lampung 180+000 A | ⚠️ FAIL | HTTP 404 (2/3) |
-| Lampung 180+000 B | ⚠️ FAIL | HTTP 404 (2/3) |
-| Lampung 181+000 A | ⚠️ FAIL | HTTP 404 (2/3) |
-| Lampung 181+000 B | ⚠️ FAIL | HTTP 404 (2/3) |
-| Palindra 01+600 A | ⚠️ FAIL | HTTP 404 (2/3) |
-| Tol Palembang Indralaya - PALINDRA KM 01+600 A | ⚠️ FAIL | HTTP 404 (2/3) |
+| CCTV Lampu Merah Kol Atmo | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Simpang Angkatan 45 | ⚠️ FAIL | segmen 404 (2/3) |
+| CCTV Simpang Macan Lindungan | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Kambang Iwak | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Lapangan Parkir Pasar 16 | ⚠️ FAIL | HTTP 404 (1/3) |
+| Lampung 180+000 A | ❌ REMOVED | gagal 3x (HTTP 404) |
+| Lampung 180+000 B | ❌ REMOVED | gagal 3x (HTTP 404) |
+| Lampung 181+000 A | ❌ REMOVED | gagal 3x (HTTP 404) |
+| Lampung 181+000 B | ❌ REMOVED | gagal 3x (HTTP 404) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
@@ -45,6 +44,5 @@
 | CCTV Kebun Sayur | ❌ REMOVED | baru tapi mati |
 | CCTV SP IP | ❌ REMOVED | baru tapi mati |
 | CCTV Cinde | ❌ REMOVED | baru tapi mati |
-| CCTV Simpang Polda | ❌ REMOVED | baru tapi mati |
 | CCTV KANTIN/MUSHOLA/HALAMAN PARKIR PTA Palembang | ❌ REMOVED | baru tapi mati |
 | CCTV PTSP PTA Palembang | ❌ REMOVED | baru tapi mati |

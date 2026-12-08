@@ -1,6 +1,6 @@
-# 🗺️ Area Belum Tercakup — 08 Dec 2026 18:07 WIB
+# 🗺️ Area Belum Tercakup — 09 Dec 2026 05:32 WIB
 
-_Cakupan **3**/18 kecamatan & **2**/4 ruas tol._
+_Cakupan **3**/18 kecamatan & **1**/4 ruas tol._
 
 ## 🏘️ Kecamatan tanpa kamera (15)
 - [ ] **Bukit Kecil**
@@ -19,7 +19,8 @@ _Cakupan **3**/18 kecamatan & **2**/4 ruas tol._
 - [ ] **Kalidoni**
 - [ ] **Seberang Ulu Tiga**
 
-## 🛣️ Ruas tol tanpa kamera (2)
+## 🛣️ Ruas tol tanpa kamera (3)
+- [ ] **Tol Lampung** — Bakauheni - Terbanggi Besar
 - [ ] **Tol Kayu Agung - Palembang** — Kayu Agung - Palembang
 - [ ] **Tol Pematang Panggang - Kayu Agung** — PPKA
 
