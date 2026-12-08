@@ -1,29 +1,29 @@
-# 📈 Week-over-Week — 07 Dec 2026
+# 📈 Week-over-Week — 08 Dec 2026
 
 ## Membaik (7 hari terakhir vs 7 hari sebelumnya)
 | Kamera | Sebelumnya | Sekarang | Δ |
 |---|---|---|---|
-| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 67% | 100% | +33 |
-| Tol Palembang Indralaya - PALINDRA Gate Palembang | 89% | 100% | +11 |
-| CCTV Plaza 7 Ulu | 85% | 94% | +9 |
-| CCTV Simpang Macan Lindungan | 81% | 89% | +7 |
-| PALINDRA GT Indralaya | 93% | 100% | +7 |
-| Lampung 180+000 B | 96% | 100% | +4 |
-| Lampung 181+000 B | 96% | 100% | +4 |
-| Palindra 03+600 A | 96% | 100% | +4 |
-| Palindra 04+600 B | 96% | 100% | +4 |
-| PALINDRA GT KTM RAMBUTAN | 96% | 100% | +4 |
+| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 77% | 100% | +23 |
+| CCTV Pasar 16 | 71% | 80% | +9 |
+| Tol Palembang Indralaya - PALINDRA Gate Palembang | 92% | 100% | +8 |
+| Tol Palembang Indralaya - PALINDRA Gate Pemulutan | 92% | 100% | +8 |
+| PALINDRA GT Indralaya | 94% | 100% | +6 |
+| CCTV Plaza 7 Ulu | 87% | 93% | +6 |
+| CCTV SP Charitas | 87% | 93% | +6 |
+| Palindra 03+600 A | 97% | 100% | +3 |
+| Palindra 04+600 B | 97% | 100% | +3 |
+| PALINDRA GT KTM RAMBUTAN | 97% | 100% | +3 |
 
 ## Menurun
 | Kamera | Sebelumnya | Sekarang | Δ |
 |---|---|---|---|
-| CCTV Simpang Polda | 85% | 41% | -44 |
-| CCTV Benteng Kuto Besak | 100% | 65% | -35 |
-| CCTV SP Samsat | 85% | 59% | -26 |
-| CCTV Lampu Merah Kol Atmo | 85% | 61% | -24 |
-| CCTV Masjid Agung | 81% | 58% | -23 |
-| CCTV Simpang Angkatan 45 | 89% | 67% | -22 |
-| CCTV DEPAN DISDUKCAPIL | 100% | 83% | -17 |
-| Tol Palembang Indralaya - PALINDRA KM 10+000 B | 100% | 94% | -6 |
-| Tol Palembang Indralaya - PALINDRA Gate Pemulutan | 100% | 94% | -6 |
-| Tol Palembang Indralaya - PALINDRA IC Pemulutan | 100% | 94% | -6 |
+| CCTV Simpang Polda | 81% | 38% | -42 |
+| CCTV Simpang Angkatan 45 | 90% | 60% | -30 |
+| CCTV Benteng Kuto Besak | 94% | 71% | -22 |
+| CCTV Lampu Merah Kol Atmo | 81% | 67% | -14 |
+| CCTV SP Samsat | 80% | 67% | -13 |
+| Tol Palembang Indralaya - PALINDRA KM 01+600 A | 100% | 87% | -13 |
+| CCTV Kambang Iwak | 100% | 87% | -13 |
+| CCTV Punti Kayu | 92% | 80% | -12 |
+| CCTV Masjid Agung | 77% | 67% | -11 |
+| Palindra 01+600 A | 97% | 87% | -10 |
