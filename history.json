@@ -1,7 +1,7 @@
 {
   "plb-CCTV-KM12-13": {
-    "total": 54,
-    "ok": 45,
+    "total": 55,
+    "ok": 46,
     "recent": [
       true,
       true,
@@ -16,13 +16,13 @@
       true,
       true,
       true,
-      true,
       false,
       true,
       true,
       false,
       true,
       false,
+      true,
       true,
       true,
       true,
@@ -34,50 +34,49 @@
       true,
       true
     ],
-    "uptime_pct": 83
+    "uptime_pct": 84
   },
   "plb-CCTV-MANDIRI-38": {
-    "total": 54,
-    "ok": 40,
-    "recent": [
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-      false,
-      true,
-      false,
-      false,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-      true,
-      false,
-      true,
-      true,
-      false,
-      true,
-      true,
-      false,
-      true,
-      true,
-      true,
-      false
-    ],
-    "uptime_pct": 74
-  },
-  "plb-CCTV-P16-36": {
-    "total": 54,
+    "total": 55,
     "ok": 41,
     "recent": [
       true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    "uptime_pct": 75
+  },
+  "plb-CCTV-P16-36": {
+    "total": 55,
+    "ok": 42,
+    "recent": [
       false,
       true,
       true,
@@ -95,6 +94,7 @@
       true,
       true,
       false,
+      true,
       true,
       true,
       true,
@@ -111,8 +111,8 @@
     "uptime_pct": 76
   },
   "plb-CCTV-PLAZA7-ULU-20": {
-    "total": 54,
-    "ok": 46,
+    "total": 55,
+    "ok": 47,
     "recent": [
       true,
       true,
@@ -133,7 +133,6 @@
       true,
       true,
       true,
-      true,
       false,
       true,
       true,
@@ -143,13 +142,14 @@
       true,
       true,
       false,
-      false
+      false,
+      true
     ],
     "uptime_pct": 85
   },
   "plb-CCTV-SIMPANG-ANGKATAN-45-05": {
-    "total": 54,
-    "ok": 43,
+    "total": 55,
+    "ok": 44,
     "recent": [
       true,
       true,
@@ -165,7 +165,6 @@
       true,
       true,
       true,
-      true,
       false,
       false,
       true,
@@ -177,6 +176,7 @@
       true,
       false,
       false,
+      true,
       true,
       true,
       true,
@@ -184,82 +184,8 @@
     ],
     "uptime_pct": 80
   },
-  "plb-CCTV-SIMPANG-4-MACANLINDUNGAN-04": {
-    "total": 54,
-    "ok": 43,
-    "recent": [
-      false,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-      true,
-      false,
-      true,
-      true,
-      true,
-      true,
-      false,
-      false,
-      true,
-      false,
-      false
-    ],
-    "uptime_pct": 80
-  },
   "plb-CCTV-CHARITAS-08": {
-    "total": 54,
-    "ok": 48,
-    "recent": [
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false
-    ],
-    "uptime_pct": 89
-  },
-  "oc-105274": {
-    "total": 54,
+    "total": 55,
     "ok": 49,
     "recent": [
       true,
@@ -269,6 +195,42 @@
       true,
       true,
       true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    "uptime_pct": 89
+  },
+  "oc-105274": {
+    "total": 55,
+    "ok": 50,
+    "recent": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
       true,
       true,
       true,
@@ -291,13 +253,14 @@
       true,
       true,
       true,
-      false
+      false,
+      true
     ],
     "uptime_pct": 91
   },
   "oc-105275": {
-    "total": 54,
-    "ok": 54,
+    "total": 55,
+    "ok": 55,
     "recent": [
       true,
       true,
@@ -333,8 +296,8 @@
     "uptime_pct": 100
   },
   "oc-105276": {
-    "total": 54,
-    "ok": 54,
+    "total": 55,
+    "ok": 55,
     "recent": [
       true,
       true,
@@ -370,8 +333,8 @@
     "uptime_pct": 100
   },
   "oc-105277": {
-    "total": 54,
-    "ok": 54,
+    "total": 55,
+    "ok": 55,
     "recent": [
       true,
       true,
@@ -407,8 +370,8 @@
     "uptime_pct": 100
   },
   "oc-105278": {
-    "total": 54,
-    "ok": 53,
+    "total": 55,
+    "ok": 54,
     "recent": [
       true,
       true,
@@ -444,8 +407,8 @@
     "uptime_pct": 98
   },
   "oc-105279": {
-    "total": 54,
-    "ok": 54,
+    "total": 55,
+    "ok": 55,
     "recent": [
       true,
       true,
@@ -481,8 +444,8 @@
     "uptime_pct": 100
   },
   "oc-105280": {
-    "total": 54,
-    "ok": 52,
+    "total": 55,
+    "ok": 53,
     "recent": [
       true,
       true,
@@ -511,15 +474,15 @@
       true,
       true,
       true,
-      true,
       false,
+      true,
       true
     ],
     "uptime_pct": 96
   },
   "oc-105281": {
-    "total": 54,
-    "ok": 53,
+    "total": 55,
+    "ok": 54,
     "recent": [
       true,
       true,
@@ -548,15 +511,15 @@
       true,
       true,
       true,
-      true,
       false,
+      true,
       true
     ],
     "uptime_pct": 98
   },
   "oc-105282": {
-    "total": 54,
-    "ok": 53,
+    "total": 55,
+    "ok": 54,
     "recent": [
       true,
       true,
@@ -585,14 +548,88 @@
       true,
       true,
       true,
-      true,
       false,
+      true,
       true
     ],
     "uptime_pct": 98
   },
   "oc-105283": {
-    "total": 54,
+    "total": 55,
+    "ok": 54,
+    "recent": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "uptime_pct": 98
+  },
+  "oc-105284": {
+    "total": 55,
+    "ok": 52,
+    "recent": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "uptime_pct": 95
+  },
+  "oc-105285": {
+    "total": 55,
     "ok": 53,
     "recent": [
       true,
@@ -622,88 +659,51 @@
       true,
       true,
       true,
-      true,
       false,
-      true
-    ],
-    "uptime_pct": 98
-  },
-  "oc-105284": {
-    "total": 54,
-    "ok": 51,
-    "recent": [
       true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-      true
-    ],
-    "uptime_pct": 94
-  },
-  "oc-105285": {
-    "total": 54,
-    "ok": 52,
-    "recent": [
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
       true
     ],
     "uptime_pct": 96
   },
   "oc-105286": {
-    "total": 54,
+    "total": 55,
+    "ok": 53,
+    "recent": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "uptime_pct": 96
+  },
+  "oc-105287": {
+    "total": 55,
     "ok": 52,
     "recent": [
       true,
@@ -715,8 +715,7 @@
       true,
       true,
       true,
-      true,
-      true,
+      false,
       true,
       true,
       true,
@@ -735,54 +734,17 @@
       true,
       true,
       false,
+      true,
       true
     ],
-    "uptime_pct": 96
-  },
-  "oc-105287": {
-    "total": 54,
-    "ok": 51,
-    "recent": [
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-      true
-    ],
-    "uptime_pct": 94
+    "uptime_pct": 95
   },
   "plb-CCTV-DA-24": {
-    "total": 40,
-    "ok": 35,
+    "total": 41,
+    "ok": 36,
     "recent": [
       true,
       true,
-      true,
       false,
       true,
       true,
@@ -809,16 +771,17 @@
       true,
       false,
       true,
-      false
+      false,
+      true
     ],
     "uptime_pct": 88
   },
   "atcs-binamarga-tol-palembang-indralaya-1": {
-    "total": 34,
-    "ok": 33,
+    "total": 35,
+    "ok": 34,
     "recent": [
-      true,
       false,
+      true,
       true,
       true,
       true,
@@ -851,8 +814,8 @@
     "uptime_pct": 97
   },
   "atcs-binamarga-tol-palembang-indralaya-11": {
-    "total": 34,
-    "ok": 33,
+    "total": 35,
+    "ok": 34,
     "recent": [
       true,
       true,
@@ -881,15 +844,15 @@
       true,
       true,
       true,
-      true,
       false,
+      true,
       true
     ],
     "uptime_pct": 97
   },
   "atcs-binamarga-tol-palembang-indralaya-12": {
-    "total": 34,
-    "ok": 32,
+    "total": 35,
+    "ok": 33,
     "recent": [
       true,
       true,
@@ -905,7 +868,6 @@
       true,
       true,
       true,
-      true,
       false,
       true,
       true,
@@ -920,13 +882,14 @@
       true,
       true,
       false,
+      true,
       true
     ],
     "uptime_pct": 94
   },
   "atcs-binamarga-tol-palembang-indralaya-13": {
-    "total": 34,
-    "ok": 33,
+    "total": 35,
+    "ok": 34,
     "recent": [
       true,
       true,
@@ -955,15 +918,15 @@
       true,
       true,
       true,
-      true,
       false,
+      true,
       true
     ],
     "uptime_pct": 97
   },
   "atcs-binamarga-tol-palembang-indralaya-14": {
-    "total": 34,
-    "ok": 33,
+    "total": 35,
+    "ok": 34,
     "recent": [
       true,
       true,
@@ -992,15 +955,15 @@
       true,
       true,
       true,
-      true,
       false,
+      true,
       true
     ],
     "uptime_pct": 97
   },
   "atcs-binamarga-tol-palembang-indralaya-15": {
-    "total": 34,
-    "ok": 33,
+    "total": 35,
+    "ok": 34,
     "recent": [
       true,
       true,
@@ -1029,15 +992,15 @@
       true,
       true,
       true,
-      true,
       false,
+      true,
       true
     ],
     "uptime_pct": 97
   },
   "atcs-binamarga-tol-palembang-indralaya-16": {
-    "total": 34,
-    "ok": 32,
+    "total": 35,
+    "ok": 33,
     "recent": [
       true,
       true,
@@ -1066,22 +1029,21 @@
       true,
       true,
       true,
-      true,
       false,
-      false
+      false,
+      true
     ],
     "uptime_pct": 94
   },
   "atcs-binamarga-tol-palembang-indralaya-2": {
-    "total": 34,
-    "ok": 32,
+    "total": 35,
+    "ok": 33,
     "recent": [
       true,
       true,
       true,
       true,
       true,
-      true,
       false,
       true,
       true,
@@ -1105,13 +1067,14 @@
       true,
       true,
       false,
+      true,
       true
     ],
     "uptime_pct": 94
   },
   "atcs-binamarga-tol-palembang-indralaya-3": {
-    "total": 34,
-    "ok": 33,
+    "total": 35,
+    "ok": 34,
     "recent": [
       true,
       true,
@@ -1140,15 +1103,15 @@
       true,
       true,
       true,
-      true,
       false,
+      true,
       true
     ],
     "uptime_pct": 97
   },
   "atcs-binamarga-tol-palembang-indralaya-4": {
-    "total": 34,
-    "ok": 33,
+    "total": 35,
+    "ok": 34,
     "recent": [
       true,
       true,
@@ -1177,14 +1140,51 @@
       true,
       true,
       true,
-      true,
       false,
+      true,
       true
     ],
     "uptime_pct": 97
   },
   "atcs-binamarga-tol-palembang-indralaya-5": {
-    "total": 34,
+    "total": 35,
+    "ok": 34,
+    "recent": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "uptime_pct": 97
+  },
+  "atcs-binamarga-tol-palembang-indralaya-6": {
+    "total": 35,
     "ok": 33,
     "recent": [
       true,
@@ -1196,44 +1196,6 @@
       true,
       true,
       true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      false,
-      true
-    ],
-    "uptime_pct": 97
-  },
-  "atcs-binamarga-tol-palembang-indralaya-6": {
-    "total": 34,
-    "ok": 32,
-    "recent": [
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
-      true,
       false,
       true,
       true,
@@ -1253,13 +1215,14 @@
       true,
       true,
       false,
+      true,
       true
     ],
     "uptime_pct": 94
   },
   "atcs-binamarga-tol-palembang-indralaya-7": {
-    "total": 34,
-    "ok": 30,
+    "total": 35,
+    "ok": 31,
     "recent": [
       true,
       true,
@@ -1275,7 +1238,6 @@
       true,
       true,
       true,
-      true,
       false,
       true,
       true,
@@ -1290,13 +1252,14 @@
       true,
       true,
       true,
-      false
+      false,
+      true
     ],
-    "uptime_pct": 88
+    "uptime_pct": 89
   },
   "atcs-binamarga-tol-palembang-indralaya-8": {
-    "total": 34,
-    "ok": 34,
+    "total": 35,
+    "ok": 35,
     "recent": [
       true,
       true,
@@ -1332,8 +1295,8 @@
     "uptime_pct": 100
   },
   "atcs-binamarga-tol-palembang-indralaya-9": {
-    "total": 34,
-    "ok": 33,
+    "total": 35,
+    "ok": 34,
     "recent": [
       true,
       true,
@@ -1362,20 +1325,20 @@
       true,
       true,
       true,
-      true,
       false,
+      true,
       true
     ],
     "uptime_pct": 97
   },
   "atcs-kemenhub-terminal-aal-pintu-masuk": {
-    "total": 34,
-    "ok": 31,
+    "total": 35,
+    "ok": 32,
     "recent": [
       true,
+      false,
+      false,
       true,
-      false,
-      false,
       true,
       true,
       true,
@@ -1406,15 +1369,14 @@
     "uptime_pct": 91
   },
   "plb-CCTV-CAPIL-26": {
-    "total": 33,
-    "ok": 29,
+    "total": 34,
+    "ok": 30,
     "recent": [
       true,
       true,
       true,
       true,
       true,
-      true,
       false,
       true,
       true,
@@ -1438,13 +1400,14 @@
       true,
       true,
       false,
+      true,
       true
     ],
     "uptime_pct": 88
   },
   "plb-CCTV-PUNTI-KAYU-14": {
-    "total": 33,
-    "ok": 29,
+    "total": 34,
+    "ok": 30,
     "recent": [
       true,
       true,
@@ -1455,7 +1418,6 @@
       true,
       true,
       true,
-      true,
       false,
       true,
       true,
@@ -1469,6 +1431,7 @@
       false,
       true,
       false,
+      true,
       true,
       true,
       true,
@@ -1480,8 +1443,8 @@
     "uptime_pct": 88
   },
   "atcs-binamarga-tol-palembang-indralaya-10": {
-    "total": 33,
-    "ok": 32,
+    "total": 34,
+    "ok": 33,
     "recent": [
       true,
       true,
@@ -1510,15 +1473,15 @@
       true,
       true,
       true,
-      true,
       false,
+      true,
       true
     ],
     "uptime_pct": 97
   },
   "plb-CCTV-KAMBANGIWAK-28": {
-    "total": 24,
-    "ok": 20,
+    "total": 25,
+    "ok": 21,
     "recent": [
       true,
       true,
@@ -1541,15 +1504,16 @@
       true,
       false,
       false,
+      true,
       true,
       true,
       true
     ],
-    "uptime_pct": 83
+    "uptime_pct": 84
   },
   "plb-CCTV-SPSAMSAT-21": {
-    "total": 21,
-    "ok": 14,
+    "total": 22,
+    "ok": 15,
     "recent": [
       true,
       true,
@@ -1571,12 +1535,32 @@
       false,
       true,
       true,
-      false
+      false,
+      true
+    ],
+    "uptime_pct": 68
+  },
+  "plb-CCTV-MASJID-AGUNG-09": {
+    "total": 12,
+    "ok": 8,
+    "recent": [
+      true,
+      true,
+      false,
+      true,
+      true,
+      false,
+      true,
+      false,
+      true,
+      false,
+      true,
+      true
     ],
     "uptime_pct": 67
   },
-  "plb-CCTV-MASJID-AGUNG-09": {
-    "total": 11,
+  "plb-CCTV-BKB-02": {
+    "total": 9,
     "ok": 7,
     "recent": [
       true,
@@ -1584,40 +1568,24 @@
       false,
       true,
       true,
-      false,
       true,
-      false,
       true,
       false,
       true
     ],
-    "uptime_pct": 64
-  },
-  "plb-CCTV-BKB-02": {
-    "total": 8,
-    "ok": 6,
-    "recent": [
-      true,
-      true,
-      false,
-      true,
-      true,
-      true,
-      true,
-      false
-    ],
-    "uptime_pct": 75
+    "uptime_pct": 78
   },
   "plb-CCTV-SIMPANG-POLDA-03": {
-    "total": 5,
-    "ok": 4,
+    "total": 6,
+    "ok": 5,
     "recent": [
       true,
       false,
       true,
       true,
+      true,
       true
     ],
-    "uptime_pct": 80
+    "uptime_pct": 83
   }
 }
