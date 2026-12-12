@@ -1,6 +1,6 @@
-# Laporan — 2026-12-11T21:41:54Z
+# Laporan — 2026-12-12T11:41:57Z
 
-- **45** · 🟢45 · 🔴0 · hapus 16
+- **46** · 🟢46 · 🔴0 · hapus 15
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -19,7 +19,7 @@
 | CCTV SP IP | 🆕 NEW | sumber |
 | CCTV Cinde | 🆕 NEW | sumber |
 | CCTV Lapangan Parkir Pasar 16 | 🆕 NEW | sumber |
-| CCTV Simpang Macan Lindungan | ❌ REMOVED | gagal 3x (segmen 404) |
+| CCTV Simpang Macan Lindungan | 🆕 NEW | sumber |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
