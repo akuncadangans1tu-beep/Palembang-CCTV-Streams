@@ -1,27 +1,26 @@
-# 📈 Week-over-Week — 13 Dec 2026
+# 📈 Week-over-Week — 14 Dec 2026
 
 ## Membaik (7 hari terakhir vs 7 hari sebelumnya)
 | Kamera | Sebelumnya | Sekarang | Δ |
 |---|---|---|---|
-| CCTV Pasar 16 | 61% | 100% | +39 |
-| Tol Palembang Indralaya - PALINDRA Gate Palembang | 94% | 100% | +6 |
-| CCTV Simpang Polda | 59% | 64% | +5 |
-| CCTV Masjid Agung | 62% | 67% | +5 |
-| CCTV KM 12 | 89% | 94% | +5 |
-| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 89% | 94% | +5 |
-| CCTV Darma Agung | 83% | 88% | +4 |
-| CCTV Lampu Merah Kol Atmo | 72% | 75% | +3 |
+| CCTV Pasar 16 | 69% | 100% | +31 |
+| CCTV KM 12 | 81% | 100% | +19 |
+| CCTV Simpang Polda | 47% | 58% | +12 |
+| CCTV SP Samsat | 60% | 71% | +11 |
+| CCTV Lampu Merah Kol Atmo | 62% | 71% | +9 |
+| CCTV Benteng Kuto Besak | 62% | 69% | +7 |
+| CCTV Masjid Agung | 60% | 64% | +4 |
 
 ## Menurun
 | Kamera | Sebelumnya | Sekarang | Δ |
 |---|---|---|---|
-| CCTV Simpang Macan Lindungan | 94% | 53% | -41 |
-| Lampung 180+000 A | 100% | 71% | -29 |
-| Lampung 180+000 B | 100% | 71% | -29 |
-| Lampung 181+000 A | 100% | 71% | -29 |
-| Lampung 181+000 B | 100% | 71% | -29 |
-| CCTV Simpang Angkatan 45 | 89% | 62% | -26 |
-| CCTV Plaza 7 Ulu | 100% | 75% | -25 |
-| CCTV Lapangan Parkir Pasar 16 | 83% | 67% | -17 |
-| Palindra 01+600 A | 94% | 81% | -13 |
-| Tol Palembang Indralaya - PALINDRA KM 01+600 A | 94% | 81% | -13 |
+| Lampung 180+000 A | 100% | 50% | -50 |
+| Lampung 180+000 B | 100% | 50% | -50 |
+| Lampung 181+000 A | 100% | 50% | -50 |
+| Lampung 181+000 B | 100% | 50% | -50 |
+| CCTV Simpang Macan Lindungan | 88% | 54% | -34 |
+| CCTV Lapangan Parkir Pasar 16 | 81% | 50% | -31 |
+| Palindra 01+600 A | 94% | 71% | -22 |
+| Tol Palembang Indralaya - PALINDRA KM 01+600 A | 94% | 71% | -22 |
+| CCTV Kambang Iwak | 93% | 71% | -22 |
+| Tol Palembang Indralaya - PALINDRA KM 18+300 B | 100% | 79% | -21 |
