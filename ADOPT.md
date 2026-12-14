@@ -1,4 +1,4 @@
-# 🤝 Adopsi Kamera — 07 Dec 2026
+# 🤝 Adopsi Kamera — 14 Dec 2026
 
 Warga yang mengadopsi kamera jadi steward: lapor gangguan, verifikasi, dapat kredit.
 

@@ -1,29 +1,25 @@
-# 🌦️ Environment Watch — 07 Dec 2026 09:44 WIB
+# 🌦️ Environment Watch — 14 Dec 2026 16:35 WIB
 
 _Estimasi heuristik dari thumbnail, bukan sensor resmi. Untuk verifikasi silang._
 
 | Kamera | Banjir | Kabut | Hujan | Malam gelap | Flag |
 |---|---|---|---|---|---|
-| CCTV Lampu Merah Kol Atmo | 0.029 | 0.926 | 1.0 | 0.0 | kabut-asap, hujan |
-| CCTV Simpang Angkatan 45 | 0.014 | 1.0 | 0.903 | 0.0 | kabut-asap, hujan |
-| CCTV Simpang Macan Lindungan | 0.026 | 0.868 | 0.973 | 0.0 | kabut-asap, hujan |
+| CCTV Benteng Kuto Besak | 0.015 | 0.975 | 0.905 | 0.0 | kabut-asap, hujan |
+| CCTV Lampu Merah Kol Atmo | 0.125 | 0.677 | 1.0 | 0.0 | kabut-asap, hujan |
+| CCTV Simpang Angkatan 45 | 0.057 | 0.911 | 0.958 | 0.0 | kabut-asap, hujan |
+| CCTV Simpang Macan Lindungan | 0.02 | 0.671 | 0.943 | 0.0 | kabut-asap, hujan |
 | CCTV Simpang Polda | 0.023 | 0.831 | 0.927 | 0.0 | kabut-asap, hujan |
-| CCTV Kambang Iwak | 0.08 | 1.0 | 0.858 | 0.0 | kabut-asap, hujan |
-| CCTV Masjid Agung | 0.038 | 1.0 | 0.983 | 0.0 | kabut-asap, hujan |
-| CCTV SP Samsat | 0.244 | 1.0 | 0.8 | 0.0 | kabut-asap, hujan |
-| CCTV Punti Kayu | 0.058 | 0.974 | 0.862 | 0.0 | kabut-asap, hujan |
-| CCTV DEPAN DISDUKCAPIL | 0.101 | 0.95 | 0.863 | 0.0 | kabut-asap, hujan |
-| CCTV KM 12 | 0.129 | 1.0 | 0.806 | 0.0 | kabut-asap, hujan |
-| CCTV Darma Agung | 0.073 | 0.957 | 0.908 | 0.0 | kabut-asap, hujan |
-| CCTV Lapangan Parkir Pasar 16 | 0.057 | 1.0 | 0.901 | 0.0 | kabut-asap, hujan |
-| CCTV SP Charitas | 0.028 | 1.0 | 0.895 | 0.0 | kabut-asap, hujan |
-| CCTV Pasar 16 | 0.068 | 0.97 | 0.784 | 0.0 | kabut-asap, hujan |
-| CCTV Plaza 7 Ulu | 0.061 | 1.0 | 0.817 | 0.0 | kabut-asap, hujan |
-| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 0.136 | 1.0 | 0.96 | 0.0 | kabut-asap, hujan |
-| Lampung 180+000 A | 0.0 | 1.0 | 0.926 | 0.0 | kabut-asap, hujan |
-| Lampung 180+000 B | 0.0 | 0.711 | 1.0 | 0.0 | kabut-asap, hujan |
-| Lampung 181+000 A | 0.0 | 0.788 | 1.0 | 0.0 | kabut-asap, hujan |
-| Lampung 181+000 B | 0.148 | 1.0 | 0.756 | 0.0 | kabut-asap, hujan |
+| CCTV Kambang Iwak | 0.048 | 0.856 | 0.896 | 0.0 | kabut-asap, hujan |
+| CCTV Masjid Agung | 0.105 | 0.965 | 0.981 | 0.0 | kabut-asap, hujan |
+| CCTV SP Samsat | 0.046 | 1.0 | 0.84 | 0.0 | kabut-asap, hujan |
+| CCTV Punti Kayu | 0.01 | 0.694 | 0.975 | 0.0 | kabut-asap, hujan |
+| CCTV DEPAN DISDUKCAPIL | 0.031 | 0.864 | 0.88 | 0.0 | kabut-asap, hujan |
+| CCTV KM 12 | 0.148 | 1.0 | 0.843 | 0.0 | kabut-asap, hujan |
+| CCTV Darma Agung | 0.114 | 0.777 | 0.935 | 0.0 | kabut-asap, hujan |
+| CCTV SP Charitas | 0.016 | 0.814 | 1.0 | 0.0 | kabut-asap, hujan |
+| CCTV Pasar 16 | 0.078 | 0.84 | 0.747 | 0.0 | kabut-asap, hujan |
+| CCTV Plaza 7 Ulu | 0.071 | 0.949 | 0.722 | 0.0 | kabut-asap, hujan |
+| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 0.106 | 1.0 | 0.926 | 0.0 | kabut-asap, hujan |
 | Palindra 01+600 A | 0.124 | 0.97 | 0.942 | 0.0 | kabut-asap, hujan |
 | Palindra 01+600 B | 0.05 | 1.0 | 0.891 | 0.0 | kabut-asap, hujan |
 | Palindra 02+600 A | 0.191 | 1.0 | 0.856 | 0.0 | kabut-asap, hujan |
