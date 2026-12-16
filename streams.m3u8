@@ -147,11 +147,7 @@ https://pub2.hk-opt.com/LiveApp/streams/830420490000028390395192.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://atcsindonesia.com/
 https://pub2.hk-opt.com/LiveApp/streams/470984176555780160791642.m3u8
-#EXTINF:-1 tvg-id="atcs-binamarga-tol-palembang-indralaya-15" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-15.jpg" group-title="Tol Palindra" tvg-chno="45" tvg-country="ID" tvg-language="Indonesian",Tol Palembang Indralaya - PALINDRA KM 18+300 A
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://atcsindonesia.com/
-https://pub2.hk-opt.com/LiveApp/streams/426719818405515807543344.m3u8
-#EXTINF:-1 tvg-id="atcs-binamarga-tol-palembang-indralaya-16" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-16.jpg" group-title="Tol Palindra" tvg-chno="46" tvg-country="ID" tvg-language="Indonesian",Tol Palembang Indralaya - PALINDRA KM 18+300 B
+#EXTINF:-1 tvg-id="atcs-binamarga-tol-palembang-indralaya-16" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-16.jpg" group-title="Tol Palindra" tvg-chno="45" tvg-country="ID" tvg-language="Indonesian",Tol Palembang Indralaya - PALINDRA KM 18+300 B
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://atcsindonesia.com/
 https://pub2.hk-opt.com/LiveApp/streams/429890133451227723270508.m3u8

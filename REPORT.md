@@ -1,6 +1,6 @@
-# Laporan — 2026-12-15T05:33:07Z
+# Laporan — 2026-12-16T01:52:02Z
 
-- **46** · 🟢40 · 🔴6 · hapus 15
+- **45** · 🟢39 · 🔴6 · hapus 16
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -19,12 +19,13 @@
 | CCTV SP IP | 🆕 NEW | sumber |
 | CCTV Cinde | 🆕 NEW | sumber |
 | CCTV Lapangan Parkir Pasar 16 | 🆕 NEW | sumber |
-| CCTV Lampu Merah Kol Atmo | ⚠️ FAIL | segmen 404 (2/3) |
-| CCTV Simpang Macan Lindungan | ⚠️ FAIL | segmen 404 (2/3) |
-| CCTV Simpang Polda | ⚠️ FAIL | segmen 404 (2/3) |
-| CCTV Punti Kayu | ⚠️ FAIL | segmen 404 (2/3) |
-| CCTV Darma Agung | ⚠️ FAIL | segmen 404 (1/3) |
-| Tol Palembang Indralaya - PALINDRA KM 18+300 A | ⚠️ FAIL | segmen 404 (2/3) |
+| CCTV SP Charitas | ⚠️ FAIL | segmen 404 (1/3) |
+| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | ⚠️ FAIL | URLError: <urlopen error [Errno 111] Connection refused> (1/3) |
+| PALINDRA GT Indralaya | ⚠️ FAIL | HTTP 404 (1/3) |
+| Tol Palembang Indralaya - PALINDRA GT Indralaya | ⚠️ FAIL | HTTP 404 (1/3) |
+| Tol Palembang Indralaya - PALINDRA KM 10+000 A | ⚠️ FAIL | segmen 404 (1/3) |
+| Tol Palembang Indralaya - PALINDRA KM 18+300 B | ⚠️ FAIL | HTTP 404 (1/3) |
+| Tol Palembang Indralaya - PALINDRA KM 18+300 A | ❌ REMOVED | gagal 3x (HTTP 404) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
