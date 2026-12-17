@@ -292,25 +292,6 @@ def merge(es, cat):
             rep.append((e["name"], "MIGRATED", f"{old} -> {i['url']}")); continue
         e = from_cat(i); bk[k] = e; es.append(e); rep.append((e["name"], "NEW", "sumber"))
     return rep
-    def sync(e, i):
-        e["attrs"]["group-title"] = i["group"]; e["attrs"]["tvg-logo"] = logo(i["key"]); e["extra"] = list(i.get("extra", [])); e["lat"], e["lng"] = i.get("lat"), i.get("lng")
-    seen = set()
-    for k, i in cat.items():
-        if i["url"] in seen: continue
-        seen.add(i["url"]); e = bk.get(k)
-        if e is not None:
-            if e["url"] != i["url"]: rep.append((e["name"], "UPDATED", i["url"])); e["url"] = i["url"]
-            sync(e, i); continue
-        e = bu.pop(i["url"], None)
-        if e is not None:
-            bn.pop(norm(e["name"]), None); e["key"] = k; e["attrs"]["tvg-id"] = k; sync(e, i); bk[k] = e
-            rep.append((e["name"], "ADOPTED", k)); continue
-        e = bn.pop(norm(i["name"]), None)
-        if e is not None:
-            bu.pop(e["url"], None); old = e["url"]; e["key"] = k; e["url"] = i["url"]; e["attrs"]["tvg-id"] = k; sync(e, i); bk[k] = e
-            rep.append((e["name"], "MIGRATED", f"{old} -> {i['url']}")); continue
-        e = from_cat(i); bk[k] = e; es.append(e); rep.append((e["name"], "NEW", "sumber"))
-    return rep
 
 def _namekey(n): return re.sub(r"\bkm\b", "", norm(n)).strip()
 def dedup(es):
@@ -434,7 +415,9 @@ def status_block(kept, res, hist, qual):
          "| Kamera | Grup | Status | Uptime | Riwayat | Kualitas |", "|---|---|:--:|:--:|---|:--:|"]
     for e in sorted(kept, key=lambda x: (x["attrs"].get("group-title", ""), x["name"].lower())):
         h = hist.get(e["key"], {}); ok = res.get(e["key"], (False, ""))[0]
-        L.append(f"| {e['name'].replace('|','\\|')} | {e['attrs'].get('group-title','').replace('|','\\|')} | {'🟢' if ok else '🔴'} | {h.get('uptime_pct',0)}% | {spark(h.get('recent',[]))} | {qual.get(e['key'],{}).get('resolution') or '—'} |")
+        name = e["name"].replace("|", r"\|")
+        group = e["attrs"].get("group-title", "").replace("|", r"\|")
+        L.append(f"| {name} | {group} | {'🟢' if ok else '🔴'} | {h.get('uptime_pct',0)}% | {spark(h.get('recent',[]))} | {qual.get(e['key'],{}).get('resolution') or '—'} |")
     return "\n".join(L)
 
 def links_block(repo):

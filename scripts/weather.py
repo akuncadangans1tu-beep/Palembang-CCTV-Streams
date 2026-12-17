@@ -38,6 +38,14 @@ def g(d, k, default=0):
     return default if v is None else v
 
 
+def at(values, index, default=0):
+    """Safely read an indexed API array, including absent or short arrays."""
+    if not isinstance(values, (list, tuple)) or index >= len(values):
+        return default
+    value = values[index]
+    return default if value is None else value
+
+
 def heat_index_c(t, rh):
     tf = t * 9 / 5 + 32
     if tf < 80:
@@ -87,24 +95,24 @@ def main():
     hourly = []
     for i in range(min(24, len(htimes))):
         hourly.append({"t": htimes[i],
-                       "temp": g(hr.get("temperature_2m"), i) if isinstance(hr.get("temperature_2m"), list) else 0,
-                       "prob": (hr.get("precipitation_probability") or [0] * len(htimes))[i],
-                       "precip": (hr.get("precipitation") or [0] * len(htimes))[i],
-                       "code": (hr.get("weather_code") or [0] * len(htimes))[i],
-                       "vis": (hr.get("visibility") or [10000] * len(htimes))[i]})
+                       "temp": at(hr.get("temperature_2m"), i),
+                       "prob": at(hr.get("precipitation_probability"), i),
+                       "precip": at(hr.get("precipitation"), i),
+                       "code": at(hr.get("weather_code"), i),
+                       "vis": at(hr.get("visibility"), i, 10000)})
     dtimes = dl.get("time") or []
     daily = []
     for i in range(len(dtimes)):
         daily.append({"date": dtimes[i],
-                      "tmax": (dl.get("temperature_2m_max") or [0] * len(dtimes))[i],
-                      "tmin": (dl.get("temperature_2m_min") or [0] * len(dtimes))[i],
-                      "rain": (dl.get("precipitation_sum") or [0] * len(dtimes))[i],
-                      "prob": (dl.get("precipitation_probability_max") or [0] * len(dtimes))[i],
-                      "code": (dl.get("weather_code") or [0] * len(dtimes))[i],
-                      "sunrise": (dl.get("sunrise") or [""] * len(dtimes))[i],
-                      "sunset": (dl.get("sunset") or [""] * len(dtimes))[i],
-                      "uv": (dl.get("uv_index_max") or [0] * len(dtimes))[i]})
-    vis = (hourly[0]["vis"] if hourly else None) or 10000
+                      "tmax": at(dl.get("temperature_2m_max"), i),
+                      "tmin": at(dl.get("temperature_2m_min"), i),
+                      "rain": at(dl.get("precipitation_sum"), i),
+                      "prob": at(dl.get("precipitation_probability_max"), i),
+                      "code": at(dl.get("weather_code"), i),
+                      "sunrise": at(dl.get("sunrise"), i, ""),
+                      "sunset": at(dl.get("sunset"), i, ""),
+                      "uv": at(dl.get("uv_index_max"), i)})
+    vis = hourly[0]["vis"] if hourly else 10000
     current = {"temp": g(cur, "temperature_2m"), "feels": g(cur, "apparent_temperature"),
                "rh": g(cur, "relative_humidity_2m"), "wind": g(cur, "wind_speed_10m"),
                "gust": g(cur, "wind_gusts_10m"), "precip": g(cur, "precipitation"),
