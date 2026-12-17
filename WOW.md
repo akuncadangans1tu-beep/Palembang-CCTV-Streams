@@ -1,29 +1,28 @@
-# 📈 Week-over-Week — 16 Dec 2026
+# 📈 Week-over-Week — 17 Dec 2026
 
 ## Membaik (7 hari terakhir vs 7 hari sebelumnya)
 | Kamera | Sebelumnya | Sekarang | Δ |
 |---|---|---|---|
-| CCTV Simpang Angkatan 45 | 50% | 92% | +42 |
-| CCTV Simpang Polda | 46% | 62% | +15 |
-| CCTV Lampu Merah Kol Atmo | 62% | 77% | +14 |
-| CCTV Pasar 16 | 88% | 100% | +12 |
-| CCTV KM 12 | 81% | 92% | +11 |
-| Palindra 01+600 A | 81% | 85% | +3 |
-| Tol Palembang Indralaya - PALINDRA KM 01+600 A | 81% | 85% | +3 |
-| CCTV Benteng Kuto Besak | 67% | 69% | +3 |
-| CCTV Masjid Agung | 60% | 62% | +2 |
-| CCTV SP Samsat | 69% | 69% | +0 |
+| CCTV Simpang Angkatan 45 | 53% | 83% | +30 |
+| CCTV Simpang Polda | 43% | 58% | +15 |
+| CCTV SP Samsat | 65% | 75% | +10 |
+| CCTV KM 12 | 82% | 92% | +9 |
+| CCTV Masjid Agung | 55% | 64% | +9 |
+| CCTV Kambang Iwak | 76% | 83% | +7 |
+| CCTV Pasar 16 | 88% | 92% | +3 |
+| Palindra 01+600 A | 82% | 83% | +1 |
+| Tol Palembang Indralaya - PALINDRA KM 01+600 A | 82% | 83% | +1 |
 
 ## Menurun
 | Kamera | Sebelumnya | Sekarang | Δ |
 |---|---|---|---|
-| CCTV Lapangan Parkir Pasar 16 | 75% | 0% | -75 |
-| CCTV Simpang Macan Lindungan | 81% | 42% | -40 |
-| Tol Palembang Indralaya - PALINDRA KM 18+300 B | 100% | 69% | -31 |
-| Tol Palembang Indralaya - PALINDRA KM 18+300 A | 100% | 70% | -30 |
-| CCTV SP Charitas | 94% | 69% | -25 |
-| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 100% | 77% | -23 |
-| PALINDRA GT Indralaya | 100% | 77% | -23 |
-| Tol Palembang Indralaya - PALINDRA GT Indralaya | 100% | 77% | -23 |
-| Tol Palembang Indralaya - PALINDRA KM 10+000 A | 100% | 77% | -23 |
-| CCTV DEPAN DISDUKCAPIL | 88% | 69% | -18 |
+| CCTV Simpang Macan Lindungan | 76% | 36% | -40 |
+| Tol Palembang Indralaya - PALINDRA KM 18+300 A | 100% | 62% | -38 |
+| Tol Palembang Indralaya - PALINDRA KM 18+300 B | 100% | 67% | -33 |
+| CCTV SP Charitas | 94% | 67% | -27 |
+| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 100% | 75% | -25 |
+| PALINDRA GT Indralaya | 100% | 75% | -25 |
+| Tol Palembang Indralaya - PALINDRA GT Indralaya | 100% | 75% | -25 |
+| Tol Palembang Indralaya - PALINDRA KM 10+000 A | 100% | 75% | -25 |
+| CCTV DEPAN DISDUKCAPIL | 88% | 64% | -25 |
+| CCTV Punti Kayu | 88% | 67% | -22 |

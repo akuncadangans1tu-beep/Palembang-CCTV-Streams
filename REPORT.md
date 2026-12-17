@@ -1,6 +1,6 @@
-# Laporan — 2026-12-16T21:52:39Z
+# Laporan — 2026-12-17T02:02:21Z
 
-- **45** · 🟢35 · 🔴10 · hapus 15
+- **43** · 🟢35 · 🔴8 · hapus 17
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -19,16 +19,16 @@
 | CCTV SP IP | 🆕 NEW | sumber |
 | CCTV Cinde | 🆕 NEW | sumber |
 | CCTV Lapangan Parkir Pasar 16 | 🆕 NEW | sumber |
-| CCTV Benteng Kuto Besak | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Simpang Angkatan 45 | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Simpang Macan Lindungan | ⚠️ FAIL | HTTP 404 (1/3) |
-| CCTV Simpang Polda | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Kambang Iwak | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Masjid Agung | ⚠️ FAIL | segmen 404 (2/3) |
-| CCTV SP Samsat | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Punti Kayu | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV DEPAN DISDUKCAPIL | ⚠️ FAIL | segmen 404 (2/3) |
-| CCTV SP Charitas | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Benteng Kuto Besak | ⚠️ FAIL | segmen 404 (2/3) |
+| CCTV Lampu Merah Kol Atmo | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Simpang Angkatan 45 | ⚠️ FAIL | segmen 404 (2/3) |
+| CCTV Simpang Macan Lindungan | ⚠️ FAIL | HTTP 404 (2/3) |
+| CCTV Simpang Polda | ⚠️ FAIL | segmen 404 (2/3) |
+| CCTV Punti Kayu | ⚠️ FAIL | segmen 404 (2/3) |
+| CCTV Darma Agung | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Pasar 16 | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Masjid Agung | ❌ REMOVED | gagal 3x (segmen 404) |
+| CCTV DEPAN DISDUKCAPIL | ❌ REMOVED | gagal 3x (segmen 404) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
