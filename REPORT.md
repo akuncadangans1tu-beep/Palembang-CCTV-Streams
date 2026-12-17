@@ -1,6 +1,6 @@
-# Laporan — 2026-12-17T02:02:21Z
+# Laporan — 2026-12-17T08:43:29Z
 
-- **43** · 🟢35 · 🔴8 · hapus 17
+- **41** · 🟢39 · 🔴2 · hapus 19
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -19,16 +19,12 @@
 | CCTV SP IP | 🆕 NEW | sumber |
 | CCTV Cinde | 🆕 NEW | sumber |
 | CCTV Lapangan Parkir Pasar 16 | 🆕 NEW | sumber |
-| CCTV Benteng Kuto Besak | ⚠️ FAIL | segmen 404 (2/3) |
-| CCTV Lampu Merah Kol Atmo | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Simpang Angkatan 45 | ⚠️ FAIL | segmen 404 (2/3) |
-| CCTV Simpang Macan Lindungan | ⚠️ FAIL | HTTP 404 (2/3) |
-| CCTV Simpang Polda | ⚠️ FAIL | segmen 404 (2/3) |
-| CCTV Punti Kayu | ⚠️ FAIL | segmen 404 (2/3) |
-| CCTV Darma Agung | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Pasar 16 | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Masjid Agung | ❌ REMOVED | gagal 3x (segmen 404) |
-| CCTV DEPAN DISDUKCAPIL | ❌ REMOVED | gagal 3x (segmen 404) |
+| CCTV DEPAN DISDUKCAPIL | 🆕 NEW | sumber |
+| CCTV Masjid Agung | 🆕 NEW | sumber |
+| CCTV SP Charitas | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Plaza 7 Ulu | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Simpang Angkatan 45 | ❌ REMOVED | gagal 3x (segmen 404) |
+| CCTV Simpang Macan Lindungan | ❌ REMOVED | gagal 3x (HTTP 404) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
@@ -44,3 +40,5 @@
 | CCTV SP IP | ❌ REMOVED | baru tapi mati |
 | CCTV Cinde | ❌ REMOVED | baru tapi mati |
 | CCTV Lapangan Parkir Pasar 16 | ❌ REMOVED | baru tapi mati |
+| CCTV DEPAN DISDUKCAPIL | ❌ REMOVED | baru tapi mati |
+| CCTV Masjid Agung | ❌ REMOVED | baru tapi mati |
