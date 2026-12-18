@@ -15,14 +15,14 @@ https://cctv.palembang.go.id/api/cctv/68f59d6857309f826693741a/playback/index.m3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.palembang.go.id/
 https://cctv.palembang.go.id/api/cctv/68f599c557309f826693740c/playback/index.m3u8
-#EXTINF:-1 tvg-id="plb-CCTV-KAMBANGIWAK-28" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-KAMBANGIWAK-28.jpg" group-title="Bukitkecil" tvg-chno="5" tvg-country="ID" tvg-language="Indonesian",CCTV Kambang Iwak
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://cctv.palembang.go.id/
-https://cctv.palembang.go.id/api/cctv/692fd281a611d6b78f1ad90a/playback/index.m3u8
-#EXTINF:-1 tvg-id="plb-CCTV-MASJID-AGUNG-09" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-MASJID-AGUNG-09.jpg" group-title="Bukitkecil" tvg-chno="6" tvg-country="ID" tvg-language="Indonesian",CCTV Masjid Agung
+#EXTINF:-1 tvg-id="plb-CCTV-MASJID-AGUNG-09" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-MASJID-AGUNG-09.jpg" group-title="Bukitkecil" tvg-chno="5" tvg-country="ID" tvg-language="Indonesian",CCTV Masjid Agung
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.palembang.go.id/
 https://cctv.palembang.go.id/api/cctv/69258794273b6e50c40e515c/playback/index.m3u8
+#EXTINF:-1 tvg-id="plb-CCTV-SPSAMSAT-21" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-SPSAMSAT-21.jpg" group-title="Bukitkecil" tvg-chno="6" tvg-country="ID" tvg-language="Indonesian",CCTV SP Samsat
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cctv.palembang.go.id/
+https://cctv.palembang.go.id/api/cctv/6928176c273b6e50c41642e7/playback/index.m3u8
 #EXTINF:-1 tvg-id="plb-CCTV-PUNTI-KAYU-14" tvg-logo="https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-PUNTI-KAYU-14.jpg" group-title="Gandus" tvg-chno="7" tvg-country="ID" tvg-language="Indonesian",CCTV Punti Kayu
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://cctv.palembang.go.id/
