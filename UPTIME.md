@@ -1,40 +1,41 @@
-# UPTIME & Kualitas — 19 Dec 2026 12:34 WIB
+# UPTIME & Kualitas — 19 Dec 2026 18:26 WIB
 
 ## 🏆 Paling stabil
 | Kamera | Uptime | Riwayat |
 |---|---|---|
-| Palindra 01+600 B | 97% | ▰▰▰▰▰▱▰▰▰▰▰▰▰▰ |
-| Palindra 02+600 A | 97% | ▰▰▰▰▰▱▰▰▰▰▰▰▰▰ |
-| Palindra 02+600 B | 97% | ▰▰▰▰▰▱▰▰▰▰▰▰▰▰ |
-| Palindra 03+600 B | 97% | ▰▰▰▰▰▱▰▰▰▰▰▰▰▰ |
-| Palindra 03+600 A | 96% | ▰▰▰▰▰▱▰▰▰▰▰▰▰▰ |
-| Palindra 05+600 A | 96% | ▰▰▰▰▰▱▰▰▰▰▰▰▰▰ |
-| Palindra 05+600 B | 96% | ▰▰▰▰▰▱▰▰▰▰▰▰▰▰ |
-| PALINDRA Gate Pemulutan | 96% | ▰▰▰▰▰▱▰▰▰▰▰▰▰▰ |
-| Tol Palembang Indralaya - PALINDRA KM 01+600 B | 96% | ▰▰▰▰▰▱▰▰▰▰▰▰▰▰ |
-| Palindra 04+600 B | 95% | ▰▰▰▰▰▱▰▰▰▰▰▰▰▰ |
+| Palindra 01+600 B | 97% | ▰▰▰▰▱▰▰▰▰▰▰▰▰▰ |
+| Palindra 02+600 A | 97% | ▰▰▰▰▱▰▰▰▰▰▰▰▰▰ |
+| Palindra 02+600 B | 97% | ▰▰▰▰▱▰▰▰▰▰▰▰▰▰ |
+| Palindra 03+600 B | 97% | ▰▰▰▰▱▰▰▰▰▰▰▰▰▰ |
+| Palindra 03+600 A | 96% | ▰▰▰▰▱▰▰▰▰▰▰▰▰▰ |
+| Palindra 05+600 A | 96% | ▰▰▰▰▱▰▰▰▰▰▰▰▰▰ |
+| Palindra 05+600 B | 96% | ▰▰▰▰▱▰▰▰▰▰▰▰▰▰ |
+| PALINDRA Gate Pemulutan | 96% | ▰▰▰▰▱▰▰▰▰▰▰▰▰▰ |
+| Tol Palembang Indralaya - PALINDRA KM 01+600 B | 96% | ▰▰▰▰▱▰▰▰▰▰▰▰▰▰ |
+| Palindra 04+600 B | 95% | ▰▰▰▰▱▰▰▰▰▰▰▰▰▰ |
 
 ## ⚠️ Paling sering mati
 | Kamera | Uptime | Riwayat |
 |---|---|---|
-| CCTV Benteng Kuto Besak | 64% | ▰▰▱▱▰▰▱▱▰▰▰▰▱▱ |
-| CCTV DEPAN DISDUKCAPIL | 67% | ▰▰▱▰▰▱▰▱▰ |
-| CCTV Simpang Polda | 72% | ▰▰▱▱▰▰▱▰▰▰▰▰▰▰ |
-| CCTV Lampu Merah Kol Atmo | 76% | ▰▰▰▱▰▰▰▰▰▱▰▰▰▰ |
-| CCTV Pasar 16 | 77% | ▰▰▰▱▰▰▱▰▰▱▱▰▰▰ |
-| CCTV Masjid Agung | 78% | ▰▰▱▰▰▰▰▱▰ |
-| CCTV Kambang Iwak | 80% | ▰▰▰▰▱ |
-| CCTV SP Charitas | 82% | ▱▰▱▰▱▱▰▰▰▱▰▰▱▰ |
-| CCTV Punti Kayu | 83% | ▰▰▱▱▰▰▰▱▰▰▰▰▰▰ |
-| CCTV SP Samsat | 83% | ▰▰▰▰▱▰ |
+| CCTV DEPAN DISDUKCAPIL | 60% | ▰▰▱▰▰▱▰▱▰▱ |
+| CCTV Benteng Kuto Besak | 66% | ▰▱▱▰▰▱▱▰▰▰▰▱▱▰ |
+| CCTV Simpang Polda | 69% | ▰▱▱▰▰▱▰▰▰▰▰▰▰▱ |
+| CCTV Masjid Agung | 70% | ▰▰▱▰▰▰▰▱▰▱ |
+| CCTV Lampu Merah Kol Atmo | 76% | ▰▰▱▰▰▰▰▰▱▰▰▰▰▰ |
+| CCTV Pasar 16 | 77% | ▰▰▱▰▰▱▰▰▱▱▰▰▰▰ |
+| CCTV Simpang Angkatan 45 | 80% | ▰▰▰▰▰▱▰▰▰▱ |
+| CCTV Punti Kayu | 81% | ▰▱▱▰▰▰▱▰▰▰▰▰▰▱ |
+| CCTV SP Charitas | 83% | ▰▱▰▱▱▰▰▰▱▰▰▱▰▰ |
+| CCTV Kambang Iwak | 83% | ▰▰▰▰▱▰ |
 
 ## 🔁 Flapping
-- CCTV Benteng Kuto Besak (13 transisi)
+- CCTV Benteng Kuto Besak (14 transisi)
 - CCTV Lampu Merah Kol Atmo (12 transisi)
-- CCTV Simpang Polda (10 transisi)
+- CCTV Simpang Polda (11 transisi)
 - CCTV Punti Kayu (9 transisi)
-- CCTV DEPAN DISDUKCAPIL (6 transisi)
-- CCTV Darma Agung (10 transisi)
+- CCTV DEPAN DISDUKCAPIL (7 transisi)
+- CCTV KM 12 (6 transisi)
+- CCTV Darma Agung (11 transisi)
 - CCTV SP Charitas (14 transisi)
 - CCTV Pasar 16 (6 transisi)
 - CCTV Plaza 7 Ulu (7 transisi)
@@ -63,7 +64,7 @@
 - Tol Palembang Indralaya - PALINDRA KM 18+300 B (8 transisi)
 
 ## 📺 Kualitas
-- Total bitrate ≈ **18979 kbps**
+- Total bitrate ≈ **22257 kbps**
 | Resolusi | Jumlah |
 |---|---|
 | ? | 29 |
