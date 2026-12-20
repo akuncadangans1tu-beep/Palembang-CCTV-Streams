@@ -1,4 +1,4 @@
-# Laporan — 2026-12-20T01:40:07Z
+# Laporan — 2026-12-20T07:33:15Z
 
 - **44** · 🟢40 · 🔴4 · hapus 16
 
@@ -18,13 +18,12 @@
 | CCTV Kebun Sayur | 🆕 NEW | sumber |
 | CCTV SP IP | 🆕 NEW | sumber |
 | CCTV Cinde | 🆕 NEW | sumber |
-| CCTV SP Samsat | 🆕 NEW | sumber |
 | CCTV Lapangan Parkir Pasar 16 | 🆕 NEW | sumber |
 | CCTV Simpang Macan Lindungan | 🆕 NEW | sumber |
-| CCTV DEPAN DISDUKCAPIL | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV SP Charitas | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Pasar 16 | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Plaza 7 Ulu | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Benteng Kuto Besak | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV SP Samsat | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV DEPAN DISDUKCAPIL | ⚠️ FAIL | segmen 404 (2/3) |
+| CCTV SP Charitas | ⚠️ FAIL | segmen 404 (2/3) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
