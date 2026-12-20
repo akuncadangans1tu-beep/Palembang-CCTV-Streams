@@ -36,25 +36,25 @@ Playlist CCTV publik **Kota Palembang & koridor tol Sumatera** (HLS stabil), dir
 
 ## 📊 Status Kamera
 <!-- STATUS:START -->
-> 🕒 **20 Dec 2026 14:33 WIB** · **44** kamera · 🟢 40 · 🔴 4
+> 🕒 **20 Dec 2026 21:01 WIB** · **44** kamera · 🟢 43 · 🔴 1
 
 | Kamera | Grup | Status | Uptime | Riwayat | Kualitas |
 |---|---|:--:|:--:|---|:--:|
-| CCTV Benteng Kuto Besak | Alang-Alang Lebar | 🔴 | 65% | ▱▱▰▰▰▰▱▱▰▰▱▰▰▱ | 704x576 |
-| CCTV Lampu Merah Kol Atmo | Alang-Alang Lebar | 🟢 | 76% | ▰▰▰▱▰▰▰▰▰▰▱▰▰▰ | 704x576 |
-| CCTV Simpang Angkatan 45 | Alang-Alang Lebar | 🟢 | 87% | ▰▰▰▰▱▰▰▰▱▰▰▰▰▰ | 704x576 |
-| CCTV Simpang Polda | Alang-Alang Lebar | 🟢 | 71% | ▱▰▰▰▰▰▰▰▱▰▱▰▰▰ | 704x576 |
-| CCTV Kambang Iwak | Bukitkecil | 🟢 | 91% | ▰▰▰▰▱▰▰▰▰▰▰ | 704x576 |
-| CCTV Masjid Agung | Bukitkecil | 🟢 | 73% | ▰▱▰▰▰▰▱▰▱▰▰▱▰▰ | 1920x1080 |
-| CCTV SP Samsat | Bukitkecil | 🔴 | 50% | ▰▱ | 1920x1080 |
-| CCTV Punti Kayu | Gandus | 🟢 | 81% | ▰▱▰▰▰▰▰▰▱▰▱▰▰▰ | 704x576 |
-| CCTV DEPAN DISDUKCAPIL | Ilir Barat Satu | 🔴 | 53% | ▰▱▰▰▱▰▱▰▱▰▱▰▱▱ | 704x576 |
-| CCTV KM 12 | Ilir Timur Dua | 🟢 | 85% | ▱▰▰▰▰▰▰▱▰▰▰▰▰▰ | 704x576 |
-| CCTV Darma Agung | Ilir Timur Tiga | 🟢 | 86% | ▰▰▰▰▰▱▰▰▱▰▰▰▰▰ | 704x576 |
-| CCTV SP Charitas | Ilir Timur Tiga | 🔴 | 81% | ▰▰▰▱▰▰▱▰▰▰▰▰▱▱ | 1920x1080 |
-| CCTV Pasar 16 | Jakabaring | 🟢 | 78% | ▱▰▰▱▱▰▰▰▰▰▰▰▱▰ | 704x576 |
-| CCTV Plaza 7 Ulu | Jakabaring | 🟢 | 86% | ▰▰▰▰▰▰▰▰▱▰▰▰▱▰ | 704x576 |
-| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | Palembang | 🟢 | 88% | ▰▰▱▰▰▰▰▰▰▰▰▰▰▰ | 1280x720 |
+| CCTV Benteng Kuto Besak | Alang-Alang Lebar | 🟢 | 66% | ▱▰▰▰▰▱▱▰▰▱▰▰▱▰ | 704x576 |
+| CCTV Lampu Merah Kol Atmo | Alang-Alang Lebar | 🟢 | 77% | ▰▰▱▰▰▰▰▰▰▱▰▰▰▰ | 704x576 |
+| CCTV Simpang Angkatan 45 | Alang-Alang Lebar | 🟢 | 88% | ▰▰▰▱▰▰▰▱▰▰▰▰▰▰ | 704x576 |
+| CCTV Simpang Polda | Alang-Alang Lebar | 🟢 | 72% | ▰▰▰▰▰▰▰▱▰▱▰▰▰▰ | 704x576 |
+| CCTV Kambang Iwak | Bukitkecil | 🟢 | 92% | ▰▰▰▰▱▰▰▰▰▰▰▰ | 704x576 |
+| CCTV Masjid Agung | Bukitkecil | 🔴 | 69% | ▱▰▰▰▰▱▰▱▰▰▱▰▰▱ | 1920x1080 |
+| CCTV SP Samsat | Bukitkecil | 🟢 | 67% | ▰▱▰ | 1920x1080 |
+| CCTV Punti Kayu | Gandus | 🟢 | 82% | ▱▰▰▰▰▰▰▱▰▱▰▰▰▰ | 704x576 |
+| CCTV DEPAN DISDUKCAPIL | Ilir Barat Satu | 🟢 | 56% | ▱▰▰▱▰▱▰▱▰▱▰▱▱▰ | 704x576 |
+| CCTV KM 12 | Ilir Timur Dua | 🟢 | 85% | ▰▰▰▰▰▰▱▰▰▰▰▰▰▰ | 704x576 |
+| CCTV Darma Agung | Ilir Timur Tiga | 🟢 | 87% | ▰▰▰▰▱▰▰▱▰▰▰▰▰▰ | 704x576 |
+| CCTV SP Charitas | Ilir Timur Tiga | 🟢 | 81% | ▰▰▱▰▰▱▰▰▰▰▰▱▱▰ | 1920x1080 |
+| CCTV Pasar 16 | Jakabaring | 🟢 | 78% | ▰▰▱▱▰▰▰▰▰▰▰▱▰▰ | 704x576 |
+| CCTV Plaza 7 Ulu | Jakabaring | 🟢 | 86% | ▰▰▰▰▰▰▰▱▰▰▰▱▰▰ | 704x576 |
+| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | Palembang | 🟢 | 89% | ▰▱▰▰▰▰▰▰▰▰▰▰▰▰ | 1280x720 |
 | Palindra 01+600 A | Tol Palindra | 🟢 | 91% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Palindra 01+600 B | Tol Palindra | 🟢 | 98% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Palindra 02+600 A | Tol Palindra | 🟢 | 98% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
@@ -65,7 +65,7 @@ Playlist CCTV publik **Kota Palembang & koridor tol Sumatera** (HLS stabil), dir
 | Palindra 05+600 A | Tol Palindra | 🟢 | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Palindra 05+600 B | Tol Palindra | 🟢 | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | PALINDRA Gate Pemulutan | Tol Palindra | 🟢 | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| PALINDRA GT Indralaya | Tol Palindra | 🟢 | 92% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| PALINDRA GT Indralaya | Tol Palindra | 🟢 | 93% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | PALINDRA GT KTM RAMBUTAN | Tol Palindra | 🟢 | 95% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | PALINDRA IC KTM | Tol Palindra | 🟢 | 95% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | PALINDRA IC Pemulutan | Tol Palindra | 🟢 | 94% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |

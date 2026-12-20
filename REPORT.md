@@ -1,6 +1,6 @@
-# Laporan — 2026-12-20T07:33:15Z
+# Laporan — 2026-12-20T14:01:42Z
 
-- **44** · 🟢40 · 🔴4 · hapus 16
+- **44** · 🟢43 · 🔴1 · hapus 16
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -20,10 +20,7 @@
 | CCTV Cinde | 🆕 NEW | sumber |
 | CCTV Lapangan Parkir Pasar 16 | 🆕 NEW | sumber |
 | CCTV Simpang Macan Lindungan | 🆕 NEW | sumber |
-| CCTV Benteng Kuto Besak | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV SP Samsat | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV DEPAN DISDUKCAPIL | ⚠️ FAIL | segmen 404 (2/3) |
-| CCTV SP Charitas | ⚠️ FAIL | segmen 404 (2/3) |
+| CCTV Masjid Agung | ⚠️ FAIL | segmen 404 (1/3) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |

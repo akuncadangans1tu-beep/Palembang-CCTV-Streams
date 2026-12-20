@@ -1,4 +1,4 @@
-# UPTIME & Kualitas — 20 Dec 2026 14:33 WIB
+# UPTIME & Kualitas — 20 Dec 2026 21:01 WIB
 
 ## 🏆 Paling stabil
 | Kamera | Uptime | Riwayat |
@@ -17,27 +17,27 @@
 ## ⚠️ Paling sering mati
 | Kamera | Uptime | Riwayat |
 |---|---|---|
-| CCTV SP Samsat | 50% | ▰▱ |
-| CCTV DEPAN DISDUKCAPIL | 53% | ▰▱▰▰▱▰▱▰▱▰▱▰▱▱ |
-| CCTV Benteng Kuto Besak | 65% | ▱▱▰▰▰▰▱▱▰▰▱▰▰▱ |
-| CCTV Simpang Polda | 71% | ▱▰▰▰▰▰▰▰▱▰▱▰▰▰ |
-| CCTV Masjid Agung | 73% | ▰▱▰▰▰▰▱▰▱▰▰▱▰▰ |
-| CCTV Lampu Merah Kol Atmo | 76% | ▰▰▰▱▰▰▰▰▰▰▱▰▰▰ |
-| CCTV Pasar 16 | 78% | ▱▰▰▱▱▰▰▰▰▰▰▰▱▰ |
-| CCTV SP Charitas | 81% | ▰▰▰▱▰▰▱▰▰▰▰▰▱▱ |
-| CCTV Punti Kayu | 81% | ▰▱▰▰▰▰▰▰▱▰▱▰▰▰ |
-| CCTV KM 12 | 85% | ▱▰▰▰▰▰▰▱▰▰▰▰▰▰ |
+| CCTV DEPAN DISDUKCAPIL | 56% | ▱▰▰▱▰▱▰▱▰▱▰▱▱▰ |
+| CCTV Benteng Kuto Besak | 66% | ▱▰▰▰▰▱▱▰▰▱▰▰▱▰ |
+| CCTV SP Samsat | 67% | ▰▱▰ |
+| CCTV Masjid Agung | 69% | ▱▰▰▰▰▱▰▱▰▰▱▰▰▱ |
+| CCTV Simpang Polda | 72% | ▰▰▰▰▰▰▰▱▰▱▰▰▰▰ |
+| CCTV Lampu Merah Kol Atmo | 77% | ▰▰▱▰▰▰▰▰▰▱▰▰▰▰ |
+| CCTV Pasar 16 | 78% | ▰▰▱▱▰▰▰▰▰▰▰▱▰▰ |
+| CCTV SP Charitas | 81% | ▰▰▱▰▰▱▰▰▰▰▰▱▱▰ |
+| CCTV Punti Kayu | 82% | ▱▰▰▰▰▰▰▱▰▱▰▰▰▰ |
+| CCTV KM 12 | 85% | ▰▰▰▰▰▰▱▰▰▰▰▰▰▰ |
 
 ## 🔁 Flapping
-- CCTV Benteng Kuto Besak (15 transisi)
+- CCTV Benteng Kuto Besak (16 transisi)
 - CCTV Lampu Merah Kol Atmo (10 transisi)
-- CCTV Simpang Polda (13 transisi)
-- CCTV Masjid Agung (8 transisi)
+- CCTV Simpang Polda (12 transisi)
+- CCTV Masjid Agung (9 transisi)
 - CCTV Punti Kayu (10 transisi)
-- CCTV DEPAN DISDUKCAPIL (11 transisi)
+- CCTV DEPAN DISDUKCAPIL (12 transisi)
 - CCTV KM 12 (6 transisi)
-- CCTV Darma Agung (12 transisi)
-- CCTV SP Charitas (15 transisi)
+- CCTV Darma Agung (11 transisi)
+- CCTV SP Charitas (16 transisi)
 - CCTV Pasar 16 (8 transisi)
 - CCTV Plaza 7 Ulu (8 transisi)
 - Gerbang Pintu Masuk Terminal Alang-Alang Lebar (6 transisi)
@@ -65,7 +65,7 @@
 - Tol Palembang Indralaya - PALINDRA KM 18+300 B (8 transisi)
 
 ## 📺 Kualitas
-- Total bitrate ≈ **23075 kbps**
+- Total bitrate ≈ **21719 kbps**
 | Resolusi | Jumlah |
 |---|---|
 | ? | 29 |
