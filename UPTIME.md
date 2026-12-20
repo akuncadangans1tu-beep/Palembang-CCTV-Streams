@@ -1,4 +1,4 @@
-# UPTIME & Kualitas — 20 Dec 2026 21:01 WIB
+# UPTIME & Kualitas — 21 Dec 2026 01:42 WIB
 
 ## 🏆 Paling stabil
 | Kamera | Uptime | Riwayat |
@@ -17,61 +17,44 @@
 ## ⚠️ Paling sering mati
 | Kamera | Uptime | Riwayat |
 |---|---|---|
-| CCTV DEPAN DISDUKCAPIL | 56% | ▱▰▰▱▰▱▰▱▰▱▰▱▱▰ |
-| CCTV Benteng Kuto Besak | 66% | ▱▰▰▰▰▱▱▰▰▱▰▰▱▰ |
-| CCTV SP Samsat | 67% | ▰▱▰ |
-| CCTV Masjid Agung | 69% | ▱▰▰▰▰▱▰▱▰▰▱▰▰▱ |
-| CCTV Simpang Polda | 72% | ▰▰▰▰▰▰▰▱▰▱▰▰▰▰ |
-| CCTV Lampu Merah Kol Atmo | 77% | ▰▰▱▰▰▰▰▰▰▱▰▰▰▰ |
-| CCTV Pasar 16 | 78% | ▰▰▱▱▰▰▰▰▰▰▰▱▰▰ |
-| CCTV SP Charitas | 81% | ▰▰▱▰▰▱▰▰▰▰▰▱▱▰ |
-| CCTV Punti Kayu | 82% | ▱▰▰▰▰▰▰▱▰▱▰▰▰▰ |
-| CCTV KM 12 | 85% | ▰▰▰▰▰▰▱▰▰▰▰▰▰▰ |
+| CCTV DEPAN DISDUKCAPIL | 59% | ▰▰▱▰▱▰▱▰▱▰▱▱▰▰ |
+| CCTV Benteng Kuto Besak | 67% | ▰▰▰▰▱▱▰▰▱▰▰▱▰▰ |
+| CCTV Masjid Agung | 71% | ▰▰▰▰▱▰▱▰▰▱▰▰▱▰ |
+| CCTV Simpang Polda | 73% | ▰▰▰▰▰▰▱▰▱▰▰▰▰▰ |
+| CCTV SP Samsat | 75% | ▰▱▰▰ |
+| CCTV Lampu Merah Kol Atmo | 77% | ▰▱▰▰▰▰▰▰▱▰▰▰▰▰ |
+| CCTV Pasar 16 | 78% | ▰▱▱▰▰▰▰▰▰▰▱▰▰▰ |
+| CCTV SP Charitas | 82% | ▰▱▰▰▱▰▰▰▰▰▱▱▰▰ |
+| CCTV Punti Kayu | 82% | ▰▰▰▰▰▰▱▰▱▰▰▰▰▰ |
+| CCTV KM 12 | 85% | ▰▰▰▰▰▱▰▰▰▰▰▰▰▰ |
 
 ## 🔁 Flapping
 - CCTV Benteng Kuto Besak (16 transisi)
 - CCTV Lampu Merah Kol Atmo (10 transisi)
 - CCTV Simpang Polda (12 transisi)
-- CCTV Masjid Agung (9 transisi)
+- CCTV Masjid Agung (10 transisi)
 - CCTV Punti Kayu (10 transisi)
 - CCTV DEPAN DISDUKCAPIL (12 transisi)
 - CCTV KM 12 (6 transisi)
-- CCTV Darma Agung (11 transisi)
+- CCTV Darma Agung (10 transisi)
 - CCTV SP Charitas (16 transisi)
 - CCTV Pasar 16 (8 transisi)
-- CCTV Plaza 7 Ulu (8 transisi)
-- Gerbang Pintu Masuk Terminal Alang-Alang Lebar (6 transisi)
+- CCTV Plaza 7 Ulu (7 transisi)
+- Gerbang Pintu Masuk Terminal Alang-Alang Lebar (7 transisi)
 - Palindra 01+600 A (6 transisi)
-- Palindra 04+600 B (6 transisi)
-- Palindra 05+600 A (6 transisi)
-- Palindra 05+600 B (6 transisi)
-- PALINDRA Gate Pemulutan (6 transisi)
-- PALINDRA GT Indralaya (8 transisi)
-- PALINDRA GT KTM RAMBUTAN (6 transisi)
-- PALINDRA IC KTM (6 transisi)
-- PALINDRA IC Pemulutan (6 transisi)
-- Tol Palembang Indralaya - PALINDRA Gate Pemulutan (6 transisi)
-- Tol Palembang Indralaya - PALINDRA GT Indralaya (8 transisi)
-- Tol Palembang Indralaya - PALINDRA GT KTM RAMBUTAN (6 transisi)
-- Tol Palembang Indralaya - PALINDRA IC KTM (6 transisi)
-- Tol Palembang Indralaya - PALINDRA IC Pemulutan (6 transisi)
+- PALINDRA GT Indralaya (7 transisi)
+- Tol Palembang Indralaya - PALINDRA GT Indralaya (7 transisi)
 - Tol Palembang Indralaya - PALINDRA KM 01+600 A (6 transisi)
-- Tol Palembang Indralaya - PALINDRA KM 05+600 A (6 transisi)
-- Tol Palembang Indralaya - PALINDRA KM 05+600 B (6 transisi)
-- Tol Palembang Indralaya - PALINDRA KM 10+000 A (8 transisi)
-- Tol Palembang Indralaya - PALINDRA KM 10+000 B (6 transisi)
-- Tol Palembang Indralaya - PALINDRA KM 14+700 A (6 transisi)
-- Tol Palembang Indralaya - PALINDRA KM 14+700 B (6 transisi)
-- Tol Palembang Indralaya - PALINDRA KM 18+300 B (8 transisi)
+- Tol Palembang Indralaya - PALINDRA KM 10+000 A (7 transisi)
+- Tol Palembang Indralaya - PALINDRA KM 18+300 B (7 transisi)
 
 ## 📺 Kualitas
-- Total bitrate ≈ **21719 kbps**
+- Total bitrate ≈ **18187 kbps**
 | Resolusi | Jumlah |
 |---|---|
-| ? | 29 |
+| ? | 30 |
 | 704x576 | 11 |
 | 1920x1080 | 3 |
-| 1280x720 | 1 |
 
 ## 🕐 Jam rawan offline (WIB)
 | Jam | Offline |

@@ -1,4 +1,4 @@
-# Laporan — 2026-12-20T14:01:42Z
+# Laporan — 2026-12-20T18:42:11Z
 
 - **44** · 🟢43 · 🔴1 · hapus 16
 
@@ -20,7 +20,7 @@
 | CCTV Cinde | 🆕 NEW | sumber |
 | CCTV Lapangan Parkir Pasar 16 | 🆕 NEW | sumber |
 | CCTV Simpang Macan Lindungan | 🆕 NEW | sumber |
-| CCTV Masjid Agung | ⚠️ FAIL | segmen 404 (1/3) |
+| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | ⚠️ FAIL | URLError: <urlopen error [Errno 111] Connection refused> (1/3) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
