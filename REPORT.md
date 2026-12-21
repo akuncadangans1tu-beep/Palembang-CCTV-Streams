@@ -1,6 +1,6 @@
-# Laporan — 2026-12-21T07:40:15Z
+# Laporan — 2026-12-21T17:30:45Z
 
-- **44** · 🟢41 · 🔴3 · hapus 16
+- **44** · 🟢40 · 🔴4 · hapus 16
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -20,9 +20,10 @@
 | CCTV Cinde | 🆕 NEW | sumber |
 | CCTV Lapangan Parkir Pasar 16 | 🆕 NEW | sumber |
 | CCTV Simpang Macan Lindungan | 🆕 NEW | sumber |
-| CCTV Simpang Polda | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV DEPAN DISDUKCAPIL | ⚠️ FAIL | HTTP 404 (1/3) |
-| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | ⚠️ FAIL | URLError: <urlopen error [Errno 111] Connection refused> (1/3) |
+| CCTV Lampu Merah Kol Atmo | ⚠️ FAIL | HTTP 404 (1/3) |
+| CCTV Simpang Angkatan 45 | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV DEPAN DISDUKCAPIL | ⚠️ FAIL | HTTP 404 (2/3) |
+| CCTV SP Charitas | ⚠️ FAIL | HTTP 404 (1/3) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
