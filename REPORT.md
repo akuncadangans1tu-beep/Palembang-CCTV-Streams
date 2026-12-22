@@ -1,6 +1,6 @@
-# Laporan — 2026-12-21T17:30:45Z
+# Laporan — 2026-12-22T00:00:49Z
 
-- **44** · 🟢40 · 🔴4 · hapus 16
+- **43** · 🟢25 · 🔴18 · hapus 17
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -20,10 +20,25 @@
 | CCTV Cinde | 🆕 NEW | sumber |
 | CCTV Lapangan Parkir Pasar 16 | 🆕 NEW | sumber |
 | CCTV Simpang Macan Lindungan | 🆕 NEW | sumber |
-| CCTV Lampu Merah Kol Atmo | ⚠️ FAIL | HTTP 404 (1/3) |
-| CCTV Simpang Angkatan 45 | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV DEPAN DISDUKCAPIL | ⚠️ FAIL | HTTP 404 (2/3) |
-| CCTV SP Charitas | ⚠️ FAIL | HTTP 404 (1/3) |
+| CCTV Lampu Merah Kol Atmo | ⚠️ FAIL | HTTP 404 (2/3) |
+| CCTV Kambang Iwak | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Masjid Agung | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV SP Samsat | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Punti Kayu | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV KM 12 | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Darma Agung | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV SP Charitas | ⚠️ FAIL | HTTP 404 (2/3) |
+| CCTV Plaza 7 Ulu | ⚠️ FAIL | segmen 404 (1/3) |
+| PALINDRA GT Indralaya | ⚠️ FAIL | HTTP 404 (1/3) |
+| PALINDRA GT KTM RAMBUTAN | ⚠️ FAIL | HTTP 404 (1/3) |
+| PALINDRA IC KTM | ⚠️ FAIL | HTTP 404 (1/3) |
+| Tol Palembang Indralaya - PALINDRA GT Indralaya | ⚠️ FAIL | HTTP 404 (1/3) |
+| Tol Palembang Indralaya - PALINDRA GT KTM RAMBUTAN | ⚠️ FAIL | HTTP 404 (1/3) |
+| Tol Palembang Indralaya - PALINDRA IC KTM | ⚠️ FAIL | HTTP 404 (1/3) |
+| Tol Palembang Indralaya - PALINDRA KM 14+700 A | ⚠️ FAIL | HTTP 404 (1/3) |
+| Tol Palembang Indralaya - PALINDRA KM 14+700 B | ⚠️ FAIL | HTTP 404 (1/3) |
+| Tol Palembang Indralaya - PALINDRA KM 18+300 B | ⚠️ FAIL | HTTP 404 (1/3) |
+| CCTV DEPAN DISDUKCAPIL | ❌ REMOVED | gagal 3x (HTTP 404) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
