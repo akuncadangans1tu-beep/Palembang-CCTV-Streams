@@ -1,49 +1,47 @@
-# 🩺 Health Score — 22 Dec 2026 00:00 UTC
+# 🩺 Health Score — 22 Dec 2026 06:32 UTC
 
 _score = uptime − 5×flapping + bonus resolusi (1080p +10, 720p +5), clamp 0–100._
 
 | # | Kamera | Health | Uptime | Resolusi |
 |---|---|---|---|---|
-| 1 | Palindra 01+600 B | 78 | 98% | — |
-| 2 | Palindra 02+600 A | 78 | 98% | — |
-| 3 | Palindra 02+600 B | 78 | 98% | — |
-| 4 | Palindra 03+600 B | 78 | 98% | — |
-| 5 | Palindra 03+600 A | 77 | 97% | — |
-| 6 | Palindra 05+600 A | 77 | 97% | — |
-| 7 | Palindra 05+600 B | 77 | 97% | — |
-| 8 | PALINDRA Gate Pemulutan | 77 | 97% | — |
-| 9 | Tol Palembang Indralaya - PALINDRA KM 01+600 B | 77 | 97% | — |
-| 10 | Tol Palembang Indralaya - PALINDRA Gate Palembang | 76 | 96% | — |
-| 11 | Tol Palembang Indralaya - PALINDRA KM 05+600 A | 76 | 96% | — |
-| 12 | Palindra 04+600 B | 75 | 95% | — |
-| 13 | Tol Palembang Indralaya - PALINDRA KM 05+600 B | 75 | 95% | — |
-| 14 | CCTV Kambang Iwak | 74 | 89% | 704x576 |
-| 15 | PALINDRA IC Pemulutan | 74 | 94% | — |
-| 16 | Tol Palembang Indralaya - PALINDRA Gate Pemulutan | 74 | 94% | — |
-| 17 | Tol Palembang Indralaya - PALINDRA IC Pemulutan | 74 | 94% | — |
-| 18 | Tol Palembang Indralaya - PALINDRA KM 10+000 B | 74 | 94% | — |
-| 19 | Palindra 01+600 A | 72 | 92% | — |
-| 20 | Tol Palembang Indralaya - PALINDRA KM 01+600 A | 71 | 91% | — |
-| 21 | Tol Palembang Indralaya - PALINDRA KM 10+000 A | 64 | 94% | — |
-| 22 | PALINDRA GT KTM RAMBUTAN | 58 | 93% | — |
-| 23 | PALINDRA IC KTM | 58 | 93% | — |
-| 24 | Tol Palembang Indralaya - PALINDRA GT KTM RAMBUTAN | 58 | 93% | — |
-| 25 | Tol Palembang Indralaya - PALINDRA IC KTM | 58 | 93% | — |
-| 26 | Tol Palembang Indralaya - PALINDRA KM 14+700 A | 58 | 93% | — |
-| 27 | Tol Palembang Indralaya - PALINDRA KM 14+700 B | 58 | 93% | — |
-| 28 | CCTV SP Samsat | 52 | 67% | 1920x1080 |
-| 29 | CCTV Plaza 7 Ulu | 51 | 86% | 704x576 |
-| 30 | CCTV KM 12 | 50 | 85% | 704x576 |
-| 31 | Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 47 | 87% | 1280x720 |
-| 32 | PALINDRA GT Indralaya | 46 | 91% | — |
-| 33 | Tol Palembang Indralaya - PALINDRA GT Indralaya | 46 | 91% | — |
-| 34 | Tol Palembang Indralaya - PALINDRA KM 18+300 B | 45 | 90% | — |
-| 35 | CCTV Simpang Angkatan 45 | 42 | 82% | 704x576 |
-| 36 | CCTV Darma Agung | 41 | 86% | 704x576 |
-| 37 | CCTV Lampu Merah Kol Atmo | 31 | 76% | — |
-| 38 | CCTV Masjid Agung | 28 | 73% | 1920x1080 |
-| 39 | CCTV Pasar 16 | 28 | 78% | 704x576 |
-| 40 | CCTV Simpang Polda | 14 | 74% | 704x576 |
-| 41 | CCTV Punti Kayu | 14 | 79% | 704x576 |
-| 42 | CCTV Benteng Kuto Besak | 11 | 71% | 704x576 |
-| 43 | CCTV SP Charitas | 4 | 79% | — |
+| 1 | Tol Palembang Indralaya - PALINDRA Gate Palembang | 81 | 96% | — |
+| 2 | Palindra 01+600 B | 77 | 97% | — |
+| 3 | Palindra 02+600 A | 77 | 97% | — |
+| 4 | Palindra 02+600 B | 77 | 97% | — |
+| 5 | Palindra 03+600 B | 77 | 97% | — |
+| 6 | Tol Palembang Indralaya - PALINDRA KM 01+600 B | 76 | 96% | — |
+| 7 | Palindra 03+600 A | 75 | 95% | — |
+| 8 | Palindra 05+600 A | 75 | 95% | — |
+| 9 | Palindra 05+600 B | 75 | 95% | — |
+| 10 | PALINDRA Gate Pemulutan | 75 | 95% | — |
+| 11 | Palindra 04+600 B | 74 | 94% | — |
+| 12 | Tol Palembang Indralaya - PALINDRA KM 05+600 A | 74 | 94% | — |
+| 13 | Tol Palembang Indralaya - PALINDRA KM 05+600 B | 74 | 94% | — |
+| 14 | PALINDRA IC Pemulutan | 73 | 93% | — |
+| 15 | Tol Palembang Indralaya - PALINDRA Gate Pemulutan | 73 | 93% | — |
+| 16 | Tol Palembang Indralaya - PALINDRA IC Pemulutan | 73 | 93% | — |
+| 17 | Tol Palembang Indralaya - PALINDRA KM 10+000 B | 73 | 93% | — |
+| 18 | Palindra 01+600 A | 71 | 91% | — |
+| 19 | Tol Palembang Indralaya - PALINDRA KM 01+600 A | 70 | 90% | — |
+| 20 | CCTV Kambang Iwak | 69 | 84% | — |
+| 21 | Tol Palembang Indralaya - PALINDRA KM 10+000 A | 63 | 93% | — |
+| 22 | PALINDRA GT KTM RAMBUTAN | 62 | 92% | — |
+| 23 | PALINDRA IC KTM | 62 | 92% | — |
+| 24 | Tol Palembang Indralaya - PALINDRA GT KTM RAMBUTAN | 61 | 91% | — |
+| 25 | Tol Palembang Indralaya - PALINDRA IC KTM | 61 | 91% | — |
+| 26 | Tol Palembang Indralaya - PALINDRA KM 14+700 A | 61 | 91% | — |
+| 27 | Tol Palembang Indralaya - PALINDRA KM 14+700 B | 61 | 91% | — |
+| 28 | Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 52 | 87% | 1280x720 |
+| 29 | PALINDRA GT Indralaya | 50 | 90% | — |
+| 30 | Tol Palembang Indralaya - PALINDRA GT Indralaya | 50 | 90% | — |
+| 31 | CCTV KM 12 | 49 | 84% | 704x576 |
+| 32 | Tol Palembang Indralaya - PALINDRA KM 18+300 B | 48 | 88% | — |
+| 33 | CCTV Plaza 7 Ulu | 46 | 86% | 704x576 |
+| 34 | CCTV Darma Agung | 40 | 85% | 704x576 |
+| 35 | CCTV SP Samsat | 35 | 60% | — |
+| 36 | CCTV Simpang Angkatan 45 | 33 | 78% | — |
+| 37 | CCTV Pasar 16 | 22 | 77% | — |
+| 38 | CCTV Punti Kayu | 18 | 78% | 704x576 |
+| 39 | CCTV Masjid Agung | 15 | 70% | — |
+| 40 | CCTV Simpang Polda | 12 | 72% | 704x576 |
+| 41 | CCTV Benteng Kuto Besak | 9 | 69% | — |

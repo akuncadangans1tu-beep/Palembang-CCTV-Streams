@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-22T00:00:49Z",
-    "generated_wib": "22 Dec 2026 07:00 WIB",
-    "total": 43,
-    "live": 25,
-    "offline": 18,
-    "removed": 17,
+    "generated_at": "2026-12-22T06:32:02Z",
+    "generated_wib": "22 Dec 2026 13:32 WIB",
+    "total": 41,
+    "live": 3,
+    "offline": 38,
+    "removed": 19,
     "sources": {
       "palembang": true,
       "opencctv": false,
@@ -18,56 +18,42 @@
       "name": "CCTV Benteng Kuto Besak",
       "group": "Alang-Alang Lebar",
       "url": "https://cctv.palembang.go.id/api/cctv/68f09d50b4545109d5349b12/playback/index.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -2.9913,
       "lng": 104.761266,
-      "uptime_pct": 71,
-      "resolution": "704x576",
-      "bandwidth_kbps": 289,
-      "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-BKB-02.jpg",
-      "health": 11
-    },
-    {
-      "key": "plb-CCTV-MANDIRI-38",
-      "name": "CCTV Lampu Merah Kol Atmo",
-      "group": "Alang-Alang Lebar",
-      "url": "https://cctv.palembang.go.id/api/cctv/69fed770f59e8fd90f67227e/playback/index.m3u8",
-      "ok": false,
-      "lat": -2.981811,
-      "lng": 104.758485,
-      "uptime_pct": 76,
+      "uptime_pct": 69,
       "resolution": null,
       "bandwidth_kbps": null,
-      "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-MANDIRI-38.jpg",
-      "health": 31
+      "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-BKB-02.jpg",
+      "health": 9
     },
     {
       "key": "plb-CCTV-SIMPANG-ANGKATAN-45-05",
       "name": "CCTV Simpang Angkatan 45",
       "group": "Alang-Alang Lebar",
       "url": "https://cctv.palembang.go.id/api/cctv/68f59d6857309f826693741a/playback/index.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -2.969155,
       "lng": 104.732837,
-      "uptime_pct": 82,
-      "resolution": "704x576",
-      "bandwidth_kbps": 307,
+      "uptime_pct": 78,
+      "resolution": null,
+      "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-SIMPANG-ANGKATAN-45-05.jpg",
-      "health": 42
+      "health": 33
     },
     {
       "key": "plb-CCTV-SIMPANG-POLDA-03",
       "name": "CCTV Simpang Polda",
       "group": "Alang-Alang Lebar",
       "url": "https://cctv.palembang.go.id/api/cctv/68f599c557309f826693740c/playback/index.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -2.961082,
       "lng": 104.737709,
-      "uptime_pct": 74,
+      "uptime_pct": 72,
       "resolution": "704x576",
       "bandwidth_kbps": 308,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-SIMPANG-POLDA-03.jpg",
-      "health": 14
+      "health": 12
     },
     {
       "key": "plb-CCTV-KAMBANGIWAK-28",
@@ -77,11 +63,11 @@
       "ok": false,
       "lat": -2.990165457525802,
       "lng": 104.74504429053947,
-      "uptime_pct": 89,
-      "resolution": "704x576",
-      "bandwidth_kbps": 315,
+      "uptime_pct": 84,
+      "resolution": null,
+      "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-KAMBANGIWAK-28.jpg",
-      "health": 74
+      "health": 69
     },
     {
       "key": "plb-CCTV-MASJID-AGUNG-09",
@@ -91,11 +77,11 @@
       "ok": false,
       "lat": -2.98819,
       "lng": 104.760447,
-      "uptime_pct": 73,
-      "resolution": "1920x1080",
-      "bandwidth_kbps": 5460,
+      "uptime_pct": 70,
+      "resolution": null,
+      "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-MASJID-AGUNG-09.jpg",
-      "health": 28
+      "health": 15
     },
     {
       "key": "plb-CCTV-SPSAMSAT-21",
@@ -105,11 +91,11 @@
       "ok": false,
       "lat": -2.986829357668499,
       "lng": 104.7439515423289,
-      "uptime_pct": 67,
-      "resolution": "1920x1080",
-      "bandwidth_kbps": 3632,
+      "uptime_pct": 60,
+      "resolution": null,
+      "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-SPSAMSAT-21.jpg",
-      "health": 52
+      "health": 35
     },
     {
       "key": "plb-CCTV-PUNTI-KAYU-14",
@@ -119,11 +105,11 @@
       "ok": false,
       "lat": -2.942646034079567,
       "lng": 104.72821884263027,
-      "uptime_pct": 79,
+      "uptime_pct": 78,
       "resolution": "704x576",
-      "bandwidth_kbps": 309,
+      "bandwidth_kbps": 304,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-PUNTI-KAYU-14.jpg",
-      "health": 14
+      "health": 18
     },
     {
       "key": "plb-CCTV-KM12-13",
@@ -133,11 +119,11 @@
       "ok": false,
       "lat": -2.913313005325259,
       "lng": 104.68819312611218,
-      "uptime_pct": 85,
+      "uptime_pct": 84,
       "resolution": "704x576",
-      "bandwidth_kbps": 287,
+      "bandwidth_kbps": 291,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-KM12-13.jpg",
-      "health": 50
+      "health": 49
     },
     {
       "key": "plb-CCTV-DA-24",
@@ -147,53 +133,39 @@
       "ok": false,
       "lat": -2.9388134892468485,
       "lng": 104.72125000000001,
-      "uptime_pct": 86,
+      "uptime_pct": 85,
       "resolution": "704x576",
-      "bandwidth_kbps": 309,
+      "bandwidth_kbps": 307,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-DA-24.jpg",
-      "health": 41
-    },
-    {
-      "key": "plb-CCTV-CHARITAS-08",
-      "name": "CCTV SP Charitas",
-      "group": "Ilir Timur Tiga",
-      "url": "https://cctv.palembang.go.id/api/cctv/6925871c273b6e50c40e50e1/playback/index.m3u8",
-      "ok": false,
-      "lat": -2.976768,
-      "lng": 104.75434,
-      "uptime_pct": 79,
-      "resolution": null,
-      "bandwidth_kbps": null,
-      "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-CHARITAS-08.jpg",
-      "health": 4
+      "health": 40
     },
     {
       "key": "plb-CCTV-P16-36",
       "name": "CCTV Pasar 16",
       "group": "Jakabaring",
       "url": "https://cctv.palembang.go.id/api/cctv/69bd143ccc7bccc4b2dfa011/playback/index.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": -2.989552,
       "lng": 104.763833,
-      "uptime_pct": 78,
-      "resolution": "704x576",
-      "bandwidth_kbps": 343,
+      "uptime_pct": 77,
+      "resolution": null,
+      "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-P16-36.jpg",
-      "health": 28
+      "health": 22
     },
     {
       "key": "plb-CCTV-PLAZA7-ULU-20",
       "name": "CCTV Plaza 7 Ulu",
       "group": "Jakabaring",
       "url": "https://cctv.palembang.go.id/api/cctv/69281276273b6e50c4162201/playback/index.m3u8",
-      "ok": false,
+      "ok": true,
       "lat": -2.993604358377516,
       "lng": 104.76330599999999,
       "uptime_pct": 86,
       "resolution": "704x576",
-      "bandwidth_kbps": 291,
+      "bandwidth_kbps": 289,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-PLAZA7-ULU-20.jpg",
-      "health": 51
+      "health": 46
     },
     {
       "key": "atcs-kemenhub-terminal-aal-pintu-masuk",
@@ -205,149 +177,149 @@
       "lng": null,
       "uptime_pct": 87,
       "resolution": "1280x720",
-      "bandwidth_kbps": 1762,
+      "bandwidth_kbps": 1213,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-kemenhub-terminal-aal-pintu-masuk.jpg",
-      "health": 47
+      "health": 52
     },
     {
       "key": "oc-105274",
       "name": "Palindra 01+600 A",
       "group": "Tol Palindra",
       "url": "https://pub.hk-opt.com/LiveApp/streams/267565493547947969759647.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 92,
+      "uptime_pct": 91,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105274.jpg",
-      "health": 72
+      "health": 71
     },
     {
       "key": "oc-105275",
       "name": "Palindra 01+600 B",
       "group": "Tol Palindra",
       "url": "https://pub.hk-opt.com/LiveApp/streams/000873119738804749935559.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 98,
+      "uptime_pct": 97,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105275.jpg",
-      "health": 78
+      "health": 77
     },
     {
       "key": "oc-105276",
       "name": "Palindra 02+600 A",
       "group": "Tol Palindra",
       "url": "https://pub.hk-opt.com/LiveApp/streams/512039039195007414780648.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 98,
+      "uptime_pct": 97,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105276.jpg",
-      "health": 78
+      "health": 77
     },
     {
       "key": "oc-105277",
       "name": "Palindra 02+600 B",
       "group": "Tol Palindra",
       "url": "https://pub.hk-opt.com/LiveApp/streams/098395992445733487844660.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 98,
+      "uptime_pct": 97,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105277.jpg",
-      "health": 78
+      "health": 77
     },
     {
       "key": "oc-105278",
       "name": "Palindra 03+600 A",
       "group": "Tol Palindra",
       "url": "https://pub.hk-opt.com/LiveApp/streams/694712410636759959803663.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 97,
+      "uptime_pct": 95,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105278.jpg",
-      "health": 77
+      "health": 75
     },
     {
       "key": "oc-105279",
       "name": "Palindra 03+600 B",
       "group": "Tol Palindra",
       "url": "https://pub.hk-opt.com/LiveApp/streams/823069182482598599051789.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 98,
+      "uptime_pct": 97,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105279.jpg",
-      "health": 78
+      "health": 77
     },
     {
       "key": "oc-105280",
       "name": "Palindra 04+600 B",
       "group": "Tol Palindra",
       "url": "https://pub.hk-opt.com/LiveApp/streams/530233880268202462634796.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 95,
+      "uptime_pct": 94,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105280.jpg",
-      "health": 75
+      "health": 74
     },
     {
       "key": "oc-105281",
       "name": "Palindra 05+600 A",
       "group": "Tol Palindra",
       "url": "https://pub.hk-opt.com/LiveApp/streams/156545412556986213279533.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 97,
+      "uptime_pct": 95,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105281.jpg",
-      "health": 77
+      "health": 75
     },
     {
       "key": "oc-105282",
       "name": "Palindra 05+600 B",
       "group": "Tol Palindra",
       "url": "https://pub.hk-opt.com/LiveApp/streams/620290052888606951595901.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 97,
+      "uptime_pct": 95,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105282.jpg",
-      "health": 77
+      "health": 75
     },
     {
       "key": "oc-105283",
       "name": "PALINDRA Gate Pemulutan",
       "group": "Tol Palindra",
       "url": "https://pub.hk-opt.com/LiveApp/streams/648176351556242758398370.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 97,
+      "uptime_pct": 95,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105283.jpg",
-      "health": 77
+      "health": 75
     },
     {
       "key": "oc-105284",
@@ -357,11 +329,11 @@
       "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 91,
+      "uptime_pct": 90,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105284.jpg",
-      "health": 46
+      "health": 50
     },
     {
       "key": "oc-105285",
@@ -371,11 +343,11 @@
       "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 93,
+      "uptime_pct": 92,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105285.jpg",
-      "health": 58
+      "health": 62
     },
     {
       "key": "oc-105286",
@@ -385,25 +357,25 @@
       "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 93,
+      "uptime_pct": 92,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105286.jpg",
-      "health": 58
+      "health": 62
     },
     {
       "key": "oc-105287",
       "name": "PALINDRA IC Pemulutan",
       "group": "Tol Palindra",
       "url": "https://pub.hk-opt.com/LiveApp/streams/100831563641835272155645.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 94,
+      "uptime_pct": 93,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105287.jpg",
-      "health": 74
+      "health": 73
     },
     {
       "key": "atcs-binamarga-tol-palembang-indralaya-1",
@@ -417,21 +389,21 @@
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-1.jpg",
-      "health": 76
+      "health": 81
     },
     {
       "key": "atcs-binamarga-tol-palembang-indralaya-2",
       "name": "Tol Palembang Indralaya - PALINDRA Gate Pemulutan",
       "group": "Tol Palindra",
       "url": "https://pub2.hk-opt.com/LiveApp/streams/648176351556242758398370.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 94,
+      "uptime_pct": 93,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-2.jpg",
-      "health": 74
+      "health": 73
     },
     {
       "key": "atcs-binamarga-tol-palembang-indralaya-3",
@@ -441,11 +413,11 @@
       "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 91,
+      "uptime_pct": 90,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-3.jpg",
-      "health": 46
+      "health": 50
     },
     {
       "key": "atcs-binamarga-tol-palembang-indralaya-4",
@@ -455,11 +427,11 @@
       "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 93,
+      "uptime_pct": 91,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-4.jpg",
-      "health": 58
+      "health": 61
     },
     {
       "key": "atcs-binamarga-tol-palembang-indralaya-5",
@@ -469,109 +441,109 @@
       "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 93,
+      "uptime_pct": 91,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-5.jpg",
-      "health": 58
+      "health": 61
     },
     {
       "key": "atcs-binamarga-tol-palembang-indralaya-6",
       "name": "Tol Palembang Indralaya - PALINDRA IC Pemulutan",
       "group": "Tol Palindra",
       "url": "https://pub2.hk-opt.com/LiveApp/streams/100831563641835272155645.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 94,
+      "uptime_pct": 93,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-6.jpg",
-      "health": 74
+      "health": 73
     },
     {
       "key": "atcs-binamarga-tol-palembang-indralaya-7",
       "name": "Tol Palembang Indralaya - PALINDRA KM 01+600 A",
       "group": "Tol Palindra",
       "url": "https://pub2.hk-opt.com/LiveApp/streams/267565493547947969759647.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 91,
+      "uptime_pct": 90,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-7.jpg",
-      "health": 71
+      "health": 70
     },
     {
       "key": "atcs-binamarga-tol-palembang-indralaya-8",
       "name": "Tol Palembang Indralaya - PALINDRA KM 01+600 B",
       "group": "Tol Palindra",
       "url": "https://pub2.hk-opt.com/LiveApp/streams/000873119738804749935559.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 97,
+      "uptime_pct": 96,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-8.jpg",
-      "health": 77
+      "health": 76
     },
     {
       "key": "atcs-binamarga-tol-palembang-indralaya-9",
       "name": "Tol Palembang Indralaya - PALINDRA KM 05+600 A",
       "group": "Tol Palindra",
       "url": "https://pub2.hk-opt.com/LiveApp/streams/156545412556986213279533.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 96,
+      "uptime_pct": 94,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-9.jpg",
-      "health": 76
+      "health": 74
     },
     {
       "key": "atcs-binamarga-tol-palembang-indralaya-10",
       "name": "Tol Palembang Indralaya - PALINDRA KM 05+600 B",
       "group": "Tol Palindra",
       "url": "https://pub2.hk-opt.com/LiveApp/streams/620290052888606951595901.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 95,
+      "uptime_pct": 94,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-10.jpg",
-      "health": 75
+      "health": 74
     },
     {
       "key": "atcs-binamarga-tol-palembang-indralaya-11",
       "name": "Tol Palembang Indralaya - PALINDRA KM 10+000 A",
       "group": "Tol Palindra",
       "url": "https://pub2.hk-opt.com/LiveApp/streams/421187275697827865888243.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 94,
+      "uptime_pct": 93,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-11.jpg",
-      "health": 64
+      "health": 63
     },
     {
       "key": "atcs-binamarga-tol-palembang-indralaya-12",
       "name": "Tol Palembang Indralaya - PALINDRA KM 10+000 B",
       "group": "Tol Palindra",
       "url": "https://pub2.hk-opt.com/LiveApp/streams/456870316790688303611820.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 94,
+      "uptime_pct": 93,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-12.jpg",
-      "health": 74
+      "health": 73
     },
     {
       "key": "atcs-binamarga-tol-palembang-indralaya-13",
@@ -581,11 +553,11 @@
       "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 93,
+      "uptime_pct": 91,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-13.jpg",
-      "health": 58
+      "health": 61
     },
     {
       "key": "atcs-binamarga-tol-palembang-indralaya-14",
@@ -595,11 +567,11 @@
       "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 93,
+      "uptime_pct": 91,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-14.jpg",
-      "health": 58
+      "health": 61
     },
     {
       "key": "atcs-binamarga-tol-palembang-indralaya-16",
@@ -609,11 +581,11 @@
       "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 90,
+      "uptime_pct": 88,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-16.jpg",
-      "health": 45
+      "health": 48
     }
   ]
 }
