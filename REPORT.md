@@ -1,6 +1,6 @@
-# Laporan — 2026-12-22T14:47:05Z
+# Laporan — 2026-12-22T20:40:18Z
 
-- **37** · 🟢33 · 🔴4 · hapus 23
+- **35** · 🟢34 · 🔴1 · hapus 25
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -19,19 +19,18 @@
 | CCTV SP IP | 🆕 NEW | sumber |
 | CCTV Cinde | 🆕 NEW | sumber |
 | CCTV Lampu Merah Kol Atmo | 🆕 NEW | sumber |
+| CCTV Kambang Iwak | 🆕 NEW | sumber |
+| CCTV Darma Agung | 🆕 NEW | sumber |
 | CCTV Lapangan Parkir Pasar 16 | 🆕 NEW | sumber |
 | CCTV DEPAN DISDUKCAPIL | 🆕 NEW | sumber |
+| CCTV KM 12 | 🆕 NEW | sumber |
+| CCTV Punti Kayu | 🆕 NEW | sumber |
+| CCTV Masjid Agung | 🆕 NEW | sumber |
 | CCTV SP Charitas | 🆕 NEW | sumber |
-| CCTV Simpang Macan Lindungan | 🆕 NEW | sumber |
-| CCTV Benteng Kuto Besak | ⚠️ FAIL | HTTP 404 (2/3) |
-| CCTV Simpang Polda | ⚠️ FAIL | HTTP 404 (2/3) |
-| CCTV Pasar 16 | ⚠️ FAIL | HTTP 404 (2/3) |
-| CCTV Plaza 7 Ulu | ⚠️ FAIL | HTTP 404 (1/3) |
-| CCTV Kambang Iwak | ❌ REMOVED | gagal 3x (HTTP 404) |
-| CCTV Masjid Agung | ❌ REMOVED | gagal 3x (HTTP 404) |
-| CCTV Punti Kayu | ❌ REMOVED | gagal 3x (HTTP 404) |
-| CCTV KM 12 | ❌ REMOVED | gagal 3x (HTTP 404) |
-| CCTV Darma Agung | ❌ REMOVED | gagal 3x (HTTP 404) |
+| CCTV Plaza 7 Ulu | ⚠️ FAIL | HTTP 404 (2/3) |
+| CCTV Benteng Kuto Besak | ❌ REMOVED | gagal 3x (HTTP 404) |
+| CCTV Simpang Polda | ❌ REMOVED | gagal 3x (HTTP 404) |
+| CCTV Pasar 16 | ❌ REMOVED | gagal 3x (HTTP 404) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
@@ -47,6 +46,10 @@
 | CCTV SP IP | ❌ REMOVED | baru tapi mati |
 | CCTV Cinde | ❌ REMOVED | baru tapi mati |
 | CCTV Lampu Merah Kol Atmo | ❌ REMOVED | baru tapi mati |
+| CCTV Kambang Iwak | ❌ REMOVED | baru tapi mati |
+| CCTV Darma Agung | ❌ REMOVED | baru tapi mati |
 | CCTV Lapangan Parkir Pasar 16 | ❌ REMOVED | baru tapi mati |
 | CCTV DEPAN DISDUKCAPIL | ❌ REMOVED | baru tapi mati |
-| CCTV SP Charitas | ❌ REMOVED | baru tapi mati |
+| CCTV KM 12 | ❌ REMOVED | baru tapi mati |
+| CCTV Punti Kayu | ❌ REMOVED | baru tapi mati |
+| CCTV Masjid Agung | ❌ REMOVED | baru tapi mati |

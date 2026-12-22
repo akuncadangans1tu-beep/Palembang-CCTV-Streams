@@ -1,14 +1,13 @@
-# 🗺️ Area Belum Tercakup — 22 Dec 2026 21:47 WIB
+# 🗺️ Area Belum Tercakup — 23 Dec 2026 03:40 WIB
 
-_Cakupan **1**/18 kecamatan & **1**/4 ruas tol._
+_Cakupan **2**/18 kecamatan & **1**/4 ruas tol._
 
-## 🏘️ Kecamatan tanpa kamera (17)
+## 🏘️ Kecamatan tanpa kamera (16)
 - [ ] **Bukit Kecil**
 - [ ] **Ilir Barat I**
 - [ ] **Ilir Barat II**
 - [ ] **Ilir Timur I**
 - [ ] **Ilir Timur II**
-- [ ] **Ilir Timur Tiga**
 - [ ] **Kemuning**
 - [ ] **Kertapati**
 - [ ] **Plaju**
