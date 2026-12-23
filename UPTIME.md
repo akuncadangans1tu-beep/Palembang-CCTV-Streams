@@ -1,37 +1,37 @@
-# UPTIME & Kualitas — 23 Dec 2026 13:58 WIB
+# UPTIME & Kualitas — 23 Dec 2026 21:43 WIB
 
 ## 🏆 Paling stabil
 | Kamera | Uptime | Riwayat |
 |---|---|---|
-| CCTV Plaza 7 Ulu | 100% | ▰ |
-| CCTV Kambang Iwak | 100% | ▰ |
-| CCTV Darma Agung | 100% | ▰ |
-| CCTV Pasar 16 | 100% | ▰ |
-| CCTV Punti Kayu | 100% | ▰ |
-| CCTV Masjid Agung | 100% | ▰ |
-| CCTV Simpang Polda | 100% | ▰ |
-| Palindra 01+600 B | 97% | ▰▰▰▰▰▰▰▰▰▱▰▰▰▰ |
-| Palindra 02+600 A | 97% | ▰▰▰▰▰▰▰▰▰▱▰▰▰▰ |
-| Palindra 02+600 B | 97% | ▰▰▰▰▰▰▰▰▰▱▰▰▰▰ |
+| CCTV Kambang Iwak | 100% | ▰▰ |
+| CCTV Masjid Agung | 100% | ▰▰ |
+| CCTV Punti Kayu | 100% | ▰▰ |
+| CCTV Darma Agung | 100% | ▰▰ |
+| CCTV DEPAN DISDUKCAPIL | 100% | ▰ |
+| CCTV Benteng Kuto Besak | 100% | ▰ |
+| Palindra 01+600 B | 97% | ▰▰▰▰▰▰▰▰▱▰▰▰▰▰ |
+| Palindra 02+600 A | 97% | ▰▰▰▰▰▰▰▰▱▰▰▰▰▰ |
+| Palindra 02+600 B | 97% | ▰▰▰▰▰▰▰▰▱▰▰▰▰▰ |
+| Palindra 03+600 B | 97% | ▰▰▰▰▰▰▰▰▱▰▰▰▰▰ |
 
 ## ⚠️ Paling sering mati
 | Kamera | Uptime | Riwayat |
 |---|---|---|
-| CCTV SP Samsat | 64% | ▰▱▰▰▱▰▰▰▱▱▰▰▱▰ |
-| CCTV SP Charitas | 67% | ▰▱▰ |
-| CCTV Simpang Macan Lindungan | 75% | ▰▰▱▰ |
-| CCTV Simpang Angkatan 45 | 78% | ▰▰▰▰▱▰▰▱▰▱▰▰▱▰ |
-| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 86% | ▰▰▰▱▰▰▱▰▰▰▰▰▰▱ |
-| Tol Palembang Indralaya - PALINDRA KM 18+300 B | 88% | ▰▰▰▰▰▱▰▰▱▱▰▰▱▰ |
-| Tol Palembang Indralaya - PALINDRA GT Indralaya | 89% | ▰▰▰▰▰▱▰▰▱▱▰▰▱▰ |
-| PALINDRA GT Indralaya | 89% | ▰▰▰▰▰▱▰▰▱▱▰▰▱▰ |
-| Tol Palembang Indralaya - PALINDRA KM 01+600 A | 90% | ▰▰▰▰▰▰▰▰▰▱▰▰▰▰ |
-| Palindra 01+600 A | 91% | ▰▰▰▰▰▰▰▰▰▱▰▰▰▰ |
+| CCTV Plaza 7 Ulu | 50% | ▰▱ |
+| CCTV Pasar 16 | 50% | ▰▱ |
+| CCTV SP Charitas | 50% | ▰▱▰▱ |
+| CCTV Simpang Polda | 50% | ▰▱ |
+| CCTV SP Samsat | 67% | ▱▰▰▱▰▰▰▱▱▰▰▱▰▰ |
+| CCTV Simpang Angkatan 45 | 79% | ▰▰▰▱▰▰▱▰▱▰▰▱▰▰ |
+| CCTV Simpang Macan Lindungan | 80% | ▰▰▱▰▰ |
+| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 86% | ▰▰▱▰▰▱▰▰▰▰▰▰▱▰ |
+| Tol Palembang Indralaya - PALINDRA KM 18+300 B | 88% | ▰▰▰▰▱▰▰▱▱▰▰▱▰▰ |
+| Tol Palembang Indralaya - PALINDRA GT Indralaya | 89% | ▰▰▰▰▱▰▰▱▱▰▰▱▰▰ |
 
 ## 🔁 Flapping
 - CCTV Simpang Angkatan 45 (12 transisi)
 - CCTV SP Samsat (8 transisi)
-- Gerbang Pintu Masuk Terminal Alang-Alang Lebar (7 transisi)
+- Gerbang Pintu Masuk Terminal Alang-Alang Lebar (8 transisi)
 - PALINDRA GT Indralaya (8 transisi)
 - PALINDRA GT KTM RAMBUTAN (6 transisi)
 - PALINDRA IC KTM (6 transisi)
@@ -43,12 +43,13 @@
 - Tol Palembang Indralaya - PALINDRA KM 18+300 B (8 transisi)
 
 ## 📺 Kualitas
-- Total bitrate ≈ **14448 kbps**
+- Total bitrate ≈ **15843 kbps**
 | Resolusi | Jumlah |
 |---|---|
 | ? | 30 |
-| 704x576 | 8 |
+| 704x576 | 9 |
 | 1920x1080 | 3 |
+| 1280x720 | 1 |
 
 ## 🕐 Jam rawan offline (WIB)
 | Jam | Offline |
