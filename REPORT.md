@@ -1,6 +1,6 @@
-# Laporan — 2026-12-24T00:38:49Z
+# Laporan — 2026-12-24T07:00:11Z
 
-- **42** · 🟢27 · 🔴15 · hapus 18
+- **42** · 🟢41 · 🔴1 · hapus 18
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -16,27 +16,14 @@
 | CCTV JL VETERAN 2 | 🆕 NEW | sumber |
 | CCTV SP Parameswara | 🆕 NEW | sumber |
 | CCTV Kebun Sayur | 🆕 NEW | sumber |
+| CCTV Plaza 7 Ulu | 🆕 NEW | sumber |
 | CCTV SP IP | 🆕 NEW | sumber |
 | CCTV Cinde | 🆕 NEW | sumber |
 | CCTV Lampu Merah Kol Atmo | 🆕 NEW | sumber |
+| CCTV Pasar 16 | 🆕 NEW | sumber |
 | CCTV KM 12 | 🆕 NEW | sumber |
-| CCTV Simpang Angkatan 45 | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Kambang Iwak | ⚠️ FAIL | HTTP 404 (2/3) |
-| CCTV Masjid Agung | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV DEPAN DISDUKCAPIL | ⚠️ FAIL | segmen 404 (2/3) |
-| CCTV Darma Agung | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Lapangan Parkir Pasar 16 | ⚠️ FAIL | segmen 404 (1/3) |
-| PALINDRA GT Indralaya | ⚠️ FAIL | HTTP 404 (2/3) |
-| PALINDRA GT KTM RAMBUTAN | ⚠️ FAIL | HTTP 404 (2/3) |
-| PALINDRA IC KTM | ⚠️ FAIL | HTTP 404 (2/3) |
-| Tol Palembang Indralaya - PALINDRA GT Indralaya | ⚠️ FAIL | HTTP 404 (2/3) |
-| Tol Palembang Indralaya - PALINDRA GT KTM RAMBUTAN | ⚠️ FAIL | HTTP 404 (2/3) |
-| Tol Palembang Indralaya - PALINDRA IC KTM | ⚠️ FAIL | HTTP 404 (2/3) |
-| Tol Palembang Indralaya - PALINDRA KM 14+700 A | ⚠️ FAIL | HTTP 404 (2/3) |
-| Tol Palembang Indralaya - PALINDRA KM 14+700 B | ⚠️ FAIL | HTTP 404 (2/3) |
-| Tol Palembang Indralaya - PALINDRA KM 18+300 B | ⚠️ FAIL | HTTP 404 (2/3) |
-| CCTV Pasar 16 | ❌ REMOVED | gagal 3x (HTTP 404) |
-| CCTV Plaza 7 Ulu | ❌ REMOVED | gagal 3x (HTTP 404) |
+| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | ⚠️ FAIL | URLError: <urlopen error [Errno 111] Connection refused> (1/3) |
+| CCTV DEPAN DISDUKCAPIL | ❌ REMOVED | gagal 3x (segmen 404) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
@@ -49,6 +36,7 @@
 | CCTV JL VETERAN 2 | ❌ REMOVED | baru tapi mati |
 | CCTV SP Parameswara | ❌ REMOVED | baru tapi mati |
 | CCTV Kebun Sayur | ❌ REMOVED | baru tapi mati |
+| CCTV Plaza 7 Ulu | ❌ REMOVED | baru tapi mati |
 | CCTV SP IP | ❌ REMOVED | baru tapi mati |
 | CCTV Cinde | ❌ REMOVED | baru tapi mati |
 | CCTV Lampu Merah Kol Atmo | ❌ REMOVED | baru tapi mati |

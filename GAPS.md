@@ -1,8 +1,8 @@
-# 🗺️ Area Belum Tercakup — 24 Dec 2026 07:38 WIB
+# 🗺️ Area Belum Tercakup — 24 Dec 2026 14:00 WIB
 
-_Cakupan **2**/18 kecamatan & **1**/4 ruas tol._
+_Cakupan **3**/18 kecamatan & **1**/4 ruas tol._
 
-## 🏘️ Kecamatan tanpa kamera (16)
+## 🏘️ Kecamatan tanpa kamera (15)
 - [ ] **Bukit Kecil**
 - [ ] **Ilir Barat I**
 - [ ] **Ilir Barat II**
@@ -16,7 +16,6 @@ _Cakupan **2**/18 kecamatan & **1**/4 ruas tol._
 - [ ] **Seberang Ulu II**
 - [ ] **Sematang Borang**
 - [ ] **Sukarami**
-- [ ] **Jakabaring**
 - [ ] **Kalidoni**
 - [ ] **Seberang Ulu Tiga**
 
