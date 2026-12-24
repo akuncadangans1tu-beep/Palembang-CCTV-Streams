@@ -1,6 +1,6 @@
-# Laporan — 2026-12-24T14:46:22Z
+# Laporan — 2026-12-24T20:27:22Z
 
-- **44** · 🟢40 · 🔴4 · hapus 16
+- **44** · 🟢38 · 🔴6 · hapus 16
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -16,16 +16,16 @@
 | CCTV JL VETERAN 2 | 🆕 NEW | sumber |
 | CCTV SP Parameswara | 🆕 NEW | sumber |
 | CCTV Kebun Sayur | 🆕 NEW | sumber |
-| CCTV Plaza 7 Ulu | 🆕 NEW | sumber |
 | CCTV SP IP | 🆕 NEW | sumber |
 | CCTV Cinde | 🆕 NEW | sumber |
 | CCTV Lampu Merah Kol Atmo | 🆕 NEW | sumber |
-| CCTV DEPAN DISDUKCAPIL | 🆕 NEW | sumber |
 | CCTV KM 12 | 🆕 NEW | sumber |
-| CCTV Simpang Polda | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Masjid Agung | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Punti Kayu | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV SP Charitas | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Benteng Kuto Besak | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Simpang Angkatan 45 | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Simpang Polda | ⚠️ FAIL | segmen 404 (2/3) |
+| CCTV DEPAN DISDUKCAPIL | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV SP Charitas | ⚠️ FAIL | segmen 404 (2/3) |
+| CCTV Pasar 16 | ⚠️ FAIL | segmen 404 (1/3) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
