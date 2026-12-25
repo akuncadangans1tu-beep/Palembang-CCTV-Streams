@@ -1,6 +1,6 @@
-# Laporan — 2026-12-25T14:59:43Z
+# Laporan — 2026-12-25T20:29:05Z
 
-- **36** · 🟢32 · 🔴4 · hapus 24
+- **34** · 🟢34 · 🔴0 · hapus 23
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -16,22 +16,17 @@
 | CCTV JL VETERAN 2 | 🆕 NEW | sumber |
 | CCTV SP Parameswara | 🆕 NEW | sumber |
 | CCTV Kebun Sayur | 🆕 NEW | sumber |
+| CCTV Plaza 7 Ulu | 🆕 NEW | sumber |
 | CCTV SP IP | 🆕 NEW | sumber |
 | CCTV Cinde | 🆕 NEW | sumber |
 | CCTV Lampu Merah Kol Atmo | 🆕 NEW | sumber |
 | CCTV Simpang Angkatan 45 | 🆕 NEW | sumber |
 | CCTV KM 12 | 🆕 NEW | sumber |
-| CCTV SP Samsat | ⚠️ FAIL | HTTP 404 (1/3) |
-| CCTV Lapangan Parkir Pasar 16 | ⚠️ FAIL | HTTP 404 (2/3) |
-| CCTV Pasar 16 | ⚠️ FAIL | HTTP 404 (2/3) |
-| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | ⚠️ FAIL | URLError: <urlopen error [Errno 111] Connection refused> (1/3) |
-| CCTV Simpang Macan Lindungan | ❌ REMOVED | gagal 3x (HTTP 404) |
-| CCTV Masjid Agung | ❌ REMOVED | gagal 3x (HTTP 404) |
-| CCTV Punti Kayu | ❌ REMOVED | gagal 3x (HTTP 404) |
-| CCTV Plaza 7 Ulu | ❌ REMOVED | gagal 3x (HTTP 404) |
-| PALINDRA GT Indralaya | ❌ REMOVED | gagal 3x (HTTP 404) |
-| Tol Palembang Indralaya - PALINDRA GT Indralaya | ❌ REMOVED | gagal 3x (HTTP 404) |
-| Tol Palembang Indralaya - PALINDRA KM 18+300 B | ❌ REMOVED | gagal 3x (HTTP 404) |
+| CCTV Punti Kayu | 🆕 NEW | sumber |
+| CCTV Masjid Agung | 🆕 NEW | sumber |
+| CCTV Simpang Macan Lindungan | 🆕 NEW | sumber |
+| CCTV Lapangan Parkir Pasar 16 | ❌ REMOVED | gagal 3x (HTTP 404) |
+| CCTV Pasar 16 | ❌ REMOVED | gagal 3x (HTTP 404) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
@@ -44,8 +39,12 @@
 | CCTV JL VETERAN 2 | ❌ REMOVED | baru tapi mati |
 | CCTV SP Parameswara | ❌ REMOVED | baru tapi mati |
 | CCTV Kebun Sayur | ❌ REMOVED | baru tapi mati |
+| CCTV Plaza 7 Ulu | ❌ REMOVED | baru tapi mati |
 | CCTV SP IP | ❌ REMOVED | baru tapi mati |
 | CCTV Cinde | ❌ REMOVED | baru tapi mati |
 | CCTV Lampu Merah Kol Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV Simpang Angkatan 45 | ❌ REMOVED | baru tapi mati |
 | CCTV KM 12 | ❌ REMOVED | baru tapi mati |
+| CCTV Punti Kayu | ❌ REMOVED | baru tapi mati |
+| CCTV Masjid Agung | ❌ REMOVED | baru tapi mati |
+| CCTV Simpang Macan Lindungan | ❌ REMOVED | baru tapi mati |

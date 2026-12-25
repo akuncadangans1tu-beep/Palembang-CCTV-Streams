@@ -4,14 +4,14 @@
 | Kamera | Sebelumnya | Sekarang | Δ |
 |---|---|---|---|
 | CCTV Simpang Macan Lindungan | 40% | 75% | +35 |
-| CCTV Benteng Kuto Besak | 53% | 77% | +23 |
-| CCTV Simpang Polda | 60% | 74% | +14 |
+| CCTV Benteng Kuto Besak | 53% | 77% | +24 |
+| CCTV Simpang Polda | 60% | 75% | +15 |
 | Palindra 01+600 A | 80% | 94% | +14 |
 | Tol Palembang Indralaya - PALINDRA KM 01+600 A | 80% | 94% | +14 |
 | Tol Palembang Indralaya - PALINDRA KM 10+000 A | 80% | 94% | +14 |
 | Tol Palembang Indralaya - PALINDRA Gate Palembang | 87% | 100% | +13 |
-| CCTV Kambang Iwak | 73% | 83% | +9 |
-| CCTV SP Samsat | 64% | 72% | +8 |
+| CCTV Kambang Iwak | 73% | 83% | +10 |
+| CCTV SP Samsat | 64% | 73% | +8 |
 | Palindra 01+600 B | 87% | 94% | +7 |
 
 ## Menurun
@@ -20,10 +20,10 @@
 | CCTV Pasar 16 | 87% | 63% | -23 |
 | CCTV Plaza 7 Ulu | 87% | 69% | -18 |
 | CCTV Simpang Angkatan 45 | 86% | 71% | -15 |
-| CCTV DEPAN DISDUKCAPIL | 69% | 58% | -12 |
+| CCTV DEPAN DISDUKCAPIL | 69% | 59% | -10 |
 | PALINDRA GT Indralaya | 80% | 75% | -5 |
 | Tol Palembang Indralaya - PALINDRA GT Indralaya | 80% | 75% | -5 |
 | CCTV Masjid Agung | 69% | 66% | -4 |
-| PALINDRA GT KTM RAMBUTAN | 87% | 85% | -2 |
-| PALINDRA IC KTM | 87% | 85% | -2 |
-| Tol Palembang Indralaya - PALINDRA GT KTM RAMBUTAN | 87% | 85% | -2 |
+| CCTV KM 12 | 87% | 85% | -2 |
+| PALINDRA GT KTM RAMBUTAN | 87% | 85% | -1 |
+| PALINDRA IC KTM | 87% | 85% | -1 |
