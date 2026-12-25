@@ -15,6 +15,48 @@
 - 🆕 **NEW**: CCTV SP IP — sumber
 - 🆕 **NEW**: CCTV Cinde — sumber
 - 🆕 **NEW**: CCTV Lampu Merah Kol Atmo — sumber
+- 🆕 **NEW**: CCTV Simpang Angkatan 45 — sumber
+- 🆕 **NEW**: CCTV KM 12 — sumber
+- ❌ **REMOVED**: CCTV Simpang Macan Lindungan — gagal 3x (HTTP 404)
+- ❌ **REMOVED**: CCTV Masjid Agung — gagal 3x (HTTP 404)
+- ❌ **REMOVED**: CCTV Punti Kayu — gagal 3x (HTTP 404)
+- ❌ **REMOVED**: CCTV Plaza 7 Ulu — gagal 3x (HTTP 404)
+- ❌ **REMOVED**: PALINDRA GT Indralaya — gagal 3x (HTTP 404)
+- ❌ **REMOVED**: Tol Palembang Indralaya - PALINDRA GT Indralaya — gagal 3x (HTTP 404)
+- ❌ **REMOVED**: Tol Palembang Indralaya - PALINDRA KM 18+300 B — gagal 3x (HTTP 404)
+- ❌ **REMOVED**: CCTV Bank Sumsel Atmo — baru tapi mati
+- ❌ **REMOVED**: CCTV JL VETERAN — baru tapi mati
+- ❌ **REMOVED**: CCTV SP BOM BARU — baru tapi mati
+- ❌ **REMOVED**: CCTV SP DPRD PROV — baru tapi mati
+- ❌ **REMOVED**: CCTV SP BANDARA — baru tapi mati
+- ❌ **REMOVED**: CCTV SP Soekarno Hatta — baru tapi mati
+- ❌ **REMOVED**: CCTV JL VETERAN 1 — baru tapi mati
+- ❌ **REMOVED**: CCTV TAMAN SISWA — baru tapi mati
+- ❌ **REMOVED**: CCTV Jl Tembesu — baru tapi mati
+- ❌ **REMOVED**: CCTV JL VETERAN 2 — baru tapi mati
+- ❌ **REMOVED**: CCTV SP Parameswara — baru tapi mati
+- ❌ **REMOVED**: CCTV Kebun Sayur — baru tapi mati
+- ❌ **REMOVED**: CCTV SP IP — baru tapi mati
+- ❌ **REMOVED**: CCTV Cinde — baru tapi mati
+- ❌ **REMOVED**: CCTV Lampu Merah Kol Atmo — baru tapi mati
+- ❌ **REMOVED**: CCTV Simpang Angkatan 45 — baru tapi mati
+- ❌ **REMOVED**: CCTV KM 12 — baru tapi mati
+## 2026-12-25
+- 🆕 **NEW**: CCTV Bank Sumsel Atmo — sumber
+- 🆕 **NEW**: CCTV JL VETERAN — sumber
+- 🆕 **NEW**: CCTV SP BOM BARU — sumber
+- 🆕 **NEW**: CCTV SP DPRD PROV — sumber
+- 🆕 **NEW**: CCTV SP BANDARA — sumber
+- 🆕 **NEW**: CCTV SP Soekarno Hatta — sumber
+- 🆕 **NEW**: CCTV JL VETERAN 1 — sumber
+- 🆕 **NEW**: CCTV TAMAN SISWA — sumber
+- 🆕 **NEW**: CCTV Jl Tembesu — sumber
+- 🆕 **NEW**: CCTV JL VETERAN 2 — sumber
+- 🆕 **NEW**: CCTV SP Parameswara — sumber
+- 🆕 **NEW**: CCTV Kebun Sayur — sumber
+- 🆕 **NEW**: CCTV SP IP — sumber
+- 🆕 **NEW**: CCTV Cinde — sumber
+- 🆕 **NEW**: CCTV Lampu Merah Kol Atmo — sumber
 - 🆕 **NEW**: CCTV KM 12 — sumber
 - ❌ **REMOVED**: CCTV Simpang Angkatan 45 — gagal 3x (HTTP 404)
 - ❌ **REMOVED**: CCTV Bank Sumsel Atmo — baru tapi mati
@@ -1389,37 +1431,6 @@
 - 🆕 **NEW**: CCTV Cinde — sumber
 - 🆕 **NEW**: CCTV Lapangan Parkir Pasar 16 — sumber
 - ❌ **REMOVED**: Tol Palembang Indralaya - PALINDRA KM 18+300 A — gagal 3x (HTTP 404)
-- ❌ **REMOVED**: CCTV Bank Sumsel Atmo — baru tapi mati
-- ❌ **REMOVED**: CCTV JL VETERAN — baru tapi mati
-- ❌ **REMOVED**: CCTV SP BOM BARU — baru tapi mati
-- ❌ **REMOVED**: CCTV SP DPRD PROV — baru tapi mati
-- ❌ **REMOVED**: CCTV SP BANDARA — baru tapi mati
-- ❌ **REMOVED**: CCTV SP Soekarno Hatta — baru tapi mati
-- ❌ **REMOVED**: CCTV JL VETERAN 1 — baru tapi mati
-- ❌ **REMOVED**: CCTV TAMAN SISWA — baru tapi mati
-- ❌ **REMOVED**: CCTV Jl Tembesu — baru tapi mati
-- ❌ **REMOVED**: CCTV JL VETERAN 2 — baru tapi mati
-- ❌ **REMOVED**: CCTV SP Parameswara — baru tapi mati
-- ❌ **REMOVED**: CCTV Kebun Sayur — baru tapi mati
-- ❌ **REMOVED**: CCTV SP IP — baru tapi mati
-- ❌ **REMOVED**: CCTV Cinde — baru tapi mati
-- ❌ **REMOVED**: CCTV Lapangan Parkir Pasar 16 — baru tapi mati
-## 2026-12-15
-- 🆕 **NEW**: CCTV Bank Sumsel Atmo — sumber
-- 🆕 **NEW**: CCTV JL VETERAN — sumber
-- 🆕 **NEW**: CCTV SP BOM BARU — sumber
-- 🆕 **NEW**: CCTV SP DPRD PROV — sumber
-- 🆕 **NEW**: CCTV SP BANDARA — sumber
-- 🆕 **NEW**: CCTV SP Soekarno Hatta — sumber
-- 🆕 **NEW**: CCTV JL VETERAN 1 — sumber
-- 🆕 **NEW**: CCTV TAMAN SISWA — sumber
-- 🆕 **NEW**: CCTV Jl Tembesu — sumber
-- 🆕 **NEW**: CCTV JL VETERAN 2 — sumber
-- 🆕 **NEW**: CCTV SP Parameswara — sumber
-- 🆕 **NEW**: CCTV Kebun Sayur — sumber
-- 🆕 **NEW**: CCTV SP IP — sumber
-- 🆕 **NEW**: CCTV Cinde — sumber
-- 🆕 **NEW**: CCTV Lapangan Parkir Pasar 16 — sumber
 - ❌ **REMOVED**: CCTV Bank Sumsel Atmo — baru tapi mati
 - ❌ **REMOVED**: CCTV JL VETERAN — baru tapi mati
 - ❌ **REMOVED**: CCTV SP BOM BARU — baru tapi mati

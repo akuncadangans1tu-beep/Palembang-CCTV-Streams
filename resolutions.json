@@ -2,9 +2,7 @@
   "plb-CCTV-BKB-02": "704x576",
   "plb-CCTV-SIMPANG-POLDA-03": "704x576",
   "plb-CCTV-KAMBANGIWAK-28": "704x576",
-  "plb-CCTV-SPSAMSAT-21": "1920x1080",
   "plb-CCTV-CAPIL-26": "704x576",
   "plb-CCTV-DA-24": "704x576",
-  "plb-CCTV-CHARITAS-08": "1920x1080",
-  "atcs-kemenhub-terminal-aal-pintu-masuk": "1280x720"
+  "plb-CCTV-CHARITAS-08": "1920x1080"
 }
