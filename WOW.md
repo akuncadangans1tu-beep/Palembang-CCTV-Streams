@@ -1,29 +1,29 @@
-# 📈 Week-over-Week — 25 Dec 2026
+# 📈 Week-over-Week — 26 Dec 2026
 
 ## Membaik (7 hari terakhir vs 7 hari sebelumnya)
 | Kamera | Sebelumnya | Sekarang | Δ |
 |---|---|---|---|
-| CCTV Simpang Macan Lindungan | 40% | 75% | +35 |
-| CCTV Benteng Kuto Besak | 53% | 77% | +24 |
-| CCTV Simpang Polda | 60% | 75% | +15 |
-| Palindra 01+600 A | 80% | 94% | +14 |
-| Tol Palembang Indralaya - PALINDRA KM 01+600 A | 80% | 94% | +14 |
-| Tol Palembang Indralaya - PALINDRA KM 10+000 A | 80% | 94% | +14 |
-| Tol Palembang Indralaya - PALINDRA Gate Palembang | 87% | 100% | +13 |
-| CCTV Kambang Iwak | 73% | 83% | +10 |
-| CCTV SP Samsat | 64% | 73% | +8 |
-| Palindra 01+600 B | 87% | 94% | +7 |
+| CCTV Simpang Macan Lindungan | 44% | 75% | +31 |
+| Tol Palembang Indralaya - PALINDRA Gate Palembang | 88% | 100% | +12 |
+| Tol Palembang Indralaya - PALINDRA KM 10+000 A | 82% | 94% | +11 |
+| CCTV Benteng Kuto Besak | 65% | 75% | +10 |
+| CCTV Simpang Polda | 65% | 72% | +8 |
+| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 76% | 84% | +7 |
+| CCTV Kambang Iwak | 75% | 82% | +7 |
+| Palindra 01+600 A | 88% | 94% | +5 |
+| Palindra 01+600 B | 88% | 94% | +5 |
+| Palindra 02+600 A | 88% | 94% | +5 |
 
 ## Menurun
 | Kamera | Sebelumnya | Sekarang | Δ |
 |---|---|---|---|
-| CCTV Pasar 16 | 87% | 63% | -23 |
-| CCTV Plaza 7 Ulu | 87% | 69% | -18 |
-| CCTV Simpang Angkatan 45 | 86% | 71% | -15 |
-| CCTV DEPAN DISDUKCAPIL | 69% | 59% | -10 |
-| PALINDRA GT Indralaya | 80% | 75% | -5 |
-| Tol Palembang Indralaya - PALINDRA GT Indralaya | 80% | 75% | -5 |
-| CCTV Masjid Agung | 69% | 66% | -4 |
-| CCTV KM 12 | 87% | 85% | -2 |
-| PALINDRA GT KTM RAMBUTAN | 87% | 85% | -1 |
-| PALINDRA IC KTM | 87% | 85% | -1 |
+| CCTV Plaza 7 Ulu | 94% | 64% | -30 |
+| CCTV Masjid Agung | 73% | 60% | -13 |
+| CCTV Pasar 16 | 76% | 65% | -11 |
+| PALINDRA GT Indralaya | 82% | 71% | -11 |
+| Tol Palembang Indralaya - PALINDRA GT Indralaya | 82% | 71% | -11 |
+| Tol Palembang Indralaya - PALINDRA KM 18+300 B | 82% | 71% | -11 |
+| CCTV Simpang Angkatan 45 | 81% | 70% | -11 |
+| CCTV DEPAN DISDUKCAPIL | 67% | 58% | -8 |
+| CCTV KM 12 | 88% | 81% | -7 |
+| CCTV Punti Kayu | 71% | 64% | -7 |

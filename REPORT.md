@@ -1,4 +1,4 @@
-# Laporan — 2026-12-25T20:29:05Z
+# Laporan — 2026-12-26T00:27:21Z
 
 - **34** · 🟢34 · 🔴0 · hapus 23
 
@@ -21,12 +21,12 @@
 | CCTV Cinde | 🆕 NEW | sumber |
 | CCTV Lampu Merah Kol Atmo | 🆕 NEW | sumber |
 | CCTV Simpang Angkatan 45 | 🆕 NEW | sumber |
+| CCTV Lapangan Parkir Pasar 16 | 🆕 NEW | sumber |
+| CCTV Pasar 16 | 🆕 NEW | sumber |
 | CCTV KM 12 | 🆕 NEW | sumber |
 | CCTV Punti Kayu | 🆕 NEW | sumber |
 | CCTV Masjid Agung | 🆕 NEW | sumber |
 | CCTV Simpang Macan Lindungan | 🆕 NEW | sumber |
-| CCTV Lapangan Parkir Pasar 16 | ❌ REMOVED | gagal 3x (HTTP 404) |
-| CCTV Pasar 16 | ❌ REMOVED | gagal 3x (HTTP 404) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
@@ -44,6 +44,8 @@
 | CCTV Cinde | ❌ REMOVED | baru tapi mati |
 | CCTV Lampu Merah Kol Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV Simpang Angkatan 45 | ❌ REMOVED | baru tapi mati |
+| CCTV Lapangan Parkir Pasar 16 | ❌ REMOVED | baru tapi mati |
+| CCTV Pasar 16 | ❌ REMOVED | baru tapi mati |
 | CCTV KM 12 | ❌ REMOVED | baru tapi mati |
 | CCTV Punti Kayu | ❌ REMOVED | baru tapi mati |
 | CCTV Masjid Agung | ❌ REMOVED | baru tapi mati |
