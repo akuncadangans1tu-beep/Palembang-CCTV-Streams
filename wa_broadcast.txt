@@ -1,20 +1,26 @@
 📹 *PALEMBANG CCTV — LAPORAN HARIAN*
-🕒 26 Dec 2026 07:27 WIB
-✅ Live: *34* | 🔴 Gangguan: *0* | Total: *34*
+🕒 26 Dec 2026 13:29 WIB
+✅ Live: *34* | 🔴 Gangguan: *4* | Total: *38*
+
+🔴 *Sedang gangguan:*
+• CCTV Simpang Polda (Alang-Alang Lebar)
+• CCTV SP Samsat (Bukitkecil)
+• CCTV DEPAN DISDUKCAPIL (Ilir Barat Satu)
+• CCTV SP Charitas (Ilir Timur Tiga)
 
 🟢 *Live sekarang:*
 • CCTV Benteng Kuto Besak
-• CCTV Simpang Polda
 • CCTV Kambang Iwak
-• CCTV SP Samsat
-• CCTV DEPAN DISDUKCAPIL
 • CCTV Darma Agung
-• CCTV SP Charitas
 • Gerbang Pintu Masuk Terminal Alang-Alang Lebar
 • Palindra 01+600 A
 • Palindra 01+600 B
 • Palindra 02+600 A
 • Palindra 02+600 B
+• Palindra 03+600 A
+• Palindra 03+600 B
+• Palindra 04+600 B
+• Palindra 05+600 A
 • …dan 22 lainnya
 
 🔗 _Playlist HLS:_

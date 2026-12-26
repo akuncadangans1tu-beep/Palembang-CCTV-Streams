@@ -237,6 +237,34 @@
       "url": "https://pub2.hk-opt.com/LiveApp/streams/470984176555780160791642.m3u8",
       "tvg-id": "atcs-binamarga-tol-palembang-indralaya-14",
       "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-14.jpg"
+    },
+    {
+      "name": "CCTV Simpang Angkatan 45",
+      "group": "Alang-Alang Lebar",
+      "url": "https://cctv.palembang.go.id/api/cctv/68f59d6857309f826693741a/playback/index.m3u8",
+      "tvg-id": "plb-CCTV-SIMPANG-ANGKATAN-45-05",
+      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-SIMPANG-ANGKATAN-45-05.jpg"
+    },
+    {
+      "name": "CCTV Lapangan Parkir Pasar 16",
+      "group": "Ilir Timur Tiga",
+      "url": "https://cctv.palembang.go.id/api/cctv/692819c6273b6e50c4165871/playback/index.m3u8",
+      "tvg-id": "plb-CCTV-PASAR16-25",
+      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-PASAR16-25.jpg"
+    },
+    {
+      "name": "CCTV Pasar 16",
+      "group": "Jakabaring",
+      "url": "https://cctv.palembang.go.id/api/cctv/69bd143ccc7bccc4b2dfa011/playback/index.m3u8",
+      "tvg-id": "plb-CCTV-P16-36",
+      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-P16-36.jpg"
+    },
+    {
+      "name": "CCTV Simpang Macan Lindungan",
+      "group": "Alang-Alang Lebar",
+      "url": "https://cctv.palembang.go.id/api/cctv/68f59cab57309f8266937417/playback/index.m3u8",
+      "tvg-id": "plb-CCTV-SIMPANG-4-MACANLINDUNGAN-04",
+      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-SIMPANG-4-MACANLINDUNGAN-04.jpg"
     }
   ]
 }

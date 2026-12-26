@@ -1,6 +1,6 @@
-# Laporan — 2026-12-26T00:27:21Z
+# Laporan — 2026-12-26T06:29:08Z
 
-- **34** · 🟢34 · 🔴0 · hapus 23
+- **38** · 🟢34 · 🔴4 · hapus 19
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -27,6 +27,10 @@
 | CCTV Punti Kayu | 🆕 NEW | sumber |
 | CCTV Masjid Agung | 🆕 NEW | sumber |
 | CCTV Simpang Macan Lindungan | 🆕 NEW | sumber |
+| CCTV Simpang Polda | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV SP Samsat | ⚠️ FAIL | HTTP 404 (1/3) |
+| CCTV DEPAN DISDUKCAPIL | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV SP Charitas | ⚠️ FAIL | HTTP 404 (1/3) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
@@ -43,10 +47,6 @@
 | CCTV SP IP | ❌ REMOVED | baru tapi mati |
 | CCTV Cinde | ❌ REMOVED | baru tapi mati |
 | CCTV Lampu Merah Kol Atmo | ❌ REMOVED | baru tapi mati |
-| CCTV Simpang Angkatan 45 | ❌ REMOVED | baru tapi mati |
-| CCTV Lapangan Parkir Pasar 16 | ❌ REMOVED | baru tapi mati |
-| CCTV Pasar 16 | ❌ REMOVED | baru tapi mati |
 | CCTV KM 12 | ❌ REMOVED | baru tapi mati |
 | CCTV Punti Kayu | ❌ REMOVED | baru tapi mati |
 | CCTV Masjid Agung | ❌ REMOVED | baru tapi mati |
-| CCTV Simpang Macan Lindungan | ❌ REMOVED | baru tapi mati |
