@@ -1,11 +1,11 @@
 {
   "summary": {
-    "generated_at": "2026-12-27T09:11:04Z",
-    "generated_wib": "27 Dec 2026 16:11 WIB",
-    "total": 39,
-    "live": 37,
+    "generated_at": "2026-12-27T16:27:56Z",
+    "generated_wib": "27 Dec 2026 23:27 WIB",
+    "total": 40,
+    "live": 38,
     "offline": 2,
-    "removed": 18,
+    "removed": 17,
     "sources": {
       "palembang": true,
       "opencctv": false,
@@ -21,11 +21,11 @@
       "ok": true,
       "lat": -2.9913,
       "lng": 104.761266,
-      "uptime_pct": 82,
+      "uptime_pct": 83,
       "resolution": "704x576",
-      "bandwidth_kbps": 308,
+      "bandwidth_kbps": 306,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-BKB-02.jpg",
-      "health": 52
+      "health": 53
     },
     {
       "key": "plb-CCTV-SIMPANG-ANGKATAN-45-05",
@@ -35,11 +35,11 @@
       "ok": true,
       "lat": -2.969155,
       "lng": 104.732837,
-      "uptime_pct": 83,
+      "uptime_pct": 86,
       "resolution": "704x576",
-      "bandwidth_kbps": 310,
+      "bandwidth_kbps": 307,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-SIMPANG-ANGKATAN-45-05.jpg",
-      "health": 73
+      "health": 76
     },
     {
       "key": "plb-CCTV-SIMPANG-4-MACANLINDUNGAN-04",
@@ -49,11 +49,11 @@
       "ok": true,
       "lat": -2.988056,
       "lng": 104.718564,
-      "uptime_pct": 67,
+      "uptime_pct": 71,
       "resolution": "704x576",
-      "bandwidth_kbps": 308,
+      "bandwidth_kbps": 309,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-SIMPANG-4-MACANLINDUNGAN-04.jpg",
-      "health": 57
+      "health": 61
     },
     {
       "key": "plb-CCTV-SIMPANG-POLDA-03",
@@ -63,11 +63,39 @@
       "ok": true,
       "lat": -2.961082,
       "lng": 104.737709,
-      "uptime_pct": 61,
+      "uptime_pct": 63,
       "resolution": "704x576",
-      "bandwidth_kbps": 953,
+      "bandwidth_kbps": 958,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-SIMPANG-POLDA-03.jpg",
-      "health": 21
+      "health": 23
+    },
+    {
+      "key": "plb-CCTV-MASJID-AGUNG-09",
+      "name": "CCTV Masjid Agung",
+      "group": "Bukitkecil",
+      "url": "https://cctv.palembang.go.id/api/cctv/69258794273b6e50c40e515c/playback/index.m3u8",
+      "ok": true,
+      "lat": -2.98819,
+      "lng": 104.760447,
+      "uptime_pct": 100,
+      "resolution": "1920x1080",
+      "bandwidth_kbps": 5206,
+      "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-MASJID-AGUNG-09.jpg",
+      "health": 100
+    },
+    {
+      "key": "plb-CCTV-PUNTI-KAYU-14",
+      "name": "CCTV Punti Kayu",
+      "group": "Gandus",
+      "url": "https://cctv.palembang.go.id/api/cctv/6926c5d9273b6e50c40ef292/playback/index.m3u8",
+      "ok": true,
+      "lat": -2.942646034079567,
+      "lng": 104.72821884263027,
+      "uptime_pct": 100,
+      "resolution": "704x576",
+      "bandwidth_kbps": 306,
+      "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-PUNTI-KAYU-14.jpg",
+      "health": 100
     },
     {
       "key": "plb-CCTV-CAPIL-26",
@@ -77,25 +105,25 @@
       "ok": false,
       "lat": -2.979201782792369,
       "lng": 104.72457258181454,
-      "uptime_pct": 50,
+      "uptime_pct": 33,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-CAPIL-26.jpg",
-      "health": 45
+      "health": 28
     },
     {
       "key": "plb-CCTV-DA-24",
       "name": "CCTV Darma Agung",
       "group": "Ilir Timur Tiga",
       "url": "https://cctv.palembang.go.id/api/cctv/69281931273b6e50c416536d/playback/index.m3u8",
-      "ok": false,
+      "ok": true,
       "lat": -2.9388134892468485,
       "lng": 104.72125000000001,
-      "uptime_pct": 72,
+      "uptime_pct": 74,
       "resolution": "704x576",
-      "bandwidth_kbps": 308,
+      "bandwidth_kbps": 310,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-DA-24.jpg",
-      "health": 27
+      "health": 24
     },
     {
       "key": "plb-CCTV-PASAR16-25",
@@ -105,11 +133,25 @@
       "ok": true,
       "lat": -2.9898965009699703,
       "lng": 104.76184254232889,
-      "uptime_pct": 67,
+      "uptime_pct": 71,
       "resolution": "704x576",
       "bandwidth_kbps": 306,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-PASAR16-25.jpg",
-      "health": 47
+      "health": 51
+    },
+    {
+      "key": "plb-CCTV-CHARITAS-08",
+      "name": "CCTV SP Charitas",
+      "group": "Ilir Timur Tiga",
+      "url": "https://cctv.palembang.go.id/api/cctv/6925871c273b6e50c40e50e1/playback/index.m3u8",
+      "ok": true,
+      "lat": -2.976768,
+      "lng": 104.75434,
+      "uptime_pct": 100,
+      "resolution": "1920x1080",
+      "bandwidth_kbps": 6434,
+      "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-CHARITAS-08.jpg",
+      "health": 100
     },
     {
       "key": "plb-CCTV-P16-36",
@@ -119,11 +161,11 @@
       "ok": true,
       "lat": -2.989552,
       "lng": 104.763833,
-      "uptime_pct": 67,
+      "uptime_pct": 71,
       "resolution": "704x576",
-      "bandwidth_kbps": 311,
+      "bandwidth_kbps": 307,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-P16-36.jpg",
-      "health": 57
+      "health": 61
     },
     {
       "key": "plb-CCTV-PLAZA7-ULU-20",
@@ -135,7 +177,7 @@
       "lng": 104.76330599999999,
       "uptime_pct": 100,
       "resolution": "704x576",
-      "bandwidth_kbps": 330,
+      "bandwidth_kbps": 371,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-PLAZA7-ULU-20.jpg",
       "health": 100
     },
@@ -144,14 +186,14 @@
       "name": "Gerbang Pintu Masuk Terminal Alang-Alang Lebar",
       "group": "Palembang",
       "url": "https://mitradarat-vidstream.kemenhub.go.id/stream/AALGERBANGPINTUMASUKTERMINAL/index.m3u8",
-      "ok": true,
+      "ok": false,
       "lat": null,
       "lng": null,
-      "uptime_pct": 87,
-      "resolution": "1280x720",
-      "bandwidth_kbps": 1561,
+      "uptime_pct": 86,
+      "resolution": null,
+      "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-kemenhub-terminal-aal-pintu-masuk.jpg",
-      "health": 42
+      "health": 31
     },
     {
       "key": "oc-105274",
@@ -245,11 +287,11 @@
       "ok": true,
       "lat": null,
       "lng": null,
-      "uptime_pct": 94,
+      "uptime_pct": 95,
       "resolution": null,
       "bandwidth_kbps": null,
       "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105280.jpg",
-      "health": 74
+      "health": 75
     },
     {
       "key": "oc-105281",
@@ -518,45 +560,17 @@
       "health": 61
     },
     {
-      "key": "plb-CCTV-PUNTI-KAYU-14",
-      "name": "CCTV Punti Kayu",
-      "group": "Gandus",
-      "url": "https://cctv.palembang.go.id/api/cctv/6926c5d9273b6e50c40ef292/playback/index.m3u8",
+      "key": "plb-CCTV-KAMBANGIWAK-28",
+      "name": "CCTV Kambang Iwak",
+      "group": "Bukitkecil",
+      "url": "https://cctv.palembang.go.id/api/cctv/692fd281a611d6b78f1ad90a/playback/index.m3u8",
       "ok": true,
-      "lat": -2.942646034079567,
-      "lng": 104.72821884263027,
+      "lat": -2.990165457525802,
+      "lng": 104.74504429053947,
       "uptime_pct": 100,
       "resolution": "704x576",
-      "bandwidth_kbps": 307,
-      "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-PUNTI-KAYU-14.jpg",
-      "health": 100
-    },
-    {
-      "key": "plb-CCTV-MASJID-AGUNG-09",
-      "name": "CCTV Masjid Agung",
-      "group": "Bukitkecil",
-      "url": "https://cctv.palembang.go.id/api/cctv/69258794273b6e50c40e515c/playback/index.m3u8",
-      "ok": true,
-      "lat": -2.98819,
-      "lng": 104.760447,
-      "uptime_pct": 100,
-      "resolution": "1920x1080",
-      "bandwidth_kbps": 4443,
-      "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-MASJID-AGUNG-09.jpg",
-      "health": 100
-    },
-    {
-      "key": "plb-CCTV-CHARITAS-08",
-      "name": "CCTV SP Charitas",
-      "group": "Ilir Timur Tiga",
-      "url": "https://cctv.palembang.go.id/api/cctv/6925871c273b6e50c40e50e1/playback/index.m3u8",
-      "ok": true,
-      "lat": -2.976768,
-      "lng": 104.75434,
-      "uptime_pct": 100,
-      "resolution": "1920x1080",
-      "bandwidth_kbps": 5982,
-      "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-CHARITAS-08.jpg",
+      "bandwidth_kbps": 321,
+      "logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-KAMBANGIWAK-28.jpg",
       "health": 100
     }
   ]

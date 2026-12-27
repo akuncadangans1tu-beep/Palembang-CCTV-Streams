@@ -1,6 +1,6 @@
-# Laporan — 2026-12-27T09:11:04Z
+# Laporan — 2026-12-27T16:27:56Z
 
-- **39** · 🟢37 · 🔴2 · hapus 18
+- **40** · 🟢38 · 🔴2 · hapus 17
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -22,11 +22,8 @@
 | CCTV Kambang Iwak | 🆕 NEW | sumber |
 | CCTV SP Samsat | 🆕 NEW | sumber |
 | CCTV KM 12 | 🆕 NEW | sumber |
-| CCTV Punti Kayu | 🆕 NEW | sumber |
-| CCTV Masjid Agung | 🆕 NEW | sumber |
-| CCTV SP Charitas | 🆕 NEW | sumber |
-| CCTV DEPAN DISDUKCAPIL | ⚠️ FAIL | HTTP 404 (1/3) |
-| CCTV Darma Agung | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV DEPAN DISDUKCAPIL | ⚠️ FAIL | HTTP 404 (2/3) |
+| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | ⚠️ FAIL | URLError: <urlopen error [Errno 111] Connection refused> (1/3) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
@@ -42,6 +39,5 @@
 | CCTV SP IP | ❌ REMOVED | baru tapi mati |
 | CCTV Cinde | ❌ REMOVED | baru tapi mati |
 | CCTV Lampu Merah Kol Atmo | ❌ REMOVED | baru tapi mati |
-| CCTV Kambang Iwak | ❌ REMOVED | baru tapi mati |
 | CCTV SP Samsat | ❌ REMOVED | baru tapi mati |
 | CCTV KM 12 | ❌ REMOVED | baru tapi mati |
