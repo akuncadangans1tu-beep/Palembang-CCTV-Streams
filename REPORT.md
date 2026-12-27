@@ -1,6 +1,6 @@
-# Laporan — 2026-12-26T22:36:57Z
+# Laporan — 2026-12-27T02:13:10Z
 
-- **35** · 🟢28 · 🔴7 · hapus 22
+- **36** · 🟢32 · 🔴4 · hapus 21
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -19,20 +19,17 @@
 | CCTV SP IP | 🆕 NEW | sumber |
 | CCTV Cinde | 🆕 NEW | sumber |
 | CCTV Lampu Merah Kol Atmo | 🆕 NEW | sumber |
+| CCTV Kambang Iwak | 🆕 NEW | sumber |
 | CCTV SP Samsat | 🆕 NEW | sumber |
 | CCTV DEPAN DISDUKCAPIL | 🆕 NEW | sumber |
 | CCTV KM 12 | 🆕 NEW | sumber |
 | CCTV Punti Kayu | 🆕 NEW | sumber |
 | CCTV Masjid Agung | 🆕 NEW | sumber |
 | CCTV SP Charitas | 🆕 NEW | sumber |
-| CCTV Benteng Kuto Besak | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Simpang Angkatan 45 | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Simpang Macan Lindungan | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Simpang Polda | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Darma Agung | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Lapangan Parkir Pasar 16 | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Pasar 16 | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Kambang Iwak | ❌ REMOVED | gagal 3x (HTTP 404) |
+| CCTV Simpang Macan Lindungan | ⚠️ FAIL | segmen 404 (2/3) |
+| CCTV Simpang Polda | ⚠️ FAIL | segmen 404 (2/3) |
+| CCTV Pasar 16 | ⚠️ FAIL | segmen 404 (2/3) |
+| Tol Palembang Indralaya - PALINDRA KM 10+000 B | ⚠️ FAIL | segmen 404 (1/3) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
@@ -48,8 +45,8 @@
 | CCTV SP IP | ❌ REMOVED | baru tapi mati |
 | CCTV Cinde | ❌ REMOVED | baru tapi mati |
 | CCTV Lampu Merah Kol Atmo | ❌ REMOVED | baru tapi mati |
+| CCTV Kambang Iwak | ❌ REMOVED | baru tapi mati |
 | CCTV SP Samsat | ❌ REMOVED | baru tapi mati |
-| CCTV DEPAN DISDUKCAPIL | ❌ REMOVED | baru tapi mati |
 | CCTV KM 12 | ❌ REMOVED | baru tapi mati |
 | CCTV Punti Kayu | ❌ REMOVED | baru tapi mati |
 | CCTV Masjid Agung | ❌ REMOVED | baru tapi mati |

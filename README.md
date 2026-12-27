@@ -36,45 +36,46 @@ Playlist CCTV publik **Kota Palembang & koridor tol Sumatera** (HLS stabil), dir
 
 ## 📊 Status Kamera
 <!-- STATUS:START -->
-> 🕒 **27 Dec 2026 05:36 WIB** · **35** kamera · 🟢 28 · 🔴 7
+> 🕒 **27 Dec 2026 09:13 WIB** · **36** kamera · 🟢 32 · 🔴 4
 
 | Kamera | Grup | Status | Uptime | Riwayat | Kualitas |
 |---|---|:--:|:--:|---|:--:|
-| CCTV Benteng Kuto Besak | Alang-Alang Lebar | 🔴 | 80% | ▰▰▰▰▱▰▰▰▰▰▰▱▰▱ | 704x576 |
-| CCTV Simpang Angkatan 45 | Alang-Alang Lebar | 🔴 | 75% | ▰▰▰▱ | 704x576 |
-| CCTV Simpang Macan Lindungan | Alang-Alang Lebar | 🔴 | 75% | ▰▰▰▱ | 704x576 |
-| CCTV Simpang Polda | Alang-Alang Lebar | 🔴 | 62% | ▰▰▰▱▱▰▰▰▰▰▱▱▰▱ | 704x576 |
-| CCTV Darma Agung | Ilir Timur Tiga | 🔴 | 75% | ▰▱▰▰▰▰▱▰▰▰▰▱▰▱ | 704x576 |
-| CCTV Lapangan Parkir Pasar 16 | Ilir Timur Tiga | 🔴 | 50% | ▰▱▰▱ | 704x576 |
-| CCTV Pasar 16 | Jakabaring | 🔴 | 75% | ▰▰▰▱ | 704x576 |
-| CCTV Plaza 7 Ulu | Jakabaring | 🟢 | 100% | ▰▰▰ | 704x576 |
-| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | Palembang | 🟢 | 86% | ▰▰▱▰▰▰▰▱▰▰▰▰▰▰ | 1280x720 |
-| Palindra 01+600 A | Tol Palindra | 🟢 | 92% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Palindra 01+600 B | Tol Palindra | 🟢 | 96% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Palindra 02+600 A | Tol Palindra | 🟢 | 96% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Palindra 02+600 B | Tol Palindra | 🟢 | 96% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Palindra 03+600 A | Tol Palindra | 🟢 | 95% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Palindra 03+600 B | Tol Palindra | 🟢 | 96% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Palindra 04+600 B | Tol Palindra | 🟢 | 94% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Palindra 05+600 A | Tol Palindra | 🟢 | 95% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Palindra 05+600 B | Tol Palindra | 🟢 | 95% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| PALINDRA Gate Pemulutan | Tol Palindra | 🟢 | 95% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| PALINDRA GT KTM RAMBUTAN | Tol Palindra | 🟢 | 92% | ▱▱▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| PALINDRA IC KTM | Tol Palindra | 🟢 | 92% | ▱▱▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| PALINDRA IC Pemulutan | Tol Palindra | 🟢 | 93% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| CCTV Benteng Kuto Besak | Alang-Alang Lebar | 🟢 | 81% | ▰▰▰▱▰▰▰▰▰▰▱▰▱▰ | 704x576 |
+| CCTV Simpang Angkatan 45 | Alang-Alang Lebar | 🟢 | 80% | ▰▰▰▱▰ | 704x576 |
+| CCTV Simpang Macan Lindungan | Alang-Alang Lebar | 🔴 | 60% | ▰▰▰▱▱ | 704x576 |
+| CCTV Simpang Polda | Alang-Alang Lebar | 🔴 | 59% | ▰▰▱▱▰▰▰▰▰▱▱▰▱▱ | 704x576 |
+| CCTV DEPAN DISDUKCAPIL | Ilir Barat Satu | 🟢 | 100% | ▰ | 704x576 |
+| CCTV Darma Agung | Ilir Timur Tiga | 🟢 | 76% | ▱▰▰▰▰▱▰▰▰▰▱▰▱▰ | 704x576 |
+| CCTV Lapangan Parkir Pasar 16 | Ilir Timur Tiga | 🟢 | 60% | ▰▱▰▱▰ | 704x576 |
+| CCTV Pasar 16 | Jakabaring | 🔴 | 60% | ▰▰▰▱▱ | 704x576 |
+| CCTV Plaza 7 Ulu | Jakabaring | 🟢 | 100% | ▰▰▰▰ | 704x576 |
+| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | Palembang | 🟢 | 86% | ▰▱▰▰▰▰▱▰▰▰▰▰▰▰ | 1280x720 |
+| Palindra 01+600 A | Tol Palindra | 🟢 | 92% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Palindra 01+600 B | Tol Palindra | 🟢 | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Palindra 02+600 A | Tol Palindra | 🟢 | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Palindra 02+600 B | Tol Palindra | 🟢 | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Palindra 03+600 A | Tol Palindra | 🟢 | 95% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Palindra 03+600 B | Tol Palindra | 🟢 | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Palindra 04+600 B | Tol Palindra | 🟢 | 94% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Palindra 05+600 A | Tol Palindra | 🟢 | 95% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Palindra 05+600 B | Tol Palindra | 🟢 | 95% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| PALINDRA Gate Pemulutan | Tol Palindra | 🟢 | 95% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| PALINDRA GT KTM RAMBUTAN | Tol Palindra | 🟢 | 92% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| PALINDRA IC KTM | Tol Palindra | 🟢 | 92% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| PALINDRA IC Pemulutan | Tol Palindra | 🟢 | 94% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Tol Palembang Indralaya - PALINDRA Gate Palembang | Tol Palindra | 🟢 | 97% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA Gate Pemulutan | Tol Palindra | 🟢 | 93% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA GT KTM RAMBUTAN | Tol Palindra | 🟢 | 91% | ▱▱▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA IC KTM | Tol Palindra | 🟢 | 91% | ▱▱▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA IC Pemulutan | Tol Palindra | 🟢 | 93% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA KM 01+600 A | Tol Palindra | 🟢 | 91% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA KM 01+600 B | Tol Palindra | 🟢 | 95% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA KM 05+600 A | Tol Palindra | 🟢 | 94% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA KM 05+600 B | Tol Palindra | 🟢 | 94% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA KM 10+000 A | Tol Palindra | 🟢 | 93% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA KM 10+000 B | Tol Palindra | 🟢 | 93% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA KM 14+700 A | Tol Palindra | 🟢 | 91% | ▱▱▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA KM 14+700 B | Tol Palindra | 🟢 | 91% | ▱▱▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA Gate Pemulutan | Tol Palindra | 🟢 | 93% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA GT KTM RAMBUTAN | Tol Palindra | 🟢 | 91% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA IC KTM | Tol Palindra | 🟢 | 91% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA IC Pemulutan | Tol Palindra | 🟢 | 93% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA KM 01+600 A | Tol Palindra | 🟢 | 91% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA KM 01+600 B | Tol Palindra | 🟢 | 95% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA KM 05+600 A | Tol Palindra | 🟢 | 94% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA KM 05+600 B | Tol Palindra | 🟢 | 94% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA KM 10+000 A | Tol Palindra | 🟢 | 93% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA KM 10+000 B | Tol Palindra | 🔴 | 92% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▱ | — |
+| Tol Palembang Indralaya - PALINDRA KM 14+700 A | Tol Palindra | 🟢 | 91% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA KM 14+700 B | Tol Palindra | 🟢 | 91% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 <!-- STATUS:END -->
 
 ## 🖼️ Visual
