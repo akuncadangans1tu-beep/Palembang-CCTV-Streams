@@ -1,6 +1,6 @@
-# Laporan — 2026-12-27T02:13:10Z
+# Laporan — 2026-12-27T09:11:04Z
 
-- **36** · 🟢32 · 🔴4 · hapus 21
+- **39** · 🟢37 · 🔴2 · hapus 18
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -21,15 +21,12 @@
 | CCTV Lampu Merah Kol Atmo | 🆕 NEW | sumber |
 | CCTV Kambang Iwak | 🆕 NEW | sumber |
 | CCTV SP Samsat | 🆕 NEW | sumber |
-| CCTV DEPAN DISDUKCAPIL | 🆕 NEW | sumber |
 | CCTV KM 12 | 🆕 NEW | sumber |
 | CCTV Punti Kayu | 🆕 NEW | sumber |
 | CCTV Masjid Agung | 🆕 NEW | sumber |
 | CCTV SP Charitas | 🆕 NEW | sumber |
-| CCTV Simpang Macan Lindungan | ⚠️ FAIL | segmen 404 (2/3) |
-| CCTV Simpang Polda | ⚠️ FAIL | segmen 404 (2/3) |
-| CCTV Pasar 16 | ⚠️ FAIL | segmen 404 (2/3) |
-| Tol Palembang Indralaya - PALINDRA KM 10+000 B | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV DEPAN DISDUKCAPIL | ⚠️ FAIL | HTTP 404 (1/3) |
+| CCTV Darma Agung | ⚠️ FAIL | segmen 404 (1/3) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
@@ -48,6 +45,3 @@
 | CCTV Kambang Iwak | ❌ REMOVED | baru tapi mati |
 | CCTV SP Samsat | ❌ REMOVED | baru tapi mati |
 | CCTV KM 12 | ❌ REMOVED | baru tapi mati |
-| CCTV Punti Kayu | ❌ REMOVED | baru tapi mati |
-| CCTV Masjid Agung | ❌ REMOVED | baru tapi mati |
-| CCTV SP Charitas | ❌ REMOVED | baru tapi mati |
