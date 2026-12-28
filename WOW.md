@@ -1,29 +1,29 @@
-# 📈 Week-over-Week — 27 Dec 2026
+# 📈 Week-over-Week — 28 Dec 2026
 
 ## Membaik (7 hari terakhir vs 7 hari sebelumnya)
 | Kamera | Sebelumnya | Sekarang | Δ |
 |---|---|---|---|
-| CCTV Simpang Macan Lindungan | 38% | 75% | +38 |
-| CCTV Benteng Kuto Besak | 59% | 80% | +21 |
-| Tol Palembang Indralaya - PALINDRA Gate Palembang | 91% | 100% | +9 |
-| Tol Palembang Indralaya - PALINDRA KM 10+000 A | 86% | 94% | +8 |
-| CCTV SP Samsat | 65% | 70% | +5 |
-| CCTV Simpang Polda | 64% | 68% | +4 |
-| CCTV Masjid Agung | 65% | 68% | +3 |
-| Palindra 01+600 A | 91% | 94% | +3 |
-| Palindra 01+600 B | 91% | 94% | +3 |
-| Palindra 02+600 A | 91% | 94% | +3 |
+| CCTV Simpang Macan Lindungan | 33% | 76% | +43 |
+| CCTV Benteng Kuto Besak | 64% | 81% | +17 |
+| Tol Palembang Indralaya - PALINDRA Gate Palembang | 92% | 100% | +8 |
+| CCTV SP Samsat | 65% | 73% | +8 |
+| Tol Palembang Indralaya - PALINDRA KM 10+000 A | 88% | 93% | +5 |
+| Palindra 01+600 A | 92% | 93% | +1 |
+| Palindra 01+600 B | 92% | 93% | +1 |
+| Palindra 02+600 A | 92% | 93% | +1 |
+| Palindra 02+600 B | 92% | 93% | +1 |
+| Palindra 03+600 A | 92% | 93% | +1 |
 
 ## Menurun
 | Kamera | Sebelumnya | Sekarang | Δ |
 |---|---|---|---|
-| CCTV Pasar 16 | 82% | 57% | -25 |
-| PALINDRA GT Indralaya | 86% | 64% | -23 |
-| Tol Palembang Indralaya - PALINDRA GT Indralaya | 86% | 64% | -23 |
-| Tol Palembang Indralaya - PALINDRA KM 18+300 B | 86% | 64% | -23 |
-| CCTV Plaza 7 Ulu | 91% | 69% | -22 |
-| CCTV Simpang Angkatan 45 | 81% | 72% | -9 |
-| CCTV Darma Agung | 82% | 73% | -8 |
-| CCTV DEPAN DISDUKCAPIL | 60% | 52% | -8 |
-| CCTV SP Charitas | 68% | 61% | -7 |
-| CCTV KM 12 | 86% | 80% | -6 |
+| PALINDRA GT Indralaya | 88% | 53% | -35 |
+| Tol Palembang Indralaya - PALINDRA GT Indralaya | 88% | 53% | -35 |
+| Tol Palembang Indralaya - PALINDRA KM 18+300 B | 88% | 53% | -35 |
+| CCTV Lampu Merah Kol Atmo | 80% | 50% | -30 |
+| CCTV KM 12 | 88% | 60% | -28 |
+| CCTV Pasar 16 | 80% | 54% | -26 |
+| CCTV Plaza 7 Ulu | 88% | 68% | -20 |
+| CCTV Darma Agung | 84% | 69% | -15 |
+| CCTV DEPAN DISDUKCAPIL | 61% | 50% | -11 |
+| PALINDRA GT KTM RAMBUTAN | 92% | 83% | -9 |
