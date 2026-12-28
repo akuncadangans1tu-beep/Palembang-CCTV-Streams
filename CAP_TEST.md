@@ -1,4 +1,4 @@
-# CAP Safety & Validity Test — 21 Dec 2026 08:02 WIB
+# CAP Safety & Validity Test — 28 Dec 2026 08:59 WIB
 
 **Status: AMAN ✅** · 18/19 lulus
 
