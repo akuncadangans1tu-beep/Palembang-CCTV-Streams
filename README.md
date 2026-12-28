@@ -36,33 +36,33 @@ Playlist CCTV publik **Kota Palembang & koridor tol Sumatera** (HLS stabil), dir
 
 ## 📊 Status Kamera
 <!-- STATUS:START -->
-> 🕒 **28 Dec 2026 14:41 WIB** · **39** kamera · 🟢 34 · 🔴 5
+> 🕒 **29 Dec 2026 01:29 WIB** · **39** kamera · 🟢 36 · 🔴 3
 
 | Kamera | Grup | Status | Uptime | Riwayat | Kualitas |
 |---|---|:--:|:--:|---|:--:|
-| CCTV Benteng Kuto Besak | Alang-Alang Lebar | 🟢 | 86% | ▰▰▰▰▰▱▰▱▰▰▰▰▰▰ | 704x576 |
-| CCTV Simpang Angkatan 45 | Alang-Alang Lebar | 🔴 | 80% | ▰▰▰▱▰▰▰▰▰▱ | 704x576 |
-| CCTV Simpang Macan Lindungan | Alang-Alang Lebar | 🔴 | 70% | ▰▰▰▱▱▰▰▰▰▱ | 704x576 |
-| CCTV Simpang Polda | Alang-Alang Lebar | 🟢 | 68% | ▰▰▰▰▱▱▰▱▱▰▰▰▰▰ | 704x576 |
-| CCTV Kambang Iwak | Bukitkecil | 🔴 | 75% | ▰▰▰▱ | 704x576 |
-| CCTV Masjid Agung | Bukitkecil | 🟢 | 100% | ▰▰▰▰▰ | 1920x1080 |
-| CCTV Punti Kayu | Gandus | 🟢 | 80% | ▰▰▱▰▰ | 704x576 |
-| CCTV Darma Agung | Ilir Timur Tiga | 🟢 | 73% | ▱▰▰▰▰▱▰▱▰▱▰▱▰▰ | 704x576 |
-| CCTV Lapangan Parkir Pasar 16 | Ilir Timur Tiga | 🟢 | 80% | ▰▱▰▱▰▰▰▰▰▰ | 704x576 |
-| CCTV SP Charitas | Ilir Timur Tiga | 🟢 | 100% | ▰▰▰▰▰ | 1920x1080 |
-| CCTV Pasar 16 | Jakabaring | 🔴 | 60% | ▰▰▰▱▱▰▰▱▰▱ | 704x576 |
-| CCTV Plaza 7 Ulu | Jakabaring | 🔴 | 89% | ▰▰▰▰▰▰▰▰▱ | 704x576 |
-| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | Palembang | 🟢 | 85% | ▰▱▰▰▰▰▰▰▰▰▱▰▱▰ | 1280x720 |
+| CCTV Benteng Kuto Besak | Alang-Alang Lebar | 🟢 | 86% | ▰▰▰▰▱▰▱▰▰▰▰▰▰▰ | 704x576 |
+| CCTV Simpang Angkatan 45 | Alang-Alang Lebar | 🟢 | 82% | ▰▰▰▱▰▰▰▰▰▱▰ | 704x576 |
+| CCTV Simpang Macan Lindungan | Alang-Alang Lebar | 🔴 | 64% | ▰▰▰▱▱▰▰▰▰▱▱ | 704x576 |
+| CCTV Simpang Polda | Alang-Alang Lebar | 🟢 | 70% | ▰▰▰▱▱▰▱▱▰▰▰▰▰▰ | 704x576 |
+| CCTV Kambang Iwak | Bukitkecil | 🟢 | 80% | ▰▰▰▱▰ | 704x576 |
+| CCTV Masjid Agung | Bukitkecil | 🟢 | 100% | ▰▰▰▰▰▰ | 1920x1080 |
+| CCTV Punti Kayu | Gandus | 🟢 | 83% | ▰▰▱▰▰▰ | 704x576 |
+| CCTV Darma Agung | Ilir Timur Tiga | 🟢 | 74% | ▰▰▰▰▱▰▱▰▱▰▱▰▰▰ | 704x576 |
+| CCTV Lapangan Parkir Pasar 16 | Ilir Timur Tiga | 🟢 | 82% | ▰▱▰▱▰▰▰▰▰▰▰ | 704x576 |
+| CCTV SP Charitas | Ilir Timur Tiga | 🟢 | 100% | ▰▰▰▰▰▰ | 1920x1080 |
+| CCTV Pasar 16 | Jakabaring | 🔴 | 55% | ▰▰▰▱▱▰▰▱▰▱▱ | — |
+| CCTV Plaza 7 Ulu | Jakabaring | 🟢 | 90% | ▰▰▰▰▰▰▰▰▱▰ | 704x576 |
+| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | Palembang | 🔴 | 84% | ▱▰▰▰▰▰▰▰▰▱▰▱▰▱ | — |
 | Palindra 01+600 A | Tol Palindra | 🟢 | 92% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Palindra 01+600 B | Tol Palindra | 🟢 | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Palindra 02+600 A | Tol Palindra | 🟢 | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Palindra 02+600 B | Tol Palindra | 🟢 | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Palindra 03+600 A | Tol Palindra | 🟢 | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Palindra 03+600 B | Tol Palindra | 🟢 | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Palindra 04+600 B | Tol Palindra | 🟢 | 94% | ▰▰▰▰▰▰▰▰▰▰▰▱▰▰ | — |
+| Palindra 04+600 B | Tol Palindra | 🟢 | 94% | ▰▰▰▰▰▰▰▰▰▰▱▰▰▰ | — |
 | Palindra 05+600 A | Tol Palindra | 🟢 | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Palindra 05+600 B | Tol Palindra | 🟢 | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| PALINDRA Gate Pemulutan | Tol Palindra | 🟢 | 95% | ▰▰▰▰▰▰▰▰▰▰▰▰▱▰ | — |
+| PALINDRA Gate Pemulutan | Tol Palindra | 🟢 | 95% | ▰▰▰▰▰▰▰▰▰▰▰▱▰▰ | — |
 | PALINDRA GT KTM RAMBUTAN | Tol Palindra | 🟢 | 92% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | PALINDRA IC KTM | Tol Palindra | 🟢 | 92% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | PALINDRA IC Pemulutan | Tol Palindra | 🟢 | 94% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
@@ -76,7 +76,7 @@ Playlist CCTV publik **Kota Palembang & koridor tol Sumatera** (HLS stabil), dir
 | Tol Palembang Indralaya - PALINDRA KM 05+600 A | Tol Palindra | 🟢 | 95% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Tol Palembang Indralaya - PALINDRA KM 05+600 B | Tol Palindra | 🟢 | 95% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Tol Palembang Indralaya - PALINDRA KM 10+000 A | Tol Palindra | 🟢 | 94% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
-| Tol Palembang Indralaya - PALINDRA KM 10+000 B | Tol Palindra | 🟢 | 92% | ▰▰▰▰▰▰▰▰▱▰▰▰▰▰ | — |
+| Tol Palembang Indralaya - PALINDRA KM 10+000 B | Tol Palindra | 🟢 | 93% | ▰▰▰▰▰▰▰▱▰▰▰▰▰▰ | — |
 | Tol Palembang Indralaya - PALINDRA KM 14+700 A | Tol Palindra | 🟢 | 91% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 | Tol Palembang Indralaya - PALINDRA KM 14+700 B | Tol Palindra | 🟢 | 91% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | — |
 <!-- STATUS:END -->

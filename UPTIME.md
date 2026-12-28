@@ -1,10 +1,10 @@
-# UPTIME & Kualitas — 28 Dec 2026 14:41 WIB
+# UPTIME & Kualitas — 29 Dec 2026 01:29 WIB
 
 ## 🏆 Paling stabil
 | Kamera | Uptime | Riwayat |
 |---|---|---|
-| CCTV Masjid Agung | 100% | ▰▰▰▰▰ |
-| CCTV SP Charitas | 100% | ▰▰▰▰▰ |
+| CCTV Masjid Agung | 100% | ▰▰▰▰▰▰ |
+| CCTV SP Charitas | 100% | ▰▰▰▰▰▰ |
 | Tol Palembang Indralaya - PALINDRA Gate Palembang | 97% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
 | Palindra 01+600 B | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
 | Palindra 02+600 A | 96% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
@@ -17,16 +17,16 @@
 ## ⚠️ Paling sering mati
 | Kamera | Uptime | Riwayat |
 |---|---|---|
-| CCTV Pasar 16 | 60% | ▰▰▰▱▱▰▰▱▰▱ |
-| CCTV Simpang Polda | 68% | ▰▰▰▰▱▱▰▱▱▰▰▰▰▰ |
-| CCTV Simpang Macan Lindungan | 70% | ▰▰▰▱▱▰▰▰▰▱ |
-| CCTV Darma Agung | 73% | ▱▰▰▰▰▱▰▱▰▱▰▱▰▰ |
-| CCTV Kambang Iwak | 75% | ▰▰▰▱ |
-| CCTV Lapangan Parkir Pasar 16 | 80% | ▰▱▰▱▰▰▰▰▰▰ |
-| CCTV Punti Kayu | 80% | ▰▰▱▰▰ |
-| CCTV Simpang Angkatan 45 | 80% | ▰▰▰▱▰▰▰▰▰▱ |
-| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 85% | ▰▱▰▰▰▰▰▰▰▰▱▰▱▰ |
-| CCTV Benteng Kuto Besak | 86% | ▰▰▰▰▰▱▰▱▰▰▰▰▰▰ |
+| CCTV Pasar 16 | 55% | ▰▰▰▱▱▰▰▱▰▱▱ |
+| CCTV Simpang Macan Lindungan | 64% | ▰▰▰▱▱▰▰▰▰▱▱ |
+| CCTV Simpang Polda | 70% | ▰▰▰▱▱▰▱▱▰▰▰▰▰▰ |
+| CCTV Darma Agung | 74% | ▰▰▰▰▱▰▱▰▱▰▱▰▰▰ |
+| CCTV Kambang Iwak | 80% | ▰▰▰▱▰ |
+| CCTV Lapangan Parkir Pasar 16 | 82% | ▰▱▰▱▰▰▰▰▰▰▰ |
+| CCTV Simpang Angkatan 45 | 82% | ▰▰▰▱▰▰▰▰▰▱▰ |
+| CCTV Punti Kayu | 83% | ▰▰▱▰▰▰ |
+| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 84% | ▱▰▰▰▰▰▰▰▰▱▰▱▰▱ |
+| CCTV Benteng Kuto Besak | 86% | ▰▰▰▰▱▰▱▰▰▰▰▰▰▰ |
 
 ## 🔁 Flapping
 - CCTV Benteng Kuto Besak (6 transisi)
@@ -38,13 +38,12 @@
 - Tol Palembang Indralaya - PALINDRA KM 10+000 B (6 transisi)
 
 ## 📺 Kualitas
-- Total bitrate ≈ **15525 kbps**
+- Total bitrate ≈ **14806 kbps**
 | Resolusi | Jumlah |
 |---|---|
-| ? | 26 |
-| 704x576 | 10 |
+| ? | 28 |
+| 704x576 | 9 |
 | 1920x1080 | 2 |
-| 1280x720 | 1 |
 
 ## 🕐 Jam rawan offline (WIB)
 | Jam | Offline |
