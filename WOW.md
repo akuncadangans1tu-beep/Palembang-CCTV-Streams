@@ -1,29 +1,25 @@
-# 📈 Week-over-Week — 28 Dec 2026
+# 📈 Week-over-Week — 29 Dec 2026
 
 ## Membaik (7 hari terakhir vs 7 hari sebelumnya)
 | Kamera | Sebelumnya | Sekarang | Δ |
 |---|---|---|---|
-| CCTV Simpang Macan Lindungan | 33% | 70% | +36 |
-| CCTV Benteng Kuto Besak | 64% | 82% | +18 |
-| Tol Palembang Indralaya - PALINDRA Gate Palembang | 92% | 100% | +8 |
-| CCTV SP Samsat | 65% | 73% | +8 |
-| Tol Palembang Indralaya - PALINDRA KM 10+000 A | 88% | 94% | +6 |
-| Palindra 01+600 A | 92% | 94% | +2 |
-| Palindra 01+600 B | 92% | 94% | +2 |
-| Palindra 02+600 A | 92% | 94% | +2 |
-| Palindra 02+600 B | 92% | 94% | +2 |
-| Palindra 03+600 A | 92% | 94% | +2 |
+| CCTV Simpang Macan Lindungan | 40% | 71% | +31 |
+| CCTV Benteng Kuto Besak | 70% | 81% | +10 |
+| CCTV SP Charitas | 63% | 71% | +8 |
+| Tol Palembang Indralaya - PALINDRA Gate Palembang | 96% | 100% | +4 |
+| Tol Palembang Indralaya - PALINDRA KM 10+000 A | 93% | 93% | +1 |
+| CCTV SP Samsat | 68% | 68% | +0 |
 
 ## Menurun
 | Kamera | Sebelumnya | Sekarang | Δ |
 |---|---|---|---|
-| PALINDRA GT Indralaya | 88% | 53% | -35 |
-| Tol Palembang Indralaya - PALINDRA GT Indralaya | 88% | 53% | -35 |
-| Tol Palembang Indralaya - PALINDRA KM 18+300 B | 88% | 53% | -35 |
-| CCTV Lampu Merah Kol Atmo | 80% | 50% | -30 |
-| CCTV Pasar 16 | 80% | 50% | -30 |
-| CCTV KM 12 | 88% | 60% | -28 |
-| CCTV Plaza 7 Ulu | 88% | 67% | -21 |
-| CCTV Darma Agung | 84% | 71% | -13 |
-| CCTV DEPAN DISDUKCAPIL | 61% | 50% | -11 |
-| CCTV Simpang Angkatan 45 | 79% | 70% | -9 |
+| CCTV KM 12 | 89% | 0% | -89 |
+| CCTV Lampu Merah Kol Atmo | 81% | 0% | -81 |
+| PALINDRA GT Indralaya | 89% | 50% | -39 |
+| Tol Palembang Indralaya - PALINDRA GT Indralaya | 89% | 50% | -39 |
+| Tol Palembang Indralaya - PALINDRA KM 18+300 B | 89% | 50% | -39 |
+| CCTV Pasar 16 | 78% | 48% | -30 |
+| CCTV Plaza 7 Ulu | 89% | 64% | -25 |
+| CCTV Darma Agung | 85% | 69% | -16 |
+| CCTV Kambang Iwak | 85% | 70% | -15 |
+| CCTV Simpang Polda | 74% | 67% | -7 |
