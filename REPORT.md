@@ -1,6 +1,6 @@
-# Laporan — 2026-12-29T02:03:51Z
+# Laporan — 2026-12-29T09:51:18Z
 
-- **38** · 🟢38 · 🔴0 · hapus 19
+- **39** · 🟢38 · 🔴1 · hapus 18
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -21,8 +21,9 @@
 | CCTV Lampu Merah Kol Atmo | 🆕 NEW | sumber |
 | CCTV SP Samsat | 🆕 NEW | sumber |
 | CCTV DEPAN DISDUKCAPIL | 🆕 NEW | sumber |
+| CCTV Pasar 16 | 🆕 NEW | sumber |
 | CCTV KM 12 | 🆕 NEW | sumber |
-| CCTV Pasar 16 | ❌ REMOVED | gagal 3x (segmen 404) |
+| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | ⚠️ FAIL | URLError: <urlopen error [Errno 111] Connection refused> (1/3) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |

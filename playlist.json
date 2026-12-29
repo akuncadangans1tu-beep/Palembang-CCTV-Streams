@@ -265,6 +265,13 @@
       "url": "https://pub2.hk-opt.com/LiveApp/streams/470984176555780160791642.m3u8",
       "tvg-id": "atcs-binamarga-tol-palembang-indralaya-14",
       "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-14.jpg"
+    },
+    {
+      "name": "CCTV Pasar 16",
+      "group": "Jakabaring",
+      "url": "https://cctv.palembang.go.id/api/cctv/69bd143ccc7bccc4b2dfa011/playback/index.m3u8",
+      "tvg-id": "plb-CCTV-P16-36",
+      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-P16-36.jpg"
     }
   ]
 }
