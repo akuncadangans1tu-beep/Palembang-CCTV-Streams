@@ -1,5 +1,5 @@
 📹 *PALEMBANG CCTV — LAPORAN HARIAN*
-🕒 29 Dec 2026 16:51 WIB
+🕒 30 Dec 2026 00:41 WIB
 ✅ Live: *38* | 🔴 Gangguan: *1* | Total: *39*
 
 🔴 *Sedang gangguan:*
@@ -16,8 +16,8 @@
 • CCTV Darma Agung
 • CCTV Lapangan Parkir Pasar 16
 • CCTV SP Charitas
+• CCTV Pasar 16
 • CCTV Plaza 7 Ulu
-• Palindra 01+600 A
 • …dan 26 lainnya
 
 🔗 _Playlist HLS:_
