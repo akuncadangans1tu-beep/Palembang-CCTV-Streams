@@ -8,6 +8,13 @@
       "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-BKB-02.jpg"
     },
     {
+      "name": "CCTV Jembatan Ampera - Arah Ilir 2",
+      "group": "Alang-Alang Lebar",
+      "url": "https://cctv.palembang.go.id/api/cctv/6b34c153e2e1cb806b7101e5/playback/index.m3u8",
+      "tvg-id": "plb-CCTV-AMPERA-51",
+      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-AMPERA-51.jpg"
+    },
+    {
       "name": "CCTV Simpang Angkatan 45",
       "group": "Alang-Alang Lebar",
       "url": "https://cctv.palembang.go.id/api/cctv/68f59d6857309f826693741a/playback/index.m3u8",
@@ -55,6 +62,13 @@
       "url": "https://cctv.palembang.go.id/api/cctv/69281931273b6e50c416536d/playback/index.m3u8",
       "tvg-id": "plb-CCTV-DA-24",
       "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-DA-24.jpg"
+    },
+    {
+      "name": "CCTV Jembatan Ampera - Arah Ilir 1",
+      "group": "Ilir Timur Tiga",
+      "url": "https://cctv.palembang.go.id/api/cctv/692817d2273b6e50c41644e6/playback/index.m3u8",
+      "tvg-id": "plb-CCTV-SPIP-22",
+      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-SPIP-22.jpg"
     },
     {
       "name": "CCTV Lapangan Parkir Pasar 16",
@@ -272,20 +286,6 @@
       "url": "https://pub2.hk-opt.com/LiveApp/streams/470984176555780160791642.m3u8",
       "tvg-id": "atcs-binamarga-tol-palembang-indralaya-14",
       "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-14.jpg"
-    },
-    {
-      "name": "CCTV Jembatan Ampera - Arah Ilir 2",
-      "group": "Alang-Alang Lebar",
-      "url": "https://cctv.palembang.go.id/api/cctv/6b34c153e2e1cb806b7101e5/playback/index.m3u8",
-      "tvg-id": "plb-CCTV-AMPERA-51",
-      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-AMPERA-51.jpg"
-    },
-    {
-      "name": "CCTV Jembatan Ampera - Arah Ilir 1",
-      "group": "Ilir Timur Tiga",
-      "url": "https://cctv.palembang.go.id/api/cctv/692817d2273b6e50c41644e6/playback/index.m3u8",
-      "tvg-id": "plb-CCTV-SPIP-22",
-      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-SPIP-22.jpg"
     }
   ]
 }
