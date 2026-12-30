@@ -1,6 +1,6 @@
-# Laporan — 2026-12-29T23:01:14Z
+# Laporan — 2026-12-30T03:37:13Z
 
-- **39** · 🟢34 · 🔴5 · hapus 18
+- **39** · 🟢37 · 🔴2 · hapus 18
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -22,11 +22,8 @@
 | CCTV SP Samsat | 🆕 NEW | sumber |
 | CCTV DEPAN DISDUKCAPIL | 🆕 NEW | sumber |
 | CCTV KM 12 | 🆕 NEW | sumber |
-| CCTV Benteng Kuto Besak | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Simpang Angkatan 45 | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Punti Kayu | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Lapangan Parkir Pasar 16 | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV SP Charitas | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Masjid Agung | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Pasar 16 | ⚠️ FAIL | segmen 404 (1/3) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
