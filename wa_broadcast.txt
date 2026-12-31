@@ -1,25 +1,29 @@
 📹 *PALEMBANG CCTV — LAPORAN HARIAN*
-🕒 31 Dec 2026 14:02 WIB
-✅ Live: *39* | 🔴 Gangguan: *2* | Total: *41*
+🕒 31 Dec 2026 22:35 WIB
+✅ Live: *10* | 🔴 Gangguan: *33* | Total: *43*
 
 🔴 *Sedang gangguan:*
-• Palindra 01+600 A (Tol Palindra)
-• Tol Palembang Indralaya - PALINDRA KM 01+600 A (Tol Palindra)
+• CCTV Benteng Kuto Besak (Alang-Alang Lebar)
+• CCTV Jembatan Ampera - Arah Ilir 2 (Alang-Alang Lebar)
+• CCTV Simpang Angkatan 45 (Alang-Alang Lebar)
+• CCTV Simpang Macan Lindungan (Alang-Alang Lebar)
+• CCTV Kambang Iwak (Bukitkecil)
+• CCTV Punti Kayu (Gandus)
+• CCTV Darma Agung (Ilir Timur Tiga)
+• CCTV Pasar 16 (Jakabaring)
+• …dan 25 lainnya
 
 🟢 *Live sekarang:*
-• CCTV Benteng Kuto Besak
-• CCTV Jembatan Ampera - Arah Ilir 2
-• CCTV Simpang Angkatan 45
-• CCTV Simpang Macan Lindungan
 • CCTV Simpang Polda
-• CCTV Kambang Iwak
 • CCTV Masjid Agung
-• CCTV Punti Kayu
-• CCTV Darma Agung
 • CCTV Jembatan Ampera - Arah Ilir 1
 • CCTV Lapangan Parkir Pasar 16
 • CCTV SP Charitas
-• …dan 27 lainnya
+• CCTV Plaza 7 Ulu
+• Gerbang Pintu Masuk Terminal Alang-Alang Lebar
+• Tol Palembang Indralaya - PALINDRA Gate Palembang
+• CCTV SP Samsat
+• CCTV DEPAN DISDUKCAPIL
 
 🔗 _Playlist HLS:_
 https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/streams.m3u8
