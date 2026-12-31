@@ -50,11 +50,25 @@
       "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-MASJID-AGUNG-09.jpg"
     },
     {
+      "name": "CCTV SP Samsat",
+      "group": "Bukitkecil",
+      "url": "https://cctv.palembang.go.id/api/cctv/6928176c273b6e50c41642e7/playback/index.m3u8",
+      "tvg-id": "plb-CCTV-SPSAMSAT-21",
+      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-SPSAMSAT-21.jpg"
+    },
+    {
       "name": "CCTV Punti Kayu",
       "group": "Gandus",
       "url": "https://cctv.palembang.go.id/api/cctv/6926c5d9273b6e50c40ef292/playback/index.m3u8",
       "tvg-id": "plb-CCTV-PUNTI-KAYU-14",
       "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-PUNTI-KAYU-14.jpg"
+    },
+    {
+      "name": "CCTV DEPAN DISDUKCAPIL",
+      "group": "Ilir Barat Satu",
+      "url": "https://cctv.palembang.go.id/api/cctv/69294c69273b6e50c422a4fa/playback/index.m3u8",
+      "tvg-id": "plb-CCTV-CAPIL-26",
+      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-CAPIL-26.jpg"
     },
     {
       "name": "CCTV Darma Agung",
@@ -104,13 +118,6 @@
       "url": "https://mitradarat-vidstream.kemenhub.go.id/stream/AALGERBANGPINTUMASUKTERMINAL/index.m3u8",
       "tvg-id": "atcs-kemenhub-terminal-aal-pintu-masuk",
       "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-kemenhub-terminal-aal-pintu-masuk.jpg"
-    },
-    {
-      "name": "Palindra 01+600 A",
-      "group": "Tol Palindra",
-      "url": "https://pub.hk-opt.com/LiveApp/streams/267565493547947969759647.m3u8",
-      "tvg-id": "oc-105274",
-      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/oc-105274.jpg"
     },
     {
       "name": "Palindra 01+600 B",
@@ -232,13 +239,6 @@
       "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-6.jpg"
     },
     {
-      "name": "Tol Palembang Indralaya - PALINDRA KM 01+600 A",
-      "group": "Tol Palindra",
-      "url": "https://pub2.hk-opt.com/LiveApp/streams/267565493547947969759647.m3u8",
-      "tvg-id": "atcs-binamarga-tol-palembang-indralaya-7",
-      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-7.jpg"
-    },
-    {
       "name": "Tol Palembang Indralaya - PALINDRA KM 01+600 B",
       "group": "Tol Palindra",
       "url": "https://pub2.hk-opt.com/LiveApp/streams/000873119738804749935559.m3u8",
@@ -286,20 +286,6 @@
       "url": "https://pub2.hk-opt.com/LiveApp/streams/470984176555780160791642.m3u8",
       "tvg-id": "atcs-binamarga-tol-palembang-indralaya-14",
       "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-14.jpg"
-    },
-    {
-      "name": "CCTV SP Samsat",
-      "group": "Bukitkecil",
-      "url": "https://cctv.palembang.go.id/api/cctv/6928176c273b6e50c41642e7/playback/index.m3u8",
-      "tvg-id": "plb-CCTV-SPSAMSAT-21",
-      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-SPSAMSAT-21.jpg"
-    },
-    {
-      "name": "CCTV DEPAN DISDUKCAPIL",
-      "group": "Ilir Barat Satu",
-      "url": "https://cctv.palembang.go.id/api/cctv/69294c69273b6e50c422a4fa/playback/index.m3u8",
-      "tvg-id": "plb-CCTV-CAPIL-26",
-      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-CAPIL-26.jpg"
     }
   ]
 }
