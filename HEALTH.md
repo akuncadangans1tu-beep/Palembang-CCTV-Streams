@@ -1,4 +1,4 @@
-# 🩺 Health Score — 30 Dec 2026 18:59 UTC
+# 🩺 Health Score — 31 Dec 2026 00:24 UTC
 
 _score = uptime − 5×flapping + bonus resolusi (1080p +10, 720p +5), clamp 0–100._
 
@@ -6,7 +6,7 @@ _score = uptime − 5×flapping + bonus resolusi (1080p +10, 720p +5), clamp 0�
 |---|---|---|---|---|
 | 1 | CCTV Jembatan Ampera - Arah Ilir 1 | 100 | 100% | 1280x720 |
 | 2 | Tol Palembang Indralaya - PALINDRA Gate Palembang | 97 | 97% | — |
-| 3 | CCTV Masjid Agung | 92 | 92% | 1920x1080 |
+| 3 | CCTV Masjid Agung | 93 | 93% | 1920x1080 |
 | 4 | Palindra 01+600 B | 87 | 97% | — |
 | 5 | Palindra 02+600 A | 87 | 97% | — |
 | 6 | Palindra 02+600 B | 87 | 97% | — |
@@ -30,18 +30,18 @@ _score = uptime − 5×flapping + bonus resolusi (1080p +10, 720p +5), clamp 0�
 | 24 | Tol Palembang Indralaya - PALINDRA KM 01+600 A | 82 | 92% | — |
 | 25 | Tol Palembang Indralaya - PALINDRA KM 14+700 A | 82 | 92% | — |
 | 26 | Tol Palembang Indralaya - PALINDRA KM 14+700 B | 82 | 92% | — |
-| 27 | CCTV SP Charitas | 80 | 85% | 1920x1080 |
-| 28 | PALINDRA Gate Pemulutan | 75 | 95% | — |
-| 29 | Palindra 04+600 B | 74 | 94% | — |
-| 30 | CCTV Pasar 16 | 73 | 83% | 704x576 |
+| 27 | CCTV SP Charitas | 76 | 86% | 1920x1080 |
+| 28 | CCTV Pasar 16 | 76 | 86% | 704x576 |
+| 29 | PALINDRA Gate Pemulutan | 75 | 95% | — |
+| 30 | Palindra 04+600 B | 74 | 94% | — |
 | 31 | Tol Palembang Indralaya - PALINDRA KM 10+000 B | 73 | 93% | — |
-| 32 | CCTV Punti Kayu | 65 | 85% | 704x576 |
-| 33 | CCTV Kambang Iwak | 63 | 83% | 704x576 |
-| 34 | CCTV Simpang Macan Lindungan | 58 | 78% | 704x576 |
-| 35 | CCTV Lapangan Parkir Pasar 16 | 53 | 83% | 704x576 |
-| 36 | CCTV Jembatan Ampera - Arah Ilir 2 | 50 | 50% | 1280x720 |
-| 37 | CCTV Benteng Kuto Besak | 46 | 86% | 704x576 |
-| 38 | CCTV Simpang Angkatan 45 | 38 | 78% | 704x576 |
-| 39 | CCTV Simpang Polda | 37 | 77% | 704x576 |
-| 40 | Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 12 | 82% | — |
+| 32 | CCTV Punti Kayu | 66 | 86% | 704x576 |
+| 33 | CCTV Jembatan Ampera - Arah Ilir 2 | 62 | 67% | 1280x720 |
+| 34 | CCTV Simpang Macan Lindungan | 59 | 79% | 704x576 |
+| 35 | CCTV Lapangan Parkir Pasar 16 | 54 | 84% | 704x576 |
+| 36 | CCTV Kambang Iwak | 52 | 77% | 704x576 |
+| 37 | CCTV Benteng Kuto Besak | 47 | 87% | 704x576 |
+| 38 | CCTV Simpang Polda | 42 | 77% | 704x576 |
+| 39 | CCTV Simpang Angkatan 45 | 39 | 79% | 704x576 |
+| 40 | Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 16 | 81% | — |
 | 41 | CCTV Darma Agung | 7 | 77% | 704x576 |

@@ -1,9 +1,9 @@
-# UPTIME & Kualitas — 31 Dec 2026 01:59 WIB
+# UPTIME & Kualitas — 31 Dec 2026 07:24 WIB
 
 ## 🏆 Paling stabil
 | Kamera | Uptime | Riwayat |
 |---|---|---|
-| CCTV Jembatan Ampera - Arah Ilir 1 | 100% | ▰▰ |
+| CCTV Jembatan Ampera - Arah Ilir 1 | 100% | ▰▰▰ |
 | Palindra 01+600 B | 97% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
 | Palindra 02+600 A | 97% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
 | Palindra 02+600 B | 97% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
@@ -17,27 +17,27 @@
 ## ⚠️ Paling sering mati
 | Kamera | Uptime | Riwayat |
 |---|---|---|
-| CCTV Jembatan Ampera - Arah Ilir 2 | 50% | ▰▱ |
-| CCTV Darma Agung | 77% | ▰▱▰▱▰▰▰▰▰▰▰▰▱▰ |
-| CCTV Simpang Polda | 77% | ▱▰▰▰▰▰▰▰▰▰▰▰▰▰ |
-| CCTV Simpang Macan Lindungan | 78% | ▱▰▰▰▰▱▱▰▰▰▰▰▰▰ |
-| CCTV Simpang Angkatan 45 | 78% | ▰▰▰▰▰▱▰▰▰▰▱▰▱▰ |
-| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 82% | ▰▰▱▰▱▰▱▰▱▱▰▰▰▱ |
-| CCTV Pasar 16 | 83% | ▰▰▰▱▰▰ |
-| CCTV Lapangan Parkir Pasar 16 | 83% | ▰▰▰▰▰▰▰▰▰▰▱▰▰▰ |
-| CCTV Kambang Iwak | 83% | ▰▰▰▱▰▰▰▰▰▰▱▰ |
-| CCTV SP Charitas | 85% | ▰▰▰▰▰▰▰▰▰▱▰▰▱ |
+| CCTV Jembatan Ampera - Arah Ilir 2 | 67% | ▰▱▰ |
+| CCTV Darma Agung | 77% | ▱▰▱▰▰▰▰▰▰▰▰▱▰▰ |
+| CCTV Kambang Iwak | 77% | ▰▰▰▱▰▰▰▰▰▰▱▰▱ |
+| CCTV Simpang Polda | 77% | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
+| CCTV Simpang Macan Lindungan | 79% | ▰▰▰▰▱▱▰▰▰▰▰▰▰▰ |
+| CCTV Simpang Angkatan 45 | 79% | ▰▰▰▰▱▰▰▰▰▱▰▱▰▰ |
+| Gerbang Pintu Masuk Terminal Alang-Alang Lebar | 81% | ▰▱▰▱▰▱▰▱▱▰▰▰▱▱ |
+| CCTV Lapangan Parkir Pasar 16 | 84% | ▰▰▰▰▰▰▰▰▰▱▰▰▰▰ |
+| CCTV Pasar 16 | 86% | ▰▰▰▱▰▰▰ |
+| CCTV SP Charitas | 86% | ▰▰▰▰▰▰▰▰▰▱▰▰▱▰ |
 
 ## 🔁 Flapping
 - CCTV Benteng Kuto Besak (8 transisi)
 - CCTV Simpang Angkatan 45 (8 transisi)
-- CCTV Simpang Polda (8 transisi)
+- CCTV Simpang Polda (7 transisi)
 - CCTV Darma Agung (14 transisi)
 - CCTV Lapangan Parkir Pasar 16 (6 transisi)
-- Gerbang Pintu Masuk Terminal Alang-Alang Lebar (14 transisi)
+- Gerbang Pintu Masuk Terminal Alang-Alang Lebar (13 transisi)
 
 ## 📺 Kualitas
-- Total bitrate ≈ **15312 kbps**
+- Total bitrate ≈ **17556 kbps**
 | Resolusi | Jumlah |
 |---|---|
 | ? | 27 |
