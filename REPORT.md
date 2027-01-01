@@ -1,6 +1,6 @@
-# Laporan — 2027-01-01T02:24:04Z
+# Laporan — 2027-01-01T10:00:22Z
 
-- **40** · 🟢37 · 🔴3 · hapus 17
+- **41** · 🟢37 · 🔴4 · hapus 16
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -19,11 +19,12 @@
 | CCTV SP IP | 🆕 NEW | sumber |
 | CCTV Cinde | 🆕 NEW | sumber |
 | CCTV Lampu Merah Kol Atmo | 🆕 NEW | sumber |
+| CCTV Pasar 16 | 🆕 NEW | sumber |
 | CCTV KM 12 | 🆕 NEW | sumber |
-| CCTV Jembatan Ampera - Arah Ilir 2 | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Masjid Agung | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV SP Charitas | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Pasar 16 | ❌ REMOVED | gagal 3x (HTTP 404) |
+| CCTV Simpang Polda | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Punti Kayu | ⚠️ FAIL | segmen 404 (1/3) |
+| Tol Palembang Indralaya - PALINDRA KM 10+000 B | ⚠️ FAIL | segmen 502 (1/3) |
+| Tol Palembang Indralaya - PALINDRA KM 14+700 A | ⚠️ FAIL | bukan M3U8 (1/3) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
@@ -38,5 +39,5 @@
 | CCTV Kebun Sayur | ❌ REMOVED | baru tapi mati |
 | CCTV SP IP | ❌ REMOVED | baru tapi mati |
 | CCTV Cinde | ❌ REMOVED | baru tapi mati |
-| CCTV Lampu Merah Kol Atmo | ❌ REMOVED | baru tapi mati |
+| CCTV Pasar 16 | ❌ REMOVED | baru tapi mati |
 | CCTV KM 12 | ❌ REMOVED | baru tapi mati |

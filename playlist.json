@@ -279,6 +279,13 @@
       "url": "https://pub2.hk-opt.com/LiveApp/streams/470984176555780160791642.m3u8",
       "tvg-id": "atcs-binamarga-tol-palembang-indralaya-14",
       "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-14.jpg"
+    },
+    {
+      "name": "CCTV Lampu Merah Kol Atmo",
+      "group": "Alang-Alang Lebar",
+      "url": "https://cctv.palembang.go.id/api/cctv/69fed770f59e8fd90f67227e/playback/index.m3u8",
+      "tvg-id": "plb-CCTV-MANDIRI-38",
+      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-MANDIRI-38.jpg"
     }
   ]
 }
