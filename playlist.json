@@ -286,6 +286,13 @@
       "url": "https://pub2.hk-opt.com/LiveApp/streams/470984176555780160791642.m3u8",
       "tvg-id": "atcs-binamarga-tol-palembang-indralaya-14",
       "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/atcs-binamarga-tol-palembang-indralaya-14.jpg"
+    },
+    {
+      "name": "CCTV KM 12",
+      "group": "Ilir Timur Dua",
+      "url": "https://cctv.palembang.go.id/api/cctv/6926bf54273b6e50c40eeca6/playback/index.m3u8",
+      "tvg-id": "plb-CCTV-KM12-13",
+      "tvg-logo": "https://raw.githubusercontent.com/akuncadangans1tu-beep/Palembang-CCTV-Streams/main/thumbs/plb-CCTV-KM12-13.jpg"
     }
   ]
 }
