@@ -1,6 +1,6 @@
-# Laporan — 2027-01-01T23:56:58Z
+# Laporan — 2027-01-02T04:58:49Z
 
-- **41** · 🟢33 · 🔴8 · hapus 16
+- **41** · 🟢32 · 🔴9 · hapus 16
 
 | Nama | Status | Ket |
 |---|---|---|
@@ -20,14 +20,15 @@
 | CCTV Cinde | 🆕 NEW | sumber |
 | CCTV Pasar 16 | 🆕 NEW | sumber |
 | CCTV KM 12 | 🆕 NEW | sumber |
-| CCTV Benteng Kuto Besak | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Lampu Merah Kol Atmo | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Kambang Iwak | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Masjid Agung | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV SP Samsat | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV DEPAN DISDUKCAPIL | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Jembatan Ampera - Arah Ilir 1 | ⚠️ FAIL | segmen 404 (1/3) |
-| CCTV Plaza 7 Ulu | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Jembatan Ampera - Arah Ilir 2 | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Simpang Macan Lindungan | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Simpang Polda | ⚠️ FAIL | segmen 404 (1/3) |
+| CCTV Kambang Iwak | ⚠️ FAIL | segmen 404 (2/3) |
+| CCTV Punti Kayu | ⚠️ FAIL | segmen 404 (1/3) |
+| Palindra 03+600 B | ⚠️ FAIL | segmen 404 (1/3) |
+| Palindra 04+600 B | ⚠️ FAIL | segmen 404 (1/3) |
+| PALINDRA GT KTM RAMBUTAN | ⚠️ FAIL | segmen 404 (1/3) |
+| PALINDRA IC Pemulutan | ⚠️ FAIL | segmen 404 (1/3) |
 | CCTV Bank Sumsel Atmo | ❌ REMOVED | baru tapi mati |
 | CCTV JL VETERAN | ❌ REMOVED | baru tapi mati |
 | CCTV SP BOM BARU | ❌ REMOVED | baru tapi mati |
